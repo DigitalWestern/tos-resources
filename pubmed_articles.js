@@ -1,7 +1,7 @@
 /* Auto-generated from pubmed_articles.json. Do not edit by hand. */
 window.pubmedArticles = {
-  "last_updated": "2026-10-01",
-  "total_articles": 654,
+  "last_updated": "2026-11-01",
+  "total_articles": 657,
   "search_terms": [
     "thoracic outlet syndrome",
     "neurogenic thoracic outlet syndrome",
@@ -12,6 +12,310 @@ window.pubmedArticles = {
     "arterial thoracic outlet syndrome"
   ],
   "articles": [
+    {
+      "pmid": "42869533",
+      "title": "First rib resection for thoracic outlet syndrome: Age as the arbiter of long-term recovery.",
+      "authors": [
+        "Misty D Humphries"
+      ],
+      "journal": "Journal of vascular surgery",
+      "date": "2026 Nov",
+      "date_sort": "2026-11-01",
+      "abstract": "",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42869533/",
+      "doi": "https://doi.org/10.1016/j.jvs.2026.07.003"
+    },
+    {
+      "pmid": "42962968",
+      "title": "Thoracic Outlet Syndrome in Athletes: A Narrative Review of Diagnostic Challenges, Management Strategies, and Return-to-Play Outcomes.",
+      "authors": [
+        "Fahmi H Kakamd",
+        "Meer M Abdulkarim",
+        "Saywan K Asaad",
+        "Abdullah K Ghafour",
+        "Huzaifa Hamid Ahmed",
+        "Soran S Raoof",
+        "Hiwa S Namiq",
+        "Azad S Hattam",
+        "Shakew S Mohammed",
+        "Lawen J Mustafa",
+        "Omed M Hussein",
+        "Choman S Omer",
+        "Aland T Ahmed"
+      ],
+      "journal": "Annals of vascular surgery",
+      "date": "2026 Oct 30",
+      "date_sort": "2026-10-30",
+      "abstract": "INTRODUCTION: Thoracic outlet syndrome (TOS) is a compression disorder involving the brachial plexus, subclavian artery, or subclavian vein within the thoracic outlet. Athletes represent a distinct population in whom delayed diagnosis may result in career-threatening injuries. OBJECTIVES: This review aimed to: (i) identify diagnostic pitfalls in athletes not captured by conventional provocative tests; (ii) evaluate conservative and operative management by TOS subtype; (iii) synthesize return-to-play (RTP) rates, timelines, and clearance criteria; and (iv) highlight methodological limitations and propose minimum reporting standards for future athlete-specific studies. METHODS: PubMed/MEDLINE, Scopus, and Google Scholar were searched from inception to July 2026 using controlled vocabulary and free-text terms for TOS, its subtypes, Paget-Schroetter syndrome, and athletic populations. Reference lists were hand-searched. Studies addressing TOS diagnosis, classification, pathophysiology, management, or RTP in athletes were eligible regardless of design, reflecting limited randomized evidence. Journal legitimacy was screened using the Kscien's list. RESULTS: nTOS is the predominant form in athletes and usually improves with 4-6 months of rehabilitation, whereas refractory cases may require surgery. vTOS/Paget-Schroetter syndrome requires urgent thrombolysis and early first-rib resection; aTOS is rare but limb-threatening and requires prompt surgery. Mixed presentations occur in up to 23% of surgical cases. CONCLUSIONS: Outcomes are favorable with subtype-specific diagnosis and objective RTP criteria. However, evidence is limited by retrospective, single-center studies with pooled subtypes, inconsistent RTP definitions, and selective reporting. Prospective, sport-specific studies using standardized outcomes are needed.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42962968/",
+      "doi": "https://doi.org/10.1016/j.avsg.2026.10.041"
+    },
+    {
+      "pmid": "42897360",
+      "title": "Ulnar neuropathy at the elbow: from diagnosis to rehabilitation.",
+      "authors": [
+        "Danilo Donati",
+        "Milena Morselli",
+        "Vincenzo Ricci",
+        "Lucia D'Auria",
+        "Paolo Boccolari",
+        "Roberto Tedeschi",
+        "Fabio Vita",
+        "Vincenza Amoruso",
+        "Luigi Tarallo"
+      ],
+      "journal": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+      "date": "2026 Oct 20",
+      "date_sort": "2026-10-20",
+      "abstract": "BACKGROUND: Ulnar neuropathy at the elbow (UNE) is the second most common entrapment neuropathy of the upper limb, involving physical medicine and rehabilitation, neurology, orthopedics, and plastic surgery. It results from static or dynamic ulnar nerve instability, cubital tunnel syndrome, or space-occupying lesions. Accurate diagnosis requires thorough history, clinical examination, and selection of appropriate diagnostic tests. SEARCH STRATEGY: PubMed/MEDLINE, Scopus and Web of Science were searched (January 2000-August 2026) using combinations of \"ulnar neuropathy\", \"cubital tunnel syndrome\", \"elbow\", \"ultrasound\", \"electrodiagnosis\", \"conservative treatment\", \"rehabilitation\" and \"surgery\". English-language original studies, systematic reviews and meta-analyses were eligible; case reports were included only where no higher-level evidence existed. Approximately 220 records were screened; 58 were retained, following SANRA recommendations for narrative reviews. DISCUSSION: High-resolution ultrasound provides dynamic, non-invasive, cost-effective evaluation of the ulnar nerve and real-time assessment of compression or instability, and guides minimally invasive procedures such as perineural injections, although the only randomized placebo-controlled trial did not show superiority of corticosteroid injection over placebo. Conservative treatment is usually first-line, although surgery may be required in advanced or refractory cases; comparative evidence shows no clear superiority among surgical techniques, while endoscopic decompression carries a higher complication rate than open approaches. CONCLUSIONS: This narrative review summarizes current evidence on diagnostic pathways and therapeutic options for UNE, highlighting the role of ultrasound as both a diagnostic and interventional tool, and outlines gaps in the literature regarding standardized conservative and surgical protocols.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42897360/",
+      "doi": "https://doi.org/10.1007/s10072-026-09481-8"
+    },
+    {
+      "pmid": "42887642",
+      "title": "Long Term Results of Surgical Treatment of Chronic Venous Thoracic Outlet Syndrome: A Single Centre Experience.",
+      "authors": [
+        "Stijn B J Teijink",
+        "Reshabh Yadav",
+        "Yves Y Dujardin",
+        "Niels Pesser",
+        "Barend M E Mees",
+        "Saskia Houterman",
+        "Jens Goeteyn",
+        "Joep A W Teijink"
+      ],
+      "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
+      "date": "2026 Oct 16",
+      "date_sort": "2026-10-16",
+      "abstract": "OBJECTIVE: This retrospective cohort study with cross-sectional analysis aimed to evaluate the surgical and long term functional outcomes of a structured treatment algorithm for patients with chronic venous thoracic outlet syndrome (cVTOS). METHODS: Patients with cVTOS and treated at this tertiary centre between 2016 and 2024 were included. Treatment consisted of transaxillary thoracic outlet decompression (TOD), venolysis, and subclavian vein (SCV) recanalisation. In case of persistent venous obstruction during the primary procedure, anticipated repeat percutaneous transluminal angioplasty (PTA) was planned. Anticoagulation (rivaroxaban) was prescribed until 48 hours before surgery, resumed the day after surgery for six weeks, or until 48 hours before re-PTA. The primary endpoint included SCV patency and secondary outcomes included functional outcomes (DASH and Derkash scores). RESULTS: Seventy patients were included (mean age 35 years; 56% women). Median time to presentation was 40 (20.0 - 104.0) months after initial upper extremity deep vein thrombosis (UEDVT). Eleven patients (16%) had an operative complication (haematoma n = 6, pneumothorax n = 1, UEDVT n = 1, transient Horner syndrome n = 1, phrenic nerve injury n = 1, and SCV rupture n = 1). Median length of hospital stay was 1.0 day. Venography post-TOD/PTA showed persistent venous obstruction in 15 patients (21%) for which re-PTA was planned. Over time, 20 patients (29%) developed re-stenosis. A total of 35 (50%) re-PTAs were performed. Primary patency was 56%, primary assisted patency was 86%, and secondary patency was 93% at last follow up (12 months). Median post-operative DASH score decreased significantly (pre-op: 32.9 (15.8 - 48.3) vs. post-op 8.0 (2.3 - 27.8); p < .001) with a mean follow up of 45.7 ± 27.5 months. Zero patients reported a poor Derkash score. CONCLUSION: Chronic VTOS can be effectively treated with good long term functional outcomes. Re-PTAs were necessary in half of the cases (anticipated). This treatment algorithm diminished the need of secondary interventions in 50% of the cases, as well as the need for long term anticoagulation usage.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42887642/",
+      "doi": "https://doi.org/10.1016/j.ejvs.2026.10.014"
+    },
+    {
+      "pmid": "42890351",
+      "title": "Fibrolipomatous Hamartoma of the Median Nerve Misdiagnosed as a Palmar Space Abscess: A Case Report.",
+      "authors": [
+        "Ranjan Kumar Jha Snr",
+        "Gaurab Acharya",
+        "Arun Kumar Chaurasiya",
+        "Mohammed Ali Saghir"
+      ],
+      "journal": "International medical case reports journal",
+      "date": "2026 Oct 11",
+      "date_sort": "2026-10-11",
+      "abstract": "BACKGROUND: Fibrolipomatous hamartoma (FLH), also categorized under lipomatosis of nerve, is a rare, is an uncommon benign fibrofatty lesion of the peripheral nerves that most commonly affects the median nerve. Its slow progression and atypical presentation often lead to misdiagnoses and improper surgical management. CASE PRESENTATION: A 17-year-old female presented with a 5-year history of progressive left-hand swelling and paraesthesia and a 2-year history of pain and secondary reduction in grip strength. The mass was previously misdiagnosed as an acute mid-palmar space abscess, which resulted in an ineffective incision and drainage. Magnetic Resonance Imaging (MRI) revealed severe median nerve enlargement with pathognomonic \"coaxial cable\" (axial) and \"spaghetti-like\" (coronal) patterns. To prevent neurological deficits, a biopsy was avoided, and the patient underwent open carpal tunnel decompression. At 6-month postoperative follow-up, she demonstrated substantial symptomatic relief, restoration of pain-free grip and pinch strength, and no signs of neurological deterioration. CONCLUSION: FLH can mimic common inflammatory or infectious hand masses. Magnetic resonance imaging (MRI) provides highly characteristic features that allow a clinicoradiological diagnosis, generally obviating the need for an invasive biopsy. Carpal tunnel decompression may provide symptomatic relief in patients with compressive neuropathy while avoiding potentially injurious intraneural resection.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42890351/",
+      "doi": "https://doi.org/10.2147/IMCRJ.S634210"
+    },
+    {
+      "pmid": "42889711",
+      "title": "Venous thoracic outlet syndrome in the presence of cervical rib: report of two cases.",
+      "authors": [
+        "Juliana Borges Oliveira Cano",
+        "Talita Caroline de Oliveira Valentino",
+        "Alexandre Maierá Anacleto",
+        "Augustus Cézar Polimeno",
+        "Márcia Maria Morales"
+      ],
+      "journal": "Jornal vascular brasileiro",
+      "date": "2026 Oct 9",
+      "date_sort": "2026-10-09",
+      "abstract": "Thoracic outlet syndrome is a rare condition caused by the compression of neurovascular structures in the region between the neck and chest. The venous form accounts for 2% to 3% of cases, with deep vein thrombosis most often caused by compression of the subclavian-axillary vein segment between the first rib and the clavicle. The occurrence of a cervical rib as a cause of venous deep vein thrombosis is even rarer. In this report, we present the diagnosis, treatment, and outcome of 2 cases of venous deep vein thrombosis resulting from 2 different mechanisms. The approach was based on a review of the literature on venous thoracic outlet syndrome and cervical rib.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42889711/",
+      "doi": "https://doi.org/10.1590/1677-5449.202501112"
+    },
+    {
+      "pmid": "42855073",
+      "title": "Post-thrombotic syndrome after thrombotic venous thoracic outlet syndrome.",
+      "authors": [
+        "Samy Benhalima",
+        "Giovanni Gautier",
+        "Frédéric Douane",
+        "Alban Fouasson-Chailloux",
+        "Guillaume Gadbled",
+        "Benjamin Espinasse",
+        "Blandine Maurel",
+        "Marie Morard",
+        "Olivier Espitia"
+      ],
+      "journal": "Journal of vascular surgery. Venous and lymphatic disorders",
+      "date": "2026 Oct 9",
+      "date_sort": "2026-10-09",
+      "abstract": "BACKGROUND: Thrombotic venous thoracic outlet syndrome (T-vTOS), including Paget-Schrotter syndrome, is a rare form of upper extremity deep vein thrombosis that mainly affects young, active individuals. Its optimal management remains debated, and the medium-term outcomes have been poorly documented. METHODS: This retrospective study included consecutive patients diagnosed with T-vTOS at the vascular medicine department of a university hospital between 2014 and 2024. Patients were stratified according to the presence of post-thrombotic syndrome (PTS) using the modified Villalta score at the last follow-up (<5 vs ≥5). Clinical characteristics, therapeutic strategies, and outcomes were systematically assessed through a standardized evaluation performed by the same physician. Univariable and multivariable logistic regression analyses, using Firth's penalized-likelihood method to account for the limited number of events, were performed to identify the factors associated with PTS. RESULTS: A total of 50 patients were included: 28 with a Villalta score of <5 and 22 with a Villalta score of ≥5 at the last follow-up. Patients with a Villalta score of <5 achieved higher rates of complete subclavian vein recanalization at follow-up (63% vs 32%; P = .045) and were less likely to have persistent subclavian vein occlusion (26% vs 59%; P = .023). Patients with a Villalta score of ≥5 more often required prolonged anticoagulation (73% vs 29%; P = .004) and more frequently underwent acute-phase endovascular treatment (36% vs 4%; P = .007). In the multivariable analysis, endovascular treatment alone without thoracic outlet surgery was associated with an increased risk of PTS (odds ratio, 10.6; 95% confidence interval, 1.15, 98.09) (P = .037), whereas no association was found between the risk of PTS and patients who had undergone both endovascular treatment and TOS surgery (odds ratio 1.3; 95% confidence interval, 0.26, 6.87) (P = .736). CONCLUSIONS: This study highlights the central role of venous patency in the clinical course of T-vTOS, with persistent subclavian vein occlusion associated with an increased risk of PTS. The association observed between acute-phase endovascular treatment alone and the risk of PTS does not support a clear benefit of this strategy. However, endovascular therapy in conjunction with surgical decompression of the thoracic outlet may reduce the risk of PTS.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42855073/",
+      "doi": "https://doi.org/10.1016/j.jvsv.2026.102639"
+    },
+    {
+      "pmid": "42855072",
+      "title": "A comparison of aspiration thrombectomy with catheter-directed thrombolysis in the management of Paget-Schroetter syndrome.",
+      "authors": [
+        "Lara Sak",
+        "Thomas Munro",
+        "Jesus Ulloa",
+        "Hugh A Gelabert"
+      ],
+      "journal": "Journal of vascular surgery. Venous and lymphatic disorders",
+      "date": "2026 Oct 9",
+      "date_sort": "2026-10-09",
+      "abstract": "OBJECTIVE: Acute subclavian vein thrombosis secondary to thoracic outlet syndrome (Paget-Schroetter syndrome [PSS]) requires the prompt clearing of thrombus from the subclavian vein through catheter-directed thrombolysis (CDT) or aspiration thrombectomy (ASP). Our goal is to systematically compare the outcomes of CDT and ASP in the management of PSS. METHODS: Consecutive patients with PSS at a single institution from 2020 through 2025 were reviewed for management with CDT or ASP. Venograms were assessed for patency, stenosis, and subclavian post-thrombotic changes (PTC). PTC were graded based on the degree of luminal encroachment and vessel irregularity: mild (<10%), moderate (10%-50%), and severe (50%-99%). Interventions were assessed: (1) within 1 week of the procedure, (2) before subclavian vein decompression, (3) 2 weeks after subclavian vein decompression, and (4) patency on the last venogram. Standardized outcomes were assessed. RESULTS: A total of 110 patients with PSS were treated over 5 years. Of these patients, 54 met the inclusion criteria: 28 underwent CDT and 26 underwent ASP. At 1 week following the procedure, rethrombosis occurred in 1 (3.6%) patient who underwent CDT and 6 (23.1%) patients who underwent ASP (P < .5). Failure to clear thrombosis occurred in 13.8% of patients who underwent ASP. The composite rate of early thrombosis and procedural failure was higher in the ASP cohort. Before PSS surgery, occlusion was noted in 1 (3.6%) patient who underwent CDT and 8 (30.8%) patients who underwent ASP (P < .05). PTC was mild in 13 (46.4%) patients receiving CDT and 5 (19.2%) receiving ASP (P < .05); moderate in 5 (17.9%) receiving CDT and 5 (19.2%) receiving ASP; and severe in 9 (32.1%) receiving CDT and 8 (30.8) receiving ASP. At early follow-up after PSS surgery, PTC was mild in 10 (43.5%) patients receiving CDT and 4 (23.5) receiving ASP; moderate in 2 (8.7%) receiving CDT and 1 (5.9%) receiving ASP; and severe in 9 (39.1%) receiving CDT and 6 (35.3%) receiving ASP. Occlusion was noted in 2 (8.7%) patients receiving CDT and 6 (35%) receiving ASP. Recanalization resulted in final patency in 22 (95%) patients receiving CDT and 15 (88%) receiving ASP. CONCLUSIONS: Both ASP and CDT may be employed for clearing thrombus in PSS; however, they differ in early efficacy, PTC, and patency. Our results suggest that while often more rapid and convenient, ASP may be inferior to CAT in the management of PSS.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42855072/",
+      "doi": "https://doi.org/10.1016/j.jvsv.2026.102637"
+    },
+    {
+      "pmid": "42903390",
+      "title": "Neurogenic thoracic outlet syndrome: a review of diagnostic and therapeutic strategies.",
+      "authors": [
+        "Guang-Yao Li",
+        "Ming-Qiang Xue",
+        "Jing-Wei Wang",
+        "Ke Sha"
+      ],
+      "journal": "Frontiers in neurology",
+      "date": "2026 Oct 6",
+      "date_sort": "2026-10-06",
+      "abstract": "The diagnosis and treatment of neurogenic thoracic outlet syndrome (nTOS) remain challenging. Although consensus-based clinical frameworks exist, they lack robust externa validation. This study conducts a review of nTOS publications in the PubMed, Embase, and Web of Science databases, with a search cutoff date of December 2025. Current evidence suggests that the incidence of nTOS may be underestimated. Diagnosis should be based on a comprehensive evaluation, including medical history, systematic physical examination, ancillary examinations, diagnostic muscle block, and exclusion of other possible diseases. Treatment should be carried out in a phased manner. For mild cases, nonsurgical treatment is preferred. For patients who experience progressive neurological dysfunction, muscle atrophy, or failure of conservative treatment, timely surgery should be considered. Surgical decompression mainly involves the supraclavicular or axillary approaches. Surgical techniques include first rib resection, rib-sparing scalenectomy, pectoralis minor release, cervical rib resection. However, the optimal treatment remains controversial due to the limited availability of high-quality evidence. Future research should focus on elucidating the pathophysiology of nTOS, improving diagnostic accuracy through technological innovation, and optimizing treatment protocols through prospective multicenter studies.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42903390/",
+      "doi": "https://doi.org/10.3389/fneur.2026.1932666"
+    },
+    {
+      "pmid": "42837772",
+      "title": "Clinical and anatomical correlates of significant subclavian artery stenosis in thoracic outlet syndrome: Insights from dynamic CT angiography.",
+      "authors": [
+        "Raja Noureddine",
+        "Mohamed Yassine",
+        "Fatma Boubaker",
+        "Nicolas Douis",
+        "Pedro Augusto Gondim Teixeira",
+        "Maxime Clara",
+        "Alain Blum",
+        "Romain Gillet"
+      ],
+      "journal": "European journal of radiology",
+      "date": "2026 Oct 5",
+      "date_sort": "2026-10-05",
+      "abstract": "PURPOSE: To evaluate subclavian artery (SCA) stenosis in thoracic outlet syndrome (TOS) and investigate associations with clinical presentation, anatomical predisposing factors, and costoclavicular space (CCS) dimensions using dynamic CT angiography (CTA). MATERIALS AND METHODS: In this retrospective single-center study, dynamic CTA examinations performed for TOS between July 2023 and November 2024 were reviewed. SCA stenosis was graded as < 25 %, 25-<50 %, 50-<75 %, and ≥ 75 %. Significant stenosis was defined as ≥ 50 % narrowing and non-significant as 25-<50 %. Associations with clinical presentation, stenosis location, anatomical factors, and CCS dimensions were assessed accounting for within-patient clustering. RESULTS: Overall, 208 thoracic outlets from 108 patients were included. SCA stenosis was identified in 100/208 outlets (48.1 %), including 59/208 (28.4 %) with significant stenosis. After adjustment for anatomical factors, age, sex, and laterality, symptomatic status was independently associated with significant stenosis (aOR, 5.26; 95 % CI, 2.00-13.86; P = 0.001), but not with non-significant stenosis (P = 0.207). Significant stenosis was associated with mixed, neurogenic, and vascular presentations, but not atypical symptoms, and was predominantly located within the CCS (45/59, 76.3 %). Minimal and maximal CCS distances progressively decreased from outlets without stenosis to those with non-significant and significant stenosis (both P < 0.001). Anatomical predisposing factors were independently associated with significant stenosis (aOR, 5.76; 95 % CI, 1.08-30.65; P = 0.040). CONCLUSION: Significant SCA stenosis was independently associated with symptomatic status, clinical presentation, anatomical predisposing factors, and smaller CCS dimensions. Non-significant stenoses showed less consistent clinical associations, supporting ≥ 50 % narrowing as a clinically relevant threshold for arterial compression in TOS.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42837772/",
+      "doi": "https://doi.org/10.1016/j.ejrad.2026.113286"
+    },
+    {
+      "pmid": "42848961",
+      "title": "Clinical Neurology in Practice: The Shoulder (Part 1).",
+      "authors": [
+        "Stéphane Mathis",
+        "Emilie Géfard-Gontier",
+        "Valentin Strub",
+        "Capucine Blaise",
+        "Paula Peydro-Lavoie",
+        "Donald Taylor-Parkins",
+        "Guilhem Solé",
+        "Gwendal Le Masson"
+      ],
+      "journal": "The neurologist",
+      "date": "2026 Oct 1",
+      "date_sort": "2026-10-01",
+      "abstract": "BACKGROUND: The shoulder's complex anatomy and biomechanics render it uniquely susceptible to neurological disorders, spanning radiculopathies, plexopathies, and myopathies. Despite its clinical relevance, the shoulder remains understudied in neurological practice, where its dysfunction often serves as an early marker of underlying pathology. A comprehensive understanding of its anatomic, neural, and vascular foundations is essential for accurate diagnosis and management. REVISION SUMMARY: This review focuses on the shoulder's osteoligamentous architecture, motor and sensory innervation, vascular supply, and reflexes governing its function. Key topics include: anatomic foundations (glenohumeral and scapulothoracic articulations, ligamentous support, and muscular dynamics), neural control (brachial plexus organization, motor/sensory innervation patterns, and vascular-neural interactions in thoracic outlet syndrome), clinical examination (diagnostic maneuvers and provocative tests to localize nerve root or plexus lesions), and pathologic signatures (scapular dyskinesis, scapula alata, and reflex abnormalities as indicators of neurological dysfunction). Emphasis is placed on practical tools for bedside evaluation, including illustrated anatomic landmarks, reflex testing protocols, and differential diagnostic algorithms. CONCLUSION: By synthesizing anatomic precision with clinical applicability, this review equips neurologists to differentiate neurological, orthopedic, and vascular causes of shoulder dysfunction. The framework presented here-combining historical perspectives with evidence-based techniques-aims to refine diagnostic accuracy and inform targeted interventions. Part 2 will explore specific neurological pathologies (eg, central syndromes, myopathies, and postinjury complications) to complete this comprehensive resource for clinical practice.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42848961/",
+      "doi": "https://doi.org/10.1097/NRL.0000000000000693"
+    },
+    {
+      "pmid": "42822645",
+      "title": "Association of Preoperative Thrombectomy/Thrombolysis and Timing of Perioperative Venous Angioplasty With Re-Angioplasty After First Rib Resection for Venous Thoracic Outlet Syndrome.",
+      "authors": [
+        "Mitchell S Jay",
+        "Jyi Cheng Ng",
+        "Courtenay M Holscher",
+        "Joseph White",
+        "Thomas Reifsnyder",
+        "Ying Wei Lum"
+      ],
+      "journal": "Annals of vascular surgery",
+      "date": "2026 Oct 1",
+      "date_sort": "2026-10-01",
+      "abstract": "INTRODUCTION AND OBJECTIVES: The role of preoperative thrombectomy/thrombolysis and the optimal timing of angioplasty relative to first rib resection (FRR) for venous thoracic outlet syndrome (vTOS) remain uncertain. We evaluated reintervention rates after FRR with and without preoperative thrombectomy/thrombolysis, and with same-day versus delayed angioplasty. METHODS: Patients who underwent FRR and angioplasty between 2015-2025 were identified in a national database. Cohorts were defined as FRR with or without preoperative thrombectomy/thrombolysis, and FRR with same-day or delayed angioplasty within 8 weeks of the index operation. Propensity score matching was performed on race, age, sex, and comorbidities. The primary outcome was re-angioplasty rates at 1, 3, and 5 years. Outcomes were compared using Kaplan-Meier analysis and log-rank testing. RESULTS: Of 635 patients undergoing FRR and angioplasty, 163 (26.1%) received preoperative thrombectomy/thrombolysis and 383 (61.3%) underwent delayed angioplasty. After matching, 154 patients were included in each thrombectomy/thrombolysis cohort and 240 in each angioplasty-timing cohort. Re-angioplasty rates did not differ significantly by preoperative thrombectomy/thrombolysis at 1-year (8.4% vs 9.7%, p=0.64), 3-years (10.4% vs 10.4%, p=0.84), or 5-years (10.4% vs 12.3%, p=0.86). Re-angioplasty rates were also similar between delayed and same-day angioplasty cohorts at 1-year (9.6% vs 12.9%, p=0.27), 3-years (10.4% vs 15.8%, p=0.11), and 5-years (10.4% vs 17.1%, p=0.06). CONCLUSIONS: In this national matched cohort, preoperative thrombectomy/thrombolysis was not associated with lower re-angioplasty rates after FRR for vTOS. Angioplasty timing was likewise not significantly associated with reintervention, although delayed angioplasty showed a non-significantly lower 5-year re-angioplasty rate.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42822645/",
+      "doi": "https://doi.org/10.1016/j.avsg.2026.09.018"
+    },
+    {
+      "pmid": "42823144",
+      "title": "Mastectomy and sentinel lymph node biopsy in a patient with left-sided breast cancer and Poland syndrome.",
+      "authors": [
+        "Christian Kaare Paaskesen",
+        "Milan Mohammad",
+        "Soria Totakhail",
+        "Nicco Krezdorn"
+      ],
+      "journal": "BMJ case reports",
+      "date": "2026 Oct 1",
+      "date_sort": "2026-10-01",
+      "abstract": "This case focuses on breast cancer surgery in the setting of Poland syndrome (PS), a rare congenital condition characterised by unilateral absence or hypoplasia of the pectoral muscles. The literature describing breast cancer in patients with PS is limited. We present a case of an elderly woman with left-sided PS in whom breast cancer was incidentally detected during routine surveillance imaging for malignant melanoma. Imaging and biopsy confirmed a small invasive carcinoma, and the patient underwent mastectomy with sentinel lymph node biopsy. Intraoperatively, the absence of the pectoralis major and minor muscles resulted in altered anatomy, with minimal tissue separating the breast from the underlying chest wall and underlying heart. Identification of the deep layer of the superficial fascia allowed safe dissection. Histopathology showed no nodal involvement, and the postoperative course was uncomplicated. This case highlights the importance of recognising PS and adapting surgical technique to ensure safe oncological outcomes.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42823144/",
+      "doi": "https://doi.org/10.1136/bcr-2026-274594"
+    },
+    {
+      "pmid": "42820882",
+      "title": "Midterm Observational Study Results After Glenohumeral Arthrodesis With a Locking Compression Plate in Paralytic Shoulder.",
+      "authors": [
+        "Jorge G Boretto",
+        "Noelia Montenegro Puigdengolas",
+        "Gerardo L Gallucci",
+        "Ignacio Rellán",
+        "Agustín Donndorff",
+        "Fernando Holc"
+      ],
+      "journal": "The Journal of hand surgery",
+      "date": "2026 Oct 1",
+      "date_sort": "2026-10-01",
+      "abstract": "PURPOSE: To evaluate bone union, hardware removal, complications, and functional outcomes after glenohumeral arthrodesis using a locking compression plate positioned beneath the acromion in patients with paralytic shoulder. METHODS: A retrospective observational study was performed at a tertiary referral center. Patients who underwent glenohumeral arthrodesis with a locking compression plate between 2011 and 2025 were included. Demographic data, etiology of paralysis, prior treatments, complications, and need for secondary surgery were recorded. Radiographic union was assessed during follow-up. Postoperative active shoulder abduction and active flexion were measured, and hand-to-mouth ability was documented. Patient-reported outcomes were evaluated using the Quick Disabilities of the Arm, Shoulder, and Hand questionnaire. The association between scapulohumeral fusion angle and postoperative shoulder motion was analyzed. RESULTS: Seventeen patients met the inclusion criteria, with a mean follow-up of 4.8 years. No patient required plate removal due to hardware intolerance. Glenohumeral fusion was achieved in all cases. One patient required early reoperation due to symptomatic screw prominence, and two patients sustained peri-implant humeral fractures, one of which required surgical fixation. Mean postoperative shoulder active range of motion was 56° in abduction and 58° in flexion. Twelve patients achieved hand-to-mouth. The mean Quick Disabilities of the Arm, Shoulder, and Hand score was 28. A significant positive correlation was found between the scapulohumeral fusion angle and postoperative active shoulder abduction and flexion. CONCLUSIONS: In this cohort, glenohumeral arthrodesis using a subacromial locking compression plate provided reliable bone union and a low complication rate. No patient required plate removal due to intolerance at the midterm follow-up. Scapulohumeral fusion angle was positively associated with postoperative active shoulder motion. This technique represents a useful option in selected patients with shoulder paralysis. TYPE OF STUDY/LEVEL OF EVIDENCE: Therapeutic IV.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42820882/",
+      "doi": "https://doi.org/10.1016/j.jhsa.2026.08.012"
+    },
+    {
+      "pmid": "42828806",
+      "title": "Clinically directed ultrasound in neurogenic thoracic outlet syndrome.",
+      "authors": [
+        "Ashley Simpson"
+      ],
+      "journal": "Journal of the neurological sciences",
+      "date": "2026 Sep 30",
+      "date_sort": "2026-09-30",
+      "abstract": "",
+      "article_type": "Letter",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42828806/",
+      "doi": "https://doi.org/10.1016/j.jns.2026.126194"
+    },
+    {
+      "pmid": "42942407",
+      "title": "Entrapment of the Median Nerve Following Elbow Dislocation in Children: A Case Series.",
+      "authors": [
+        "Nathaniel F R Huang",
+        "Kemble K Wang",
+        "Daniel J Wilks",
+        "Danielle Nizzero",
+        "Erich Rutz",
+        "Jason Harvey"
+      ],
+      "journal": "Medicina (Kaunas, Lithuania)",
+      "date": "2026 Sep 28",
+      "date_sort": "2026-09-28",
+      "abstract": "Background and Objectives: Median nerve entrapment following elbow dislocation is a very rare but serious condition in children. We describe four cases of median nerve entrapment, highlight diagnostic challenges, evaluate the impact of delayed treatment, and propose a treatment algorithm. Materials and Methods: A retrospective review of a consecutive case series of four children with median nerve entrapment following elbow dislocation was conducted. Clinical records, imaging, operative findings, and outcomes were reviewed. Results: In all patients, the causative injury was posterolateral elbow dislocation with an associated medial epicondyle fracture. Three patients had delayed diagnosis of their median nerve entrapment (at 10-31 months post-injury) and required nerve resection with sural nerve grafting; none achieved full neurological recovery. One patient underwent early exploration and decompression (at 4 days post-injury) and made a full recovery. Misattribution of neurological symptoms to transient neurapraxia, under-recognition of radiographic signs, and inadequate early advanced imaging contributed to delayed diagnosis and management. Magnetic resonance imaging was the most useful imaging modality for diagnosing median nerve entrapment, though initial reporting missed entrapment in one case. Conclusions: Prompt recognition and early surgical decompression are critical for optimal recovery in paediatric median nerve entrapment after elbow dislocation. Delayed treatment is associated with poor outcomes. We propose a treatment algorithm to guide management and improve outcomes.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42942407/",
+      "doi": "https://doi.org/10.3390/medicina62101876"
+    },
     {
       "pmid": "42806030",
       "title": "An anatomical study of the arcade of Frohse and the relationship with posterior interosseous nerve entrapment syndrome.",
@@ -116,20 +420,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1177/15385744261491474"
     },
     {
-      "pmid": "42764622",
-      "title": "Tried and True: The Supraclavicular Approach to Management of Thoracic Outlet Syndrome.",
-      "authors": [
-        "Brooks V Udelsman"
-      ],
-      "journal": "World journal of surgery",
-      "date": "2026 Sep 20",
-      "date_sort": "2026-09-20",
-      "abstract": "",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42764622/",
-      "doi": "https://doi.org/10.1002/wjs.70568"
-    },
-    {
       "pmid": "42764608",
       "title": "Predictors of Surgical Outcome in Thoracic Outlet Syndrome: Analysis of One Thousand Operated Cases Over 18 Years.",
       "authors": [
@@ -145,6 +435,20 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42764608/",
       "doi": "https://doi.org/10.1002/wjs.70565"
+    },
+    {
+      "pmid": "42764622",
+      "title": "Tried and True: The Supraclavicular Approach to Management of Thoracic Outlet Syndrome.",
+      "authors": [
+        "Brooks V Udelsman"
+      ],
+      "journal": "World journal of surgery",
+      "date": "2026 Sep 20",
+      "date_sort": "2026-09-20",
+      "abstract": "",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42764622/",
+      "doi": "https://doi.org/10.1002/wjs.70568"
     },
     {
       "pmid": "42763816",
@@ -225,6 +529,24 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.clinimag.2026.110958"
     },
     {
+      "pmid": "42890447",
+      "title": "From the Thoracic Outlet to the Brachial Plexus: A Rare Presentation of Pediatric Ewing Sarcoma.",
+      "authors": [
+        "Mahy Mohamed El Kerim",
+        "Manal Azizi",
+        "Amal Bennani",
+        "Imane Kamaoui",
+        "Ayad Ghanam"
+      ],
+      "journal": "Cureus",
+      "date": "2026 Sep 15",
+      "date_sort": "2026-09-15",
+      "abstract": "Ewing sarcoma of the chest wall (CWES) is a highly aggressive mesenchymal tumor, the incidence of which in children under five years of age remains extremely rare. Primary involvement of the first rib and the apex of the thorax presents specific anatomical challenges, leading to severe compressive complications at an early stage. We report the case of a four-year-and-two-month-old girl admitted for right-sided neuropathic arm pain that had been present for three months and was initially attributed to a minor trauma. The gradual onset of upper extremity muscle atrophy, motor deficit predominantly affecting the intrinsic muscles of the hand, supraclavicular swelling, and a nocturnal febrile syndrome prompted a cross-sectional imaging workup. A cervicothoracoabdominopelvic CT scan revealed a large necrotic mass in the right cervicothoracic region, arising from the first rib and compressing the trunks of the brachial plexus and the subclavian artery, causing collapse of the innominate venous trunk and intraspinal extension from C7 to T1. An ultrasound-guided percutaneous biopsy established the diagnosis of Ewing sarcoma (monomorphic round blue cells, CD99+, FLI-1+) and was genetically confirmed by detection of an EWSR1 gene rearrangement via fluorescence in situ hybridization (FISH). Systemic staging evaluation revealed no distant metastases. The onset of thoracic outlet syndrome in a very young child requires immediate consideration of a malignant apico-thoracic tumor as a possible cause. Multidisciplinary pediatric management combining early induction chemotherapy and an appropriate local control strategy is essential for achieving recurrence-free survival while minimizing irreversible functional sequelae.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42890447/",
+      "doi": "https://doi.org/10.7759/cureus.116315"
+    },
+    {
       "pmid": "42756933",
       "title": "Characterizing median nerve deformation and recovery processes in response to repeated isometric wrist torque exertions.",
       "authors": [
@@ -242,7 +564,7 @@ window.pubmedArticles = {
     },
     {
       "pmid": "42732805",
-      "title": "Midterm Outcomes after Delayed First Rib Resection for Acute Axillosubclavian Deep Vein Thrombosis in Paget-Schroetter Syndrome.",
+      "title": "Midterm outcomes after delayed first rib resection for acute axillosubclavian deep vein thrombosis in Paget-Schroetter syndrome.",
       "authors": [
         "Mohammed Alkhani",
         "Abdullah Alshehri",
@@ -256,7 +578,7 @@ window.pubmedArticles = {
       "journal": "Journal of vascular surgery. Venous and lymphatic disorders",
       "date": "2026 Sep 13",
       "date_sort": "2026-09-13",
-      "abstract": "INTRODUCTION: The standard treatment for axillosubclavian deep venous thrombosis (DVT) in Paget-Schroetter syndrome typically includes thrombolysis, first rib resection, and, when needed, percutaneous transluminal venoplasty (PTV) or stenting. Our institution adopted a simplified approach using anticoagulation alone followed by delayed first rib resection (3-6 months) without thrombolysis. This study evaluates its clinical effectiveness. METHODS: We conducted a retrospective cohort study of patients who underwent first-rib resection for upper-extremity DVT in Paget-Schroetter syndrome between January 2017 and July 2024, using a prospectively maintained database. The primary endpoint was postoperative clinical improvement. We also analyzed patient demographics, venous involvement, hypercoagulable status, and anticoagulation duration. RESULTS: Of 27 identified patients, 8 who underwent thrombolysis were excluded. Among the 19 patients (mean age 28.4 years; 13 males), all presented with arm swelling and pain. The subclavian vein was involved in 15 patients and the axillary vein in 4. Eleven patients were involved in competitive sports. Mean preoperative anticoagulation duration was 5.9 ± 2.1 months and was discontinued postoperatively. Most patients underwent transaxillary first rib resection. Postoperative duplex showed complete DVT resolution in 16 patients and partial or chronic DVT in 3. Four patients required intraoperative PTV for symptomatic stenosis. At a mean follow-up of 20.3 ± 22.1 months, 17 patients were symptom-free, while 2 required additional PTV. CONCLUSION: Anticoagulation followed by delayed first rib resection provides effective short-term symptom relief. Avoiding thrombolysis simplifies management and may reduce risks and costs while maintaining favorable outcomes. Further studies are needed to assess long-term efficacy.",
+      "abstract": "INTRODUCTION: The standard treatment for axillosubclavian deep venous thrombosis (DVT) in patients with Paget-Schroetter syndrome typically includes thrombolysis, first rib resection (FRR), and, when needed, percutaneous transluminal venoplasty (PTV) or stenting. Our institution adopted a simplified approach using anticoagulation alone followed by delayed FRR (3-6 months) without thrombolysis. This study evaluates its clinical effectiveness. METHODS: We conducted a retrospective cohort study of patients who underwent FRR for upper-extremity DVT in Paget-Schroetter syndrome between January 2017 and July 2024, using a prospectively maintained database. The primary end point was postoperative clinical improvement. We also analyzed patient demographics, venous involvement, hypercoagulable status, and anticoagulation duration. RESULTS: Of 27 identified patients, eight who underwent thrombolysis were excluded. Among the 19 patients (mean age, 28.4 years; 13 males), all presented with arm swelling and pain. The subclavian vein was involved in 15 patients and the axillary vein in four. Eleven patients were involved in competitive sports. Mean preoperative anticoagulation duration was 5.9 ± 2.1 months and was discontinued postoperatively. Most patients underwent transaxillary FRR. Postoperative duplex showed complete DVT resolution in 16 patients and partial or chronic DVT in three. Four patients required intraoperative PTV for symptomatic stenosis. At a mean follow-up of 20.3 ± 22.1 months, 17 patients were symptom-free, whereas two patients required additional PTV. CONCLUSIONS: Anticoagulation followed by delayed FRR provides effective short-term symptom relief. Avoiding thrombolysis simplifies management and may reduce risks and costs while maintaining favorable outcomes. Further studies are needed to assess long-term efficacy.",
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42732805/",
       "doi": "https://doi.org/10.1016/j.jvsv.2026.102622"
@@ -298,6 +620,23 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1097/GOX.0000000000008122"
     },
     {
+      "pmid": "42846903",
+      "title": "Effort-Related Upper Extremity Deep Vein Thrombosis: A Case Series of Three Patients With Paget-Schröetter Syndrome Managed in Acute Care Settings.",
+      "authors": [
+        "Madhura VadlamudiChandrashekar",
+        "Jainy Parikh",
+        "Hira Sheheryar",
+        "Mohiuddin Sharief"
+      ],
+      "journal": "Cureus",
+      "date": "2026 Sep 7",
+      "date_sort": "2026-09-07",
+      "abstract": "Paget-Schröetter syndrome (PSS), also known as effort thrombosis, is a rare form of primary upper extremity deep vein thrombosis (UEDVT) caused by repetitive upper limb activity and/or venous thoracic outlet compression. Delayed recognition may result in pulmonary embolism, post-thrombotic syndrome, and chronic venous obstruction. We present three cases of effort-related UEDVT diagnosed in acute care settings with varying clinical presentations and management strategies. The first case involved a 78-year-old man who developed acute left upper limb swelling following prolonged gardening activity. The second case concerned a 45-year-old woman who presented with progressive left arm swelling after repetitive shoulder movements during Pilates. The third case involved a 27-year-old male athlete whose initial presentation mimicked a musculoskeletal injury before extensive subclavian and axillary vein thrombosis was identified. All patients underwent duplex ultrasonography confirming upper extremity venous thrombosis and received therapeutic anticoagulation. One patient was offered catheter-directed thrombectomy but elected conservative treatment. None demonstrated definitive thoracic outlet syndrome on subsequent investigations. Follow-up imaging demonstrated either re-canalization or complete resolution of thrombosis. These cases highlight the diverse presentations of effort-related UEDVT and emphasize the importance of maintaining a high index of suspicion, even in the absence of obvious swelling or traditional thrombotic risk factors. Early imaging and vascular specialist involvement are essential for optimal outcomes.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42846903/",
+      "doi": "https://doi.org/10.7759/cureus.115886"
+    },
+    {
       "pmid": "42665257",
       "title": "Safety of Catheter Directed Thrombolysis for Acute Primary Subclavian Vein Thrombosis.",
       "authors": [
@@ -335,6 +674,24 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.jns.2026.126165"
     },
     {
+      "pmid": "42830999",
+      "title": "The Interscalene Triangle: A Cadaveric Dissection of a Critical Neurovascular Corridor at the Root of the Neck.",
+      "authors": [
+        "Rhyan Ouaddane Alami",
+        "Abdesslam Bouassria",
+        "Soufiane Mellas",
+        "Mustapha Elkouache",
+        "Khalid Chakour"
+      ],
+      "journal": "Cureus",
+      "date": "2026 Sep 4",
+      "date_sort": "2026-09-04",
+      "abstract": "The interscalene triangle is a key cervicothoracic gateway bounded by the anterior and middle scalene muscles and the first rib. It transmits the roots and trunks of the brachial plexus (C5-T1) and the subclavian artery (SA), while the subclavian vein (SV) courses anterior to the anterior scalene muscle and the phrenic nerve (PN) descends along its anterior surface. Cadaveric dissection highlights these critical topographic relationships, providing an anatomical basis for understanding thoracic outlet syndrome, optimizing ultrasound-guided regional anesthesia, and minimizing the risk of iatrogenic nerve injury during cervicothoracic surgery.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42830999/",
+      "doi": "https://doi.org/10.7759/cureus.115760"
+    },
+    {
       "pmid": "42697314",
       "title": "The Intersection of Hypermobile Ehlers-Danlos Syndrome and Thoracic Outlet Syndrome.",
       "authors": [
@@ -347,7 +704,7 @@ window.pubmedArticles = {
       "journal": "Annals of vascular surgery",
       "date": "2026 Sep 4",
       "date_sort": "2026-09-04",
-      "abstract": "OBJECTIVE: Hypermobile Ehlers-Danlos Syndrome (hEDS) is a rare disorder resulting in joint hypermobility. Thoracic Outlet Syndrome (TOS) is an uncommon compressive disorder affecting neurovascular structures of the upper limb. The coincidence of these syndromes may affect the prognosis of interventions for TOS. The aim of this study was to characterize the presentation, evaluation, and surgical outcomes in patients with hEDS and TOS. METHODS: A retrospective review of clinical encounters from January 2024 to January 2026 was conducted, identifying patients with hEDS and TOS. Medical records were reviewed for demographics, comorbid conditions, medications, allergies, clinical presentation testing, and surgical outcomes. Standardized outcome measures (Quick DASH, Derkash Score) were employed. RESULTS: Approximately 1400 encounters occurred for TOS during the study period. Of these, 28 subjects with hEDS were identified: 2 with venous TOS (VTOS) and 26 with neurogenic TOS (NTOS). The average age at presentation was 35.5 years (range 12-64). Patients were predominantly women, (n=22, 78.6%). TOS etiology included spontaneous onset in 12 (42.8%), repetitive motion injury in 8 (28.6%), accidents in 5 (17.9%), and sports-related in 3 (10.7%). The average number of medical problems listed was 15.8 (range 0-36), medical diagnoses 11.5 (range 0-43), medications 12.4 (range 0-41), allergies 3.5 (range 0-25), and prior surgeries 6.8 (range 0-35). Patients had undergone an average of 4.6 (range 1-18) upper extremity orthopedic procedures. Sixteen patients underwent TOS surgical decompression: 2 VTOS and 14 NTOS. A total of 19 operations were performed. Patients with VTOS underwent one operation each. Of 14 NTOS patients, all underwent first rib resection (FRR); 2 required bilateral FRR, 3 required scalene resections, and 12 underwent pectoralis minor tenotomies. Outcomes were rated as resolved (18.8%), improved (62.5%), unchanged (6.3%), worsened (6.3%), or complicated by venous restenosis (6.3%). The combined endpoint of resolved/improved accounted for 81.3% of surgical cases. Quick DASH scores improved from 69.3 to 44.3 (p=0.019) and Derkash scores improved from 2.0 to 3.06 (p<0.001). CONCLUSION: Patients with hEDS and TOS have a broad spectrum of presentation, this is reflected in the high incidence of significant comorbidities which may affect presentation of upper extremity symptoms, and adversely affect the outcomes of surgery for TOS. Despite the impact of comorbidities, surgical intervention for TOS showed statistically significant improvement in outcomes based on standardized metrics.",
+      "abstract": "BACKGROUND: Hypermobile Ehlers-Danlos syndrome (hEDS) is a rare disorder resulting in joint hypermobility. Thoracic outlet syndrome (TOS) is an uncommon compressive disorder affecting neurovascular structures of the upper limb. The coincidence of these syndromes may affect the prognosis of interventions for TOS. The aim of this study was to characterize the presentation, evaluation, and surgical outcomes in patients with hEDS and TOS. METHODS: A retrospective review of clinical encounters from January 2024 to January 2026 was conducted, identifying patients with hEDS and TOS. Medical records were reviewed for demographics, comorbid conditions, medications, allergies, clinical presentation testing, and surgical outcomes. Standardized outcome measures (QuickDASH, Derkash Score) were employed. RESULTS: Approximately 1,400 encounters occurred for TOS during the study period. Of these, 28 subjects with hEDS were identified: 2 with venous TOS (VTOS) and 26 with neurogenic TOS (NTOS). The average age at presentation was 35.5 years (range 12-64). Patients were predominantly women (n = 22, 78.6%). TOS etiology included spontaneous onset in 12 (42.8%), repetitive motion injury in 8 (28.6%), accidents in 5 (17.9%), and sports-related in 3 (10.7%). The average number of medical problems listed was 15.8 (range 0-36), medical diagnoses 11.5 (range 0-43), medications 12.4 (range 0-41), allergies 3.5 (range 0-25), and prior surgeries 6.8 (range 0-35). Patients had undergone an average of 4.6 (range 1-18) upper extremity orthopedic procedures. Sixteen patients underwent TOS surgical decompression: 2 VTOS and 14 NTOS. A total of 19 operations were performed. Patients with VTOS underwent one operation each. Of 14 NTOS patients, all underwent first rib resection (FRR); 2 required bilateral FRR, 3 required scalene resections, and 12 underwent pectoralis minor tenotomies. Outcomes were rated as resolved (18.8%), improved (62.5%), unchanged (6.3%), worsened (6.3%), or complicated by venous restenosis (6.3%). The combined endpoint of resolved/improved accounted for 81.3% of surgical cases. QuickDASH (Disabilities of the Arm, Shoulder and Hand) scores improved from 69.3 to 44.3 (P = 0.019) and Derkash scores improved from 2.0 to 3.06 (P < 0.001). CONCLUSION: Patients with hEDS and TOS have a broad spectrum of presentation, this is reflected in the high incidence of significant comorbidities, which may affect presentation of upper extremity symptoms, and adversely affect the outcomes of surgery for TOS. Despite the impact of comorbidities, surgical intervention for TOS showed statistically significant improvement in outcomes based on standardized metrics.",
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42697314/",
       "doi": "https://doi.org/10.1016/j.avsg.2026.08.046"
@@ -370,6 +727,37 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42678261/",
       "doi": "https://doi.org/10.1148/radiol.254051"
+    },
+    {
+      "pmid": "42874092",
+      "title": "Combining Pharmacological Therapy and Ultrasound-Guided Botulinum Toxin Injection Resulted in Clinical Improvement in Bilateral Arterial-Neurogenic Thoracic Outlet Syndrome: A Case Report.",
+      "authors": [
+        "Andrea Garau",
+        "Bruna Denotti",
+        "Valentina Garau",
+        "Sara Maria Pintus"
+      ],
+      "journal": "Pain medicine case reports",
+      "date": "2026 Sep",
+      "date_sort": "2026-09-01",
+      "abstract": "BACKGROUND: Thoracic outlet syndrome (TOS) results from compression of the brachial plexus and/or the subclavian vessels. Botulinum toxin (BTX) has been shown to be useful in TOS both as a predictor of surgical outcome and as a therapeutic option. CASE REPORT: We present the case of a 21-year-old woman with a rare form of bilateral TOS with combined arterial and neurogenic involvement. After surgical treatment on the right side, the patient developed symptoms on the left side. We adopted a multimodal therapeutic approach that effectively reduced her symptoms and improved her quality of life. CONCLUSIONS: Our case suggests that alleviating neurovascular compression with BTX, together with pharmacological agents that modulate pain pathways, may lead to clinical improvement, even in complex and poorly documented cases of TOS.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42874092/"
+    },
+    {
+      "pmid": "42825204",
+      "title": "Persistent Post-traumatic Upper Limb Pain and Paraesthesia Following a Fall on an Outstretched Hand: A Case of Inconclusive Localisation.",
+      "authors": [
+        "Emily R Kemp",
+        "Aidan G Ginns"
+      ],
+      "journal": "Cureus",
+      "date": "2026 Sep 1",
+      "date_sort": "2026-09-01",
+      "abstract": "Persistent upper limb pain following trauma can present a diagnostic challenge, particularly when clinical findings and investigations are discordant. We report the case of a 31-year-old female patient with persistent right upper limb and anterior chest wall pain associated with sensory disturbance in a multi-regional distribution, following a fall on an outstretched hand (FOOSH). Five years after the initial injury, the patient's symptoms, pain severity, functional limitations and neurological findings remained unchanged despite extensive conservative and interventional management, including physiotherapy, pharmacological treatment, corticosteroid injections, manipulation under anaesthesia and specialist multidisciplinary review. Magnetic resonance imaging (MRI) demonstrated no structural abnormality or nerve root compression sufficient to explain the patient's presentation, while electromyography (EMG) demonstrated findings suggestive of a mild T1 radiculopathy. These findings were not fully concordant with the clinical presentation. Clinicians should consider a broad differential diagnosis and carefully correlate clinical findings with imaging and electrodiagnostic studies when evaluating persistent post-traumatic upper limb pain.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42825204/",
+      "doi": "https://doi.org/10.7759/cureus.115575"
     },
     {
       "pmid": "42784120",
@@ -680,6 +1068,24 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.7759/cureus.114205"
     },
     {
+      "pmid": "42547108",
+      "title": "Response to Letter to the Editor \"The Association of Long Thoracic Nerve Variants With Medial Scapular Winging on Thoracic Outlet Syndrome: A Clinical and Anatomical Study\".",
+      "authors": [
+        "Madi El Haj",
+        "Shaul Beyth",
+        "Robert R Hagan",
+        "Sofia A Vorobeitchik",
+        "Harvey Chim"
+      ],
+      "journal": "The Journal of hand surgery",
+      "date": "2026 Aug",
+      "date_sort": "2026-08-01",
+      "abstract": "",
+      "article_type": "Letter",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42547108/",
+      "doi": "https://doi.org/10.1016/j.jhsa.2026.04.018"
+    },
+    {
       "pmid": "42546533",
       "title": "Clinical predictors of pain 24 Months after intraoperative intercostal nerve Cryoanalgesia for anatomical lung resection.",
       "authors": [
@@ -712,38 +1118,6 @@ window.pubmedArticles = {
       "article_type": "Letter",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42547107/",
       "doi": "https://doi.org/10.1016/j.jhsa.2026.04.017"
-    },
-    {
-      "pmid": "42547108",
-      "title": "Response to Letter to the Editor \"The Association of Long Thoracic Nerve Variants With Medial Scapular Winging on Thoracic Outlet Syndrome: A Clinical and Anatomical Study\".",
-      "authors": [
-        "Madi El Haj",
-        "Shaul Beyth",
-        "Robert R Hagan",
-        "Sofia A Vorobeitchik",
-        "Harvey Chim"
-      ],
-      "journal": "The Journal of hand surgery",
-      "date": "2026 Aug",
-      "date_sort": "2026-08-01",
-      "abstract": "",
-      "article_type": "Letter",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42547108/",
-      "doi": "https://doi.org/10.1016/j.jhsa.2026.04.018"
-    },
-    {
-      "pmid": "42565298",
-      "title": "[White discolouration of the fingers in a young man].",
-      "authors": [
-        "Jeroen Kruidenier",
-        "R B M van Tongeren"
-      ],
-      "journal": "Nederlands tijdschrift voor geneeskunde",
-      "date": "2026 Jul 29",
-      "date_sort": "2026-07-29",
-      "abstract": "A 26-year-old, healthy man develops complaints of his right hand, consisting of pain, paresthesia and a white discolouration. Accessory cervical ribs were detected and the patient was referred to a specialised centre for thoracic outlet syndrome, where he was successfully treated.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42565298/"
     },
     {
       "pmid": "42756596",
@@ -779,6 +1153,20 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42521295/",
       "doi": "https://doi.org/10.3340/jkns.2026.0135"
+    },
+    {
+      "pmid": "42565298",
+      "title": "[White discolouration of the fingers in a young man].",
+      "authors": [
+        "Jeroen Kruidenier",
+        "R B M van Tongeren"
+      ],
+      "journal": "Nederlands tijdschrift voor geneeskunde",
+      "date": "2026 Jul 29",
+      "date_sort": "2026-07-29",
+      "abstract": "A 26-year-old, healthy man develops complaints of his right hand, consisting of pain, paresthesia and a white discolouration. Accessory cervical ribs were detected and the patient was referred to a specialised centre for thoracic outlet syndrome, where he was successfully treated.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42565298/"
     },
     {
       "pmid": "42498841",
@@ -837,21 +1225,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1227/ons.0000000000002148"
     },
     {
-      "pmid": "42610024",
-      "title": "Attempted Restoration of Elbow Flexion in Suspected Parsonage-Turner Syndrome Using the Oberlin Procedure: A Case Report With Pending Outcomes.",
-      "authors": [
-        "Quinn M Jackson",
-        "Stephen S Burks"
-      ],
-      "journal": "Cureus",
-      "date": "2026 Jul 18",
-      "date_sort": "2026-07-18",
-      "abstract": "Parsonage-Turner syndrome (PTS) can present with upper extremity weakness that overlaps clinically with traumatic upper-trunk brachial plexus injury, cervical radiculopathy, and shoulder pathology. Although many patients improve with conservative management, persistent paralysis of elbow flexion after a defined period of observation creates a difficult management decision. In selected patients with preserved donor nerve function and no evidence of meaningful reinnervation, distal nerve transfer may be considered to attempt restoration of elbow flexion. A 58-year-old right-hand-dominant man developed progressive right upper extremity weakness after a skiing accident in which he fell onto his right shoulder and was initially diagnosed with a rotator cuff tear. He later sustained a second fall onto his left palm. The differential diagnosis included traumatic upper-trunk brachial plexus injury, cervical radiculopathy related to prior cervical surgery, rotator cuff pathology, recurrent tendon injury, and PTS or idiopathic brachial neuritis. Suspicion for PTS was supported by delayed progression of weakness after the inciting event, absence of a compressive cervical lesion, electrodiagnostic denervation in the musculocutaneous distribution, and preserved median and ulnar donor function. Although he reported dropping objects and difficulty using the right hand during daily tasks, formal distal motor testing showed preserved finger flexion and abduction. After six months of observation and therapy without recovery of antigravity elbow flexion, surgical exploration was performed. A double fascicular transfer was completed using the flexor carpi radialis fascicle of the median nerve to the biceps branch of the musculocutaneous nerve and the flexor carpi ulnaris fascicle of the ulnar nerve to the brachialis branch of the musculocutaneous nerve. The immediate postoperative course was stable with preserved donor motor function. Follow-up is not yet available. This case describes the attempted restoration of elbow flexion in a suspected non-recovering PTS using a double fascicular transfer. Because long-term functional outcome data are pending, the report emphasizes diagnostic uncertainty, careful documentation of failed recovery, preservation of donor function, and the need to balance continued observation against the risk of delayed reinnervation.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42610024/",
-      "doi": "https://doi.org/10.7759/cureus.112916"
-    },
-    {
       "pmid": "42494878",
       "title": "A case of Klippel-Feil syndrome with adult-onset neurological symptoms.",
       "authors": [
@@ -868,6 +1241,21 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.radcr.2026.06.132"
     },
     {
+      "pmid": "42610024",
+      "title": "Attempted Restoration of Elbow Flexion in Suspected Parsonage-Turner Syndrome Using the Oberlin Procedure: A Case Report With Pending Outcomes.",
+      "authors": [
+        "Quinn M Jackson",
+        "Stephen S Burks"
+      ],
+      "journal": "Cureus",
+      "date": "2026 Jul 18",
+      "date_sort": "2026-07-18",
+      "abstract": "Parsonage-Turner syndrome (PTS) can present with upper extremity weakness that overlaps clinically with traumatic upper-trunk brachial plexus injury, cervical radiculopathy, and shoulder pathology. Although many patients improve with conservative management, persistent paralysis of elbow flexion after a defined period of observation creates a difficult management decision. In selected patients with preserved donor nerve function and no evidence of meaningful reinnervation, distal nerve transfer may be considered to attempt restoration of elbow flexion. A 58-year-old right-hand-dominant man developed progressive right upper extremity weakness after a skiing accident in which he fell onto his right shoulder and was initially diagnosed with a rotator cuff tear. He later sustained a second fall onto his left palm. The differential diagnosis included traumatic upper-trunk brachial plexus injury, cervical radiculopathy related to prior cervical surgery, rotator cuff pathology, recurrent tendon injury, and PTS or idiopathic brachial neuritis. Suspicion for PTS was supported by delayed progression of weakness after the inciting event, absence of a compressive cervical lesion, electrodiagnostic denervation in the musculocutaneous distribution, and preserved median and ulnar donor function. Although he reported dropping objects and difficulty using the right hand during daily tasks, formal distal motor testing showed preserved finger flexion and abduction. After six months of observation and therapy without recovery of antigravity elbow flexion, surgical exploration was performed. A double fascicular transfer was completed using the flexor carpi radialis fascicle of the median nerve to the biceps branch of the musculocutaneous nerve and the flexor carpi ulnaris fascicle of the ulnar nerve to the brachialis branch of the musculocutaneous nerve. The immediate postoperative course was stable with preserved donor motor function. Follow-up is not yet available. This case describes the attempted restoration of elbow flexion in a suspected non-recovering PTS using a double fascicular transfer. Because long-term functional outcome data are pending, the report emphasizes diagnostic uncertainty, careful documentation of failed recovery, preservation of donor function, and the need to balance continued observation against the risk of delayed reinnervation.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42610024/",
+      "doi": "https://doi.org/10.7759/cureus.112916"
+    },
+    {
       "pmid": "42479801",
       "title": "Anaesthesia for laryngotracheal surgery in children: a narrative review.",
       "authors": [
@@ -880,7 +1268,7 @@ window.pubmedArticles = {
       "date": "2026 Jul 17",
       "date_sort": "2026-07-17",
       "abstract": "PURPOSE OF REVIEW: This review integrates recent literature on paediatric laryngotracheal surgery, focusing on surgical techniques, anaesthetic management and ventilation strategies in the shared-airway setting. Its scope includes common airway pathologies, evolving reconstructive options and contemporary perioperative approaches, aiming to provide a practical, multidisciplinary framework for clinicians. RECENT FINDINGS: Recent evidence highlights a shift toward lesion-specific reconstruction, including expanded endoscopic techniques, posterior cricoid split with rib grafting and refined indications for single-stage reconstruction versus cricotracheal resection. Anaesthetic practice is moving toward adaptive ventilation strategies - spontaneous ventilation, high-flow nasal oxygen-assisted apnoea, supraglottic jet ventilation and controlled ventilation - selected according to physiology and surgical phase. Emphasis on first-attempt airway success, preoxygenation and multidisciplinary coordination reflects growing recognition of the high-risk nature of these procedures. SUMMARY: Paediatric laryngotracheal surgery demands meticulous planning, flexible airway strategies and close surgeon-anaesthetist collaboration. Individualised ventilation, careful oxygenation and postoperative vigilance remain central to optimising outcomes. The evolving trend toward personalised, physiology-protective management underscores the need for teams proficient in multiple airway techniques.",
-      "article_type": "Research",
+      "article_type": "Review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42479801/",
       "doi": "https://doi.org/10.1097/ACO.0000000000001689"
     },
@@ -972,6 +1360,21 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1007/s00270-026-04499-z"
     },
     {
+      "pmid": "42439879",
+      "title": "An Anatomic Study of Contralateral C7 Nerve Transfer Through a Combined Anterior Supraclavicular Triangle and Posterior Interspinous Tunnel Approach Under Microscopy.",
+      "authors": [
+        "Sen Jiang",
+        "Hengzhu Zhang"
+      ],
+      "journal": "The Journal of craniofacial surgery",
+      "date": "2026 Jul 13",
+      "date_sort": "2026-07-13",
+      "abstract": "OBJECTIVE: To investigate the anatomic feasibility and technical characteristics of a modified contralateral C7 nerve transfer through a combined anterior supraclavicular triangle and posterior C6-C7 interspinous tunnel approach under microscopy. This study aims to provide a modified surgical technique with minimized trauma and a safer pathway for treating conditions such as upper limb spastic hemiplegia following stroke. METHODS: The modified contralateral C7 nerve transfer was simulated on 8 fresh adult head-neck specimens. For the anterior approach, a 5 cm straight incision was made in the supraclavicular triangle on the healthy side. The brachial plexus was microsurgically dissected through a supraclavicular route to identify and mobilize the middle trunk, which was then transected distal to its bifurcation into anterior and posterior divisions. For the posterior approach, a midline posterior incision was made to expose the C6-T1 laminae and facet joints. Bilateral C7 transverse processes were drilled to enhance C7 nerve root exposure. A C6-C7 interspinous tunnel was created, through which the contralateral C7 nerve was routed to the affected side for tension-free end-to-end coaptation. Key anatomic parameters, including nerve transfer distance and usable nerve length, were measured and compared before and after drilling the transverse processes. RESULTS: The anterior supraclavicular small incision effectively exposed the middle trunk of the brachial plexus. With the midpoint of the clavicle as the reference, the bifurcation of the middle trunk was located along a line deviated 38.7±4.0 degrees laterally from the perpendicular line from the clavicular midpoint to the middle trunk. The posterior approach confirmed that drilling the C7 transverse processes significantly reduced the nerve transfer distance (7.2±0.4 versus 6.1±0.2 cm, P<0.001) and increased the usable nerve length (7.1±0.3 versus 8.3±0.4 cm, P<0.001). The C6-C7 interspinous tunnel width (4.2±0.3 mm) was sufficient to accommodate the C7 nerve (diameter 3.2±0.4 mm) without compression. After removal of the transverse process, the contralateral C7 nerve root has sufficient length to allow transfer through the interspinous tunnel to the opposite side (6.1±0.2 versus 8.3±0.4 cm, P<0.001), ultimately achieving tension-free and nonrotated end-to-end coaptation of bilateral C7 nerves posterior to the facet joints. CONCLUSION: This study demonstrates the anatomic feasibility of the modified contralateral C7 nerve transfer through a combined microscopic anterior supraclavicular triangle and posterior interspinous tunnel approach. The technique reduces trauma through a small anterior incision, utilizes a stable posterior interspinous tunnel to prevent nerve compression, and optimizes the transfer route and coaptation conditions by drilling the transverse processes, thereby providing a reliable anatomic basis for clinical application.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42439879/",
+      "doi": "https://doi.org/10.1097/SCS.0000000000013112"
+    },
+    {
       "pmid": "42583424",
       "title": "The role of thoracoplasty in modern thoracic surgery: a narrative review with three illustrative cases.",
       "authors": [
@@ -1013,19 +1416,20 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.3389/fnagi.2026.1846209"
     },
     {
-      "pmid": "42439879",
-      "title": "An Anatomic Study of Contralateral C7 Nerve Transfer Through a Combined Anterior Supraclavicular Triangle and Posterior Interspinous Tunnel Approach Under Microscopy.",
+      "pmid": "42434080",
+      "title": "Management of Supraclavicular Nerve Transection With Regenerative Peripheral Nerve Interface During Neurogenic Thoracic Outlet Decompression.",
       "authors": [
-        "Sen Jiang",
-        "Hengzhu Zhang"
+        "Samantha Cervantes Valadez",
+        "Alexa de la Fuente Hagopian",
+        "Anthony Echo"
       ],
-      "journal": "The Journal of craniofacial surgery",
-      "date": "2026 Jul 13",
-      "date_sort": "2026-07-13",
-      "abstract": "OBJECTIVE: To investigate the anatomic feasibility and technical characteristics of a modified contralateral C7 nerve transfer through a combined anterior supraclavicular triangle and posterior C6-C7 interspinous tunnel approach under microscopy. This study aims to provide a modified surgical technique with minimized trauma and a safer pathway for treating conditions such as upper limb spastic hemiplegia following stroke. METHODS: The modified contralateral C7 nerve transfer was simulated on 8 fresh adult head-neck specimens. For the anterior approach, a 5 cm straight incision was made in the supraclavicular triangle on the healthy side. The brachial plexus was microsurgically dissected through a supraclavicular route to identify and mobilize the middle trunk, which was then transected distal to its bifurcation into anterior and posterior divisions. For the posterior approach, a midline posterior incision was made to expose the C6-T1 laminae and facet joints. Bilateral C7 transverse processes were drilled to enhance C7 nerve root exposure. A C6-C7 interspinous tunnel was created, through which the contralateral C7 nerve was routed to the affected side for tension-free end-to-end coaptation. Key anatomic parameters, including nerve transfer distance and usable nerve length, were measured and compared before and after drilling the transverse processes. RESULTS: The anterior supraclavicular small incision effectively exposed the middle trunk of the brachial plexus. With the midpoint of the clavicle as the reference, the bifurcation of the middle trunk was located along a line deviated 38.7±4.0 degrees laterally from the perpendicular line from the clavicular midpoint to the middle trunk. The posterior approach confirmed that drilling the C7 transverse processes significantly reduced the nerve transfer distance (7.2±0.4 versus 6.1±0.2 cm, P<0.001) and increased the usable nerve length (7.1±0.3 versus 8.3±0.4 cm, P<0.001). The C6-C7 interspinous tunnel width (4.2±0.3 mm) was sufficient to accommodate the C7 nerve (diameter 3.2±0.4 mm) without compression. After removal of the transverse process, the contralateral C7 nerve root has sufficient length to allow transfer through the interspinous tunnel to the opposite side (6.1±0.2 versus 8.3±0.4 cm, P<0.001), ultimately achieving tension-free and nonrotated end-to-end coaptation of bilateral C7 nerves posterior to the facet joints. CONCLUSION: This study demonstrates the anatomic feasibility of the modified contralateral C7 nerve transfer through a combined microscopic anterior supraclavicular triangle and posterior interspinous tunnel approach. The technique reduces trauma through a small anterior incision, utilizes a stable posterior interspinous tunnel to prevent nerve compression, and optimizes the transfer route and coaptation conditions by drilling the transverse processes, thereby providing a reliable anatomic basis for clinical application.",
+      "journal": "Plastic and reconstructive surgery. Global open",
+      "date": "2026 Jul 10",
+      "date_sort": "2026-07-10",
+      "abstract": "BACKGROUND: Chronic pain is a known complication following neurogenic thoracic outlet syndrome (nTOS) procedures, often resulting from supraclavicular nerve (SCN) injury and neuroma formation. Despite its clinical significance, there is limited literature on techniques to address the SCN in nTOS surgery. This study evaluates the use of regenerative peripheral nerve interface (RPNI) to mitigate neuropathic pain and reduce the risk of symptomatic neuroma formation when the SCN is divided during nTOS surgery. METHODS: A retrospective review was conducted of 12 patients who underwent supraclavicular nTOS surgery with RPNI of the SCN between 2021 and 2024. The SCN and its branches were coapted to an autologous free muscle graft, secured within its epimysium, and folded to complete the RPNI. The omohyoid was used as the donor muscle in most cases. RESULTS: A total of 12 patients (median age 32 y) underwent SCN RPNI at the time of nTOS decompression. The omohyoid was used in 7 cases, the scalene in 3, the trapezius in 1, and the sternocleidomastoid in 1. At follow-up (mean 11 mo), most patients reported improvement in nTOS-related symptoms. Five patients, all with prior nTOS surgery, reported persistent discomfort reflecting ongoing nTOS rather than new focal supraclavicular neuropathic pain. No clinical symptoms characteristic of supraclavicular neuromas were observed at short-term follow-up. CONCLUSIONS: RPNI of the SCN is a feasible adjunct during supraclavicular nTOS when the nerve must be divided, with no clinically evident neuromas observed at short-term follow-up. Larger controlled studies with standardized outcome measures are needed to clarify its independent impact.",
       "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42439879/",
-      "doi": "https://doi.org/10.1097/SCS.0000000000013112"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42434080/",
+      "doi": "https://doi.org/10.1097/GOX.0000000000007917"
     },
     {
       "pmid": "42454012",
@@ -1046,20 +1450,25 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.2147/JPR.S609709"
     },
     {
-      "pmid": "42434080",
-      "title": "Management of Supraclavicular Nerve Transection With Regenerative Peripheral Nerve Interface During Neurogenic Thoracic Outlet Decompression.",
+      "pmid": "42420122",
+      "title": "The position of the head influences the degree of subclavian artery stenosis during dynamic CT angiography in patients with thoracic outlet syndrome: Implications for imaging protocols.",
       "authors": [
-        "Samantha Cervantes Valadez",
-        "Alexa de la Fuente Hagopian",
-        "Anthony Echo"
+        "Raja Noureddine",
+        "Mohammed Yassine",
+        "Fatma Boubaker",
+        "Nicolas Douis",
+        "Pedro Augusto Gondim Teixeira",
+        "Maxime Clara",
+        "Alain Blum",
+        "Romain Gillet"
       ],
-      "journal": "Plastic and reconstructive surgery. Global open",
-      "date": "2026 Jul 10",
-      "date_sort": "2026-07-10",
-      "abstract": "BACKGROUND: Chronic pain is a known complication following neurogenic thoracic outlet syndrome (nTOS) procedures, often resulting from supraclavicular nerve (SCN) injury and neuroma formation. Despite its clinical significance, there is limited literature on techniques to address the SCN in nTOS surgery. This study evaluates the use of regenerative peripheral nerve interface (RPNI) to mitigate neuropathic pain and reduce the risk of symptomatic neuroma formation when the SCN is divided during nTOS surgery. METHODS: A retrospective review was conducted of 12 patients who underwent supraclavicular nTOS surgery with RPNI of the SCN between 2021 and 2024. The SCN and its branches were coapted to an autologous free muscle graft, secured within its epimysium, and folded to complete the RPNI. The omohyoid was used as the donor muscle in most cases. RESULTS: A total of 12 patients (median age 32 y) underwent SCN RPNI at the time of nTOS decompression. The omohyoid was used in 7 cases, the scalene in 3, the trapezius in 1, and the sternocleidomastoid in 1. At follow-up (mean 11 mo), most patients reported improvement in nTOS-related symptoms. Five patients, all with prior nTOS surgery, reported persistent discomfort reflecting ongoing nTOS rather than new focal supraclavicular neuropathic pain. No clinical symptoms characteristic of supraclavicular neuromas were observed at short-term follow-up. CONCLUSIONS: RPNI of the SCN is a feasible adjunct during supraclavicular nTOS when the nerve must be divided, with no clinically evident neuromas observed at short-term follow-up. Larger controlled studies with standardized outcome measures are needed to clarify its independent impact.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42434080/",
-      "doi": "https://doi.org/10.1097/GOX.0000000000007917"
+      "journal": "Diagnostic and interventional imaging",
+      "date": "2026 Jul 8",
+      "date_sort": "2026-07-08",
+      "abstract": "",
+      "article_type": "Letter",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42420122/",
+      "doi": "https://doi.org/10.1016/j.diii.2026.07.001"
     },
     {
       "pmid": "42419663",
@@ -1084,27 +1493,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.jvs.2026.06.158"
     },
     {
-      "pmid": "42420122",
-      "title": "The position of the head influences the degree of subclavian artery stenosis during dynamic CT angiography in patients with thoracic outlet syndrome: Implications for imaging protocols.",
-      "authors": [
-        "Raja Noureddine",
-        "Mohammed Yassine",
-        "Fatma Boubaker",
-        "Nicolas Douis",
-        "Pedro Augusto Gondim Teixeira",
-        "Maxime Clara",
-        "Alain Blum",
-        "Romain Gillet"
-      ],
-      "journal": "Diagnostic and interventional imaging",
-      "date": "2026 Jul 8",
-      "date_sort": "2026-07-08",
-      "abstract": "",
-      "article_type": "Letter",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42420122/",
-      "doi": "https://doi.org/10.1016/j.diii.2026.07.001"
-    },
-    {
       "pmid": "42558539",
       "title": "Post-surgical Brachial Plexopathy.",
       "authors": [
@@ -1119,23 +1507,6 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42558539/",
       "doi": "https://doi.org/10.7759/cureus.112109"
-    },
-    {
-      "pmid": "42391168",
-      "title": "Imaging of cervicothoracic junction anatomical variation in neurogenic thoracic outlet syndrome: A scoping review protocol.",
-      "authors": [
-        "Hugo O H Beaumont",
-        "George Slade",
-        "Hazel Brown",
-        "Tom J Quick"
-      ],
-      "journal": "PloS one",
-      "date": "2026 Jul 2",
-      "date_sort": "2026-07-02",
-      "abstract": "OBJECTIVE: The objective of this scoping review is to systematically map the extent and nature of the literature on the use of imaging for assessing cervicothoracic junction anatomical variation in patients with neurogenic thoracic outlet syndrome. INTRODUCTION: Neurogenic thoracic outlet syndrome is a complex, disputed diagnosis that lacks a definitive gold-standard test, despite being the most common thoracic outlet syndrome subtype. Imaging is essential for identifying anatomical variations, such as cervical ribs, and excluding competing diagnoses. This review aims to clarify how imaging modalities are utilized to describe, classify, and assess these anatomical variations, and how these findings are explicitly linked to diagnosis or management. SELECTION CRITERIA: This review will consider studies that include patients with neurogenic thoracic outlet syndrome and evaluate the role of imaging in assessing anatomical variations at the cervicothoracic junction. All study designs, including reviews, quantitative, and descriptive studies, will be considered. This review will exclude studies where the primary focus is the diagnosis of arterial or venous thoracic outlet syndrome using vascular imaging modalities. METHODS: The search strategy will employ a three-step process, developed in consultation with a medical librarian, utilizing a final comprehensive search across multiple major databases (e.g., MEDLINE, CINAHL, Embase, Scopus) and gray literature sources. Studies published in the English language and from database inception will be included. Following screening by two independent reviewers, data will be extracted, synthesized descriptively, and presented in tabular and narrative format to map the identified evidence. REVIEW REGISTRATION: Open Science Framework https://osf.io/hybg2.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42391168/",
-      "doi": "https://doi.org/10.1371/journal.pone.0352667"
     },
     {
       "pmid": "42393506",
@@ -1155,6 +1526,23 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42393506/",
       "doi": "https://doi.org/10.1186/s12245-026-01282-2"
+    },
+    {
+      "pmid": "42391168",
+      "title": "Imaging of cervicothoracic junction anatomical variation in neurogenic thoracic outlet syndrome: A scoping review protocol.",
+      "authors": [
+        "Hugo O H Beaumont",
+        "George Slade",
+        "Hazel Brown",
+        "Tom J Quick"
+      ],
+      "journal": "PloS one",
+      "date": "2026 Jul 2",
+      "date_sort": "2026-07-02",
+      "abstract": "OBJECTIVE: The objective of this scoping review is to systematically map the extent and nature of the literature on the use of imaging for assessing cervicothoracic junction anatomical variation in patients with neurogenic thoracic outlet syndrome. INTRODUCTION: Neurogenic thoracic outlet syndrome is a complex, disputed diagnosis that lacks a definitive gold-standard test, despite being the most common thoracic outlet syndrome subtype. Imaging is essential for identifying anatomical variations, such as cervical ribs, and excluding competing diagnoses. This review aims to clarify how imaging modalities are utilized to describe, classify, and assess these anatomical variations, and how these findings are explicitly linked to diagnosis or management. SELECTION CRITERIA: This review will consider studies that include patients with neurogenic thoracic outlet syndrome and evaluate the role of imaging in assessing anatomical variations at the cervicothoracic junction. All study designs, including reviews, quantitative, and descriptive studies, will be considered. This review will exclude studies where the primary focus is the diagnosis of arterial or venous thoracic outlet syndrome using vascular imaging modalities. METHODS: The search strategy will employ a three-step process, developed in consultation with a medical librarian, utilizing a final comprehensive search across multiple major databases (e.g., MEDLINE, CINAHL, Embase, Scopus) and gray literature sources. Studies published in the English language and from database inception will be included. Following screening by two independent reviewers, data will be extracted, synthesized descriptively, and presented in tabular and narrative format to map the identified evidence. REVIEW REGISTRATION: Open Science Framework https://osf.io/hybg2.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42391168/",
+      "doi": "https://doi.org/10.1371/journal.pone.0352667"
     },
     {
       "pmid": "42387615",
@@ -1232,6 +1620,23 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.radcr.2026.06.023"
     },
     {
+      "pmid": "42370780",
+      "title": "Imaging of Neurovascular Compression in Thoracic Outlet Syndrome.",
+      "authors": [
+        "Qing Sun",
+        "Tongxi Liu",
+        "Yibo Feng",
+        "Renbin Wang"
+      ],
+      "journal": "Annals of neurology",
+      "date": "2026 Jun 29",
+      "date_sort": "2026-06-29",
+      "abstract": "",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42370780/",
+      "doi": "https://doi.org/10.1002/ana.78288"
+    },
+    {
       "pmid": "42376266",
       "title": "Unveiling Sunderland Zero Injury in a Patient with Brachial Plexus Trauma.",
       "authors": [
@@ -1248,23 +1653,6 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42376266/",
       "doi": "https://doi.org/10.1097/GOX.0000000000007883"
-    },
-    {
-      "pmid": "42370780",
-      "title": "Imaging of Neurovascular Compression in Thoracic Outlet Syndrome.",
-      "authors": [
-        "Qing Sun",
-        "Tongxi Liu",
-        "Yibo Feng",
-        "Renbin Wang"
-      ],
-      "journal": "Annals of neurology",
-      "date": "2026 Jun 29",
-      "date_sort": "2026-06-29",
-      "abstract": "",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42370780/",
-      "doi": "https://doi.org/10.1002/ana.78288"
     },
     {
       "pmid": "42550976",
@@ -1370,23 +1758,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1186/s13256-026-06213-6"
     },
     {
-      "pmid": "42389229",
-      "title": "Neuromuscular ultrasound of the brachial plexus: know-how, know-when.",
-      "authors": [
-        "Eman A Tawfik",
-        "Erisela Qerama",
-        "Antonios Kerasnoudis",
-        "Nens van Alfen"
-      ],
-      "journal": "Clinical neurophysiology practice",
-      "date": "2026 Jun 15",
-      "date_sort": "2026-06-15",
-      "abstract": "Neuromuscular ultrasound has become an integral diagnostic tool for brachial plexopathies, complementing electrodiagnostic studies and MRI. Despite the complex anatomy of the brachial plexus, nearly its entire postganglionic course is accessible by ultrasound, providing real-time, high-resolution structural information at the bedside. Characteristic sonographic findings have been described in traumatic plexopathies, neurogenic thoracic outlet syndrome, neuralgic amyotrophy, immune-mediated polyneuropathies, and neoplastic plexopathies. Evidence of moderate-to-high certainty now supports the use of ultrasound as a diagnostic adjunct in these conditions. Integration into clinical practice requires thorough knowledge of plexus anatomy and sonoanatomy, appropriate scanning techniques, and familiarity with condition-specific sonographic patterns. This review provides a practical framework for brachial plexus ultrasound, covering applied anatomy, systematic scanning approach, sonographic parameters and their interpretation, condition-specific findings, scanning protocols, and an evidence-based summary of its current indications.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42389229/",
-      "doi": "https://doi.org/10.1016/j.cnp.2026.06.007"
-    },
-    {
       "pmid": "42305395",
       "title": "Blunt trauma precipitating arterial thoracic outlet syndrome: a case report.",
       "authors": [
@@ -1404,6 +1775,23 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42305395/",
       "doi": "https://doi.org/10.1093/jscr/rjag467"
+    },
+    {
+      "pmid": "42389229",
+      "title": "Neuromuscular ultrasound of the brachial plexus: know-how, know-when.",
+      "authors": [
+        "Eman A Tawfik",
+        "Erisela Qerama",
+        "Antonios Kerasnoudis",
+        "Nens van Alfen"
+      ],
+      "journal": "Clinical neurophysiology practice",
+      "date": "2026 Jun 15",
+      "date_sort": "2026-06-15",
+      "abstract": "Neuromuscular ultrasound has become an integral diagnostic tool for brachial plexopathies, complementing electrodiagnostic studies and MRI. Despite the complex anatomy of the brachial plexus, nearly its entire postganglionic course is accessible by ultrasound, providing real-time, high-resolution structural information at the bedside. Characteristic sonographic findings have been described in traumatic plexopathies, neurogenic thoracic outlet syndrome, neuralgic amyotrophy, immune-mediated polyneuropathies, and neoplastic plexopathies. Evidence of moderate-to-high certainty now supports the use of ultrasound as a diagnostic adjunct in these conditions. Integration into clinical practice requires thorough knowledge of plexus anatomy and sonoanatomy, appropriate scanning techniques, and familiarity with condition-specific sonographic patterns. This review provides a practical framework for brachial plexus ultrasound, covering applied anatomy, systematic scanning approach, sonographic parameters and their interpretation, condition-specific findings, scanning protocols, and an evidence-based summary of its current indications.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42389229/",
+      "doi": "https://doi.org/10.1016/j.cnp.2026.06.007"
     },
     {
       "pmid": "42288246",
@@ -1664,6 +2052,42 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1097/GOX.0000000000007746"
     },
     {
+      "pmid": "42169800",
+      "title": "Defining Diagnostic Criteria for Neurogenic Thoracic Outlet Syndrome: An Expert Consensus.",
+      "authors": [
+        "Eric R Wagner",
+        "Constance M Sullivan",
+        "Kevin R Cuneo",
+        "Krishna N Chopra",
+        "Oluwakorede Omole",
+        "Michael B Gottschalk",
+        "Robert L Bowers"
+      ],
+      "journal": "Orthopaedic journal of sports medicine",
+      "date": "2026 May 19",
+      "date_sort": "2026-05-19",
+      "abstract": "BACKGROUND: Neurogenic thoracic outlet syndrome (nTOS) can present itself in a number of ways, often resulting in diagnostic ambiguity. PURPOSE: To establish a consensus among upper extremity experts using the Delphi method to determine the most clinically relevant criteria in distinguishing nTOS to help create a diagnostic algorithm. STUDY DESIGN: Consensus statement. METHODS: A panel of 20 upper extremity experts rated the importance of 54 different clinical items in reference to distinguishing nTOS. Items were ranked on a scale from 0 (least important) to 10 (most important). The mean and standard deviation for each item's rankings were calculated. The Cronbach alpha (α) value was used to determine the degree of concordance among the panelists' rankings. Analogous items with similarly high rankings were combined to help develop the final criteria. RESULTS: A Cronbach α value of .936 was calculated, indicating a high degree of consensus among the experts' responses. Similar items with higher rankings were combined to help develop the final criteria. The 5 criteria deemed clinically important for nTOS were (1) a positive response to injections (pectoralis minor, anterior scalene, middle scalene); (2) upper or lower trunk radiating symptoms that worsen with supraclavicular provocative maneuvers (scalene pressure or positive Tinel sign over scalenes); (3) upper or lower trunk symptoms that worsen with infraclavicular provocative maneuvers (positive Tinel sign medial to coracoid or tenderness to palpation over the coracoid process); (4) reproduction of pain with 90° of abduction in external rotation or upper limb tension test, and (5) participation in work/exercise requiring repetitive arm stress (overhead athletes, throwing sports, protracted posture at work, etc). CONCLUSION: This study proposed 5 clinical criteria for distinguishing nTOS that were agreed upon by 20 upper extremity, nerve, and vascular surgery experts. These criteria can be used to develop a future diagnostic algorithm for nTOS, allowing for further research and more efficient nTOS treatment.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42169800/",
+      "doi": "https://doi.org/10.1177/23259671261440925"
+    },
+    {
+      "pmid": "42259093",
+      "title": "Chest surgery for patients with Poland's syndrome: Findings from co-produced group discussions.",
+      "authors": [
+        "Janelle Kolas",
+        "Kim Daybell",
+        "Sam Fillingham"
+      ],
+      "journal": "Journal of plastic, reconstructive & aesthetic surgery : JPRAS",
+      "date": "2026 May 19",
+      "date_sort": "2026-05-19",
+      "abstract": "Poland's syndrome (PS) is a rare congenital condition with unilateral impacts on the chest. In addressing chest differences, surgery is often offered but not consistently performed on patients with PS. The present study sought to identify areas of importance around decision-making and outcomes in surgeries performed to address reduced or missing pectoral muscles. A qualitative approach was employed and co-produced, semi-structured group discussions were conducted online primarily involving UK-based participants, who (1) have PS and (2) have been offered chest surgery for their affected side. The thematic analysis of collected data resulted in the identification of 6 themes and 10 subthemes. Those related to decision-making included self-esteem and body image (gendered pressures, the mental health impact of PS and a lack of mental health support), feeling medically Othered (shared uncertainty and being treated as a case study) and inconsistent treatment (agency and communication). Those related to outcomes included continued inconsistent treatment (condition comparison and lack of consistent care over time), empowerment and a lifetime of surgery (doing and re-doing surgeries, difficult recoveries and adverse outcomes). Overall, evidence from this study clarified the need for a more robust pathway to provide patients with PS with more informative and individualised care, including offers of psychological support.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42259093/",
+      "doi": "https://doi.org/10.1016/j.bjps.2026.05.020"
+    },
+    {
       "pmid": "42162861",
       "title": "Birth Trauma and Thoracic Outlet Syndrome: Preliminary Evidence.",
       "authors": [
@@ -1683,42 +2107,6 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42162861/",
       "doi": "https://doi.org/10.1016/j.avsg.2026.04.069"
-    },
-    {
-      "pmid": "42259093",
-      "title": "Chest surgery for patients with Poland's syndrome: Findings from co-produced group discussions.",
-      "authors": [
-        "Janelle Kolas",
-        "Kim Daybell",
-        "Sam Fillingham"
-      ],
-      "journal": "Journal of plastic, reconstructive & aesthetic surgery : JPRAS",
-      "date": "2026 May 19",
-      "date_sort": "2026-05-19",
-      "abstract": "Poland's syndrome (PS) is a rare congenital condition with unilateral impacts on the chest. In addressing chest differences, surgery is often offered but not consistently performed on patients with PS. The present study sought to identify areas of importance around decision-making and outcomes in surgeries performed to address reduced or missing pectoral muscles. A qualitative approach was employed and co-produced, semi-structured group discussions were conducted online primarily involving UK-based participants, who (1) have PS and (2) have been offered chest surgery for their affected side. The thematic analysis of collected data resulted in the identification of 6 themes and 10 subthemes. Those related to decision-making included self-esteem and body image (gendered pressures, the mental health impact of PS and a lack of mental health support), feeling medically Othered (shared uncertainty and being treated as a case study) and inconsistent treatment (agency and communication). Those related to outcomes included continued inconsistent treatment (condition comparison and lack of consistent care over time), empowerment and a lifetime of surgery (doing and re-doing surgeries, difficult recoveries and adverse outcomes). Overall, evidence from this study clarified the need for a more robust pathway to provide patients with PS with more informative and individualised care, including offers of psychological support.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42259093/",
-      "doi": "https://doi.org/10.1016/j.bjps.2026.05.020"
-    },
-    {
-      "pmid": "42169800",
-      "title": "Defining Diagnostic Criteria for Neurogenic Thoracic Outlet Syndrome: An Expert Consensus.",
-      "authors": [
-        "Eric R Wagner",
-        "Constance M Sullivan",
-        "Kevin R Cuneo",
-        "Krishna N Chopra",
-        "Oluwakorede Omole",
-        "Michael B Gottschalk",
-        "Robert L Bowers"
-      ],
-      "journal": "Orthopaedic journal of sports medicine",
-      "date": "2026 May 19",
-      "date_sort": "2026-05-19",
-      "abstract": "BACKGROUND: Neurogenic thoracic outlet syndrome (nTOS) can present itself in a number of ways, often resulting in diagnostic ambiguity. PURPOSE: To establish a consensus among upper extremity experts using the Delphi method to determine the most clinically relevant criteria in distinguishing nTOS to help create a diagnostic algorithm. STUDY DESIGN: Consensus statement. METHODS: A panel of 20 upper extremity experts rated the importance of 54 different clinical items in reference to distinguishing nTOS. Items were ranked on a scale from 0 (least important) to 10 (most important). The mean and standard deviation for each item's rankings were calculated. The Cronbach alpha (α) value was used to determine the degree of concordance among the panelists' rankings. Analogous items with similarly high rankings were combined to help develop the final criteria. RESULTS: A Cronbach α value of .936 was calculated, indicating a high degree of consensus among the experts' responses. Similar items with higher rankings were combined to help develop the final criteria. The 5 criteria deemed clinically important for nTOS were (1) a positive response to injections (pectoralis minor, anterior scalene, middle scalene); (2) upper or lower trunk radiating symptoms that worsen with supraclavicular provocative maneuvers (scalene pressure or positive Tinel sign over scalenes); (3) upper or lower trunk symptoms that worsen with infraclavicular provocative maneuvers (positive Tinel sign medial to coracoid or tenderness to palpation over the coracoid process); (4) reproduction of pain with 90° of abduction in external rotation or upper limb tension test, and (5) participation in work/exercise requiring repetitive arm stress (overhead athletes, throwing sports, protracted posture at work, etc). CONCLUSION: This study proposed 5 clinical criteria for distinguishing nTOS that were agreed upon by 20 upper extremity, nerve, and vascular surgery experts. These criteria can be used to develop a future diagnostic algorithm for nTOS, allowing for further research and more efficient nTOS treatment.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42169800/",
-      "doi": "https://doi.org/10.1177/23259671261440925"
     },
     {
       "pmid": "42149077",
@@ -1948,6 +2336,25 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.jvsv.2026.102510"
     },
     {
+      "pmid": "42083026",
+      "title": "Ultrasound and clinical outcomes of vascularized ulnar nerve transposition.",
+      "authors": [
+        "Ruben Dukan",
+        "Remy Pichard",
+        "Pascal Jehanno",
+        "Valerie Vuillemin",
+        "Benjamin Morino",
+        "Maxime Lacroix"
+      ],
+      "journal": "Journal of orthopaedic surgery and research",
+      "date": "2026 May 4",
+      "date_sort": "2026-05-04",
+      "abstract": "BACKGROUND: Ulnar nerve entrapment at the elbow is common but results of ulnar nerve transposition remained uncertain. Chronic nerve ischemia is implicated in the syndrome's pathophysiology, and surgical interventions aim to mitigate related damage. The main hypothesis is that preserving the vascular system during ulnar nerve transposition helps prevent ischemic damage and improves clinical outcomes. METHODS: Thirty five patients were included and divided into two groups: 'Vascularized Ulnar Nerve' (UNV+) and 'Non-vascularized Ulnar Nerve' (UNV-). They underwent subcutaneous anterior transposition of the ulnar nerve. Preoperative and postoperative clinical assessment was made using: Bishop score, Visual Analog Scale, Levine-Katz survey, Functional Status Scale, and QuickDash Score. Post operative nerve extrinsic vascularization was assessed with ultrasound. RESULTS: Results after a mean 19.2-month follow-up show superior clinical outcomes, including Bishop and Levine-Katz scores, in the 'Vascularized Ulnar Nerve' group. Despite longer operative times (47 min in UNV + vs. 33 min in UNV-), no vascular complications occurred, supporting the hypothesis that preserving extrinsic vascularization enhances results. Extrinsic vascularization of the ulnar nerve could be continuously observed from proximal to distal in all patients in the UNV+ group. In 4 out of 15 cases in the UNV- group, vascularization was observed along the entire length of the nerve. CONCLUSIONS: Ultrasound assessments indicated improved nerve characteristics in the vascularized ulnar nerve group, reinforcing the study's main conclusion: preserving the extrinsic vascular system during ulnar nerve transposition was associated to better clinical outcomes. However, the study acknowledges limitations, urging further research with larger cohorts and electromyographic evaluation for a comprehensive understanding. LEVEL OF EVIDENCE IV: Case series Therapeutic study.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42083026/",
+      "doi": "https://doi.org/10.1186/s13018-026-06891-4"
+    },
+    {
       "pmid": "42080466",
       "title": "Anatomical predisposition and neurological vulnerability to brachial plexus birth injury: a contemporary narrative review.",
       "authors": [
@@ -1982,25 +2389,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.7759/cureus.108241"
     },
     {
-      "pmid": "42083026",
-      "title": "Ultrasound and clinical outcomes of vascularized ulnar nerve transposition.",
-      "authors": [
-        "Ruben Dukan",
-        "Remy Pichard",
-        "Pascal Jehanno",
-        "Valerie Vuillemin",
-        "Benjamin Morino",
-        "Maxime Lacroix"
-      ],
-      "journal": "Journal of orthopaedic surgery and research",
-      "date": "2026 May 4",
-      "date_sort": "2026-05-04",
-      "abstract": "BACKGROUND: Ulnar nerve entrapment at the elbow is common but results of ulnar nerve transposition remained uncertain. Chronic nerve ischemia is implicated in the syndrome's pathophysiology, and surgical interventions aim to mitigate related damage. The main hypothesis is that preserving the vascular system during ulnar nerve transposition helps prevent ischemic damage and improves clinical outcomes. METHODS: Thirty five patients were included and divided into two groups: 'Vascularized Ulnar Nerve' (UNV+) and 'Non-vascularized Ulnar Nerve' (UNV-). They underwent subcutaneous anterior transposition of the ulnar nerve. Preoperative and postoperative clinical assessment was made using: Bishop score, Visual Analog Scale, Levine-Katz survey, Functional Status Scale, and QuickDash Score. Post operative nerve extrinsic vascularization was assessed with ultrasound. RESULTS: Results after a mean 19.2-month follow-up show superior clinical outcomes, including Bishop and Levine-Katz scores, in the 'Vascularized Ulnar Nerve' group. Despite longer operative times (47 min in UNV + vs. 33 min in UNV-), no vascular complications occurred, supporting the hypothesis that preserving extrinsic vascularization enhances results. Extrinsic vascularization of the ulnar nerve could be continuously observed from proximal to distal in all patients in the UNV+ group. In 4 out of 15 cases in the UNV- group, vascularization was observed along the entire length of the nerve. CONCLUSIONS: Ultrasound assessments indicated improved nerve characteristics in the vascularized ulnar nerve group, reinforcing the study's main conclusion: preserving the extrinsic vascular system during ulnar nerve transposition was associated to better clinical outcomes. However, the study acknowledges limitations, urging further research with larger cohorts and electromyographic evaluation for a comprehensive understanding. LEVEL OF EVIDENCE IV: Case series Therapeutic study.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42083026/",
-      "doi": "https://doi.org/10.1186/s13018-026-06891-4"
-    },
-    {
       "pmid": "42147434",
       "title": "Exploration of rehabilitation psychology in multidisciplinary care of upper extremity peripheral nerve injuries: patient and provider perspectives.",
       "authors": [
@@ -2023,6 +2411,22 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.3389/fresc.2026.1742388"
     },
     {
+      "pmid": "42037461",
+      "title": "The Effect of Ulnar Nerve Motor Branch Transfer in Cubital Tunnel Syndrome Surgery: A Comparison With In Situ Decompression Alone.",
+      "authors": [
+        "Mustafa Kemal Yenidünya",
+        "İbrahim Faruk Adıgüzel",
+        "Esra Sena Orbak Yenidünya"
+      ],
+      "journal": "Microsurgery",
+      "date": "2026 May",
+      "date_sort": "2026-05-01",
+      "abstract": "BACKGROUND: Advanced cubital tunnel syndrome causes progressive sensory and motor dysfunction, leading to hand weakness, intrinsic muscle atrophy, and functional impairment. Although surgical decompression relieves mechanical compression, functional recovery in McGowan Stage 3 patients is often limited due to irreversible axonal degeneration and delayed reinnervation of distal muscles. Distal end-to-side anterior interosseous nerve transfer has therefore been proposed as an adjunct to decompression to enhance reinnervation. The aim of this study was to evaluate the effects of this distal nerve transfer on intrinsic muscle recovery, clinical function, and electrophysiological outcomes in patients with advanced cubital tunnel syndrome. PATIENTS AND METHODS: This retrospective study included 23 adult patients with McGowan Stage 3 ulnar neuropathy treated between February 2022 and June 2024. Patients were assigned to decompression alone (Group 1, n = 13) or decompression combined with distal end-to-side anterior interosseous nerve to ulnar motor branch transfer (Group 2, n = 10). Functional outcomes were evaluated using QuickDASH, British Medical Research Council (BMRC) grading, lateral pinch, and grip strength. Electrophysiological assessments included compound muscle action potential (CMAP) amplitude and motor conduction velocity (MCV) measured preoperatively and at 6 and 12 months postoperatively, with subgroup analyses based on preoperative fibrillation status. RESULTS: At 12 months, QuickDASH improved significantly in both groups (Group 1: 52.4 ± 5.6 to 36.5 ± 10.0, p = 0.001; Group 2: 55.1 ± 8.8 to 34.2 ± 9.8, p = 0.005). British Medical Research Council grades also increased in both groups (Group 1: 2.6 ± 0.8 to 2.9 ± 0.6, p = 0.005; Group 2: 2.1 ± 0.7 to 3.1 ± 0.7, p = 0.047). Lateral pinch improved significantly only in Group 2 (7.8 ± 1.8 kg to 9.4 ± 2.0 kg, p = 0.011), while grip strength showed no significant change (Group 1: 33.6 ± 6.9 kg to 36.1 ± 5.2 kg, p = 0.057; Group 2: 31.9 ± 5.7 kg to 35.0 ± 7.9 kg, p = 0.078). CMAP increased significantly at 12 months in both groups (Group 1: 5.28 ± 1.93 mV to 5.9 ± 1.7 mV, p = 0.017; Group 2: 6.4 ± 1.7 mV to 7.6 ± 2.4 mV, p = 0.036), and MCV also improved (Group 1: 37.9 ± 10.4 m/s to 43.6 ± 9.1 m/s, p = 0.039; Group 2: 42.0 ± 8.5 m/s to 58.1 ± 8.5 m/s, p = 0.008). Among patients with preoperative fibrillation, Group 2 demonstrated better postoperative lateral pinch (10.7 ± 1.2 vs. 8.0 ± 1.0 kg, p = 0.013), QuickDASH (27.5 ± 5.5 vs. 42.3 ± 6.8, p = 0.011), and BMRC grades (3.5 ± 0.6 vs. 3.1 ± 0.4, p = 0.037) compared with Group 1. CONCLUSION: Distal end-to-side anterior interosseous nerve to ulnar motor branch transfer combined with decompression is associated with improved intrinsic muscle recovery and functional outcomes compared with decompression alone in patients with advanced cubital tunnel syndrome, particularly in patients demonstrating active denervation on preoperative needle EMG, as indicated by the presence of fibrillation potentials.",
+      "article_type": "Comparative Study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42037461/",
+      "doi": "https://doi.org/10.1002/micr.70233"
+    },
+    {
       "pmid": "42263282",
       "title": "Brachial Plexopathy Following Rapid Weight Loss from Tirzepatide: A Case Report.",
       "authors": [
@@ -2039,22 +2443,6 @@ window.pubmedArticles = {
       "abstract": "BACKGROUND: Weight reduction and metabolic changes have been associated with the development of compressive peripheral neuropathies. CASE REPORT: We present the case of a right-handed 60-year-old man who had a medical history of hypertension and hypercholesterolemia and developed neuromuscular symptoms after being treated with tirzepatide. During a 6-month course of tirzepatide use, the patient lost 60 pounds. However, the treatment was complicated by right-sided brachial plexopathy symptoms, including scapular pain, paresthesia, and progressive triceps weakness. Electromyography and nerve conduction studies confirmed denervation potentials at the right C5-C7 roots. Imaging studies were unremarkable. Symptoms persisted despite conservative interventions but improved gradually after the tirzepatide regimen was ended. At 2 months after the cessation, the patient's pain decreased from a 5/10 score to a score of one-2/10, and his strength improved. The follow-up EMG/NCV demonstrated the resolution of the denervation-caused changes. CONCLUSION: This case highlights a possible association between the rapid weight loss caused by GLP-1 RAs and the development of brachial plexopathy. In this patient's case, the latter condition improved after his medication was discontinued.",
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42263282/"
-    },
-    {
-      "pmid": "42037461",
-      "title": "The Effect of Ulnar Nerve Motor Branch Transfer in Cubital Tunnel Syndrome Surgery: A Comparison With In Situ Decompression Alone.",
-      "authors": [
-        "Mustafa Kemal Yenidünya",
-        "İbrahim Faruk Adıgüzel",
-        "Esra Sena Orbak Yenidünya"
-      ],
-      "journal": "Microsurgery",
-      "date": "2026 May",
-      "date_sort": "2026-05-01",
-      "abstract": "BACKGROUND: Advanced cubital tunnel syndrome causes progressive sensory and motor dysfunction, leading to hand weakness, intrinsic muscle atrophy, and functional impairment. Although surgical decompression relieves mechanical compression, functional recovery in McGowan Stage 3 patients is often limited due to irreversible axonal degeneration and delayed reinnervation of distal muscles. Distal end-to-side anterior interosseous nerve transfer has therefore been proposed as an adjunct to decompression to enhance reinnervation. The aim of this study was to evaluate the effects of this distal nerve transfer on intrinsic muscle recovery, clinical function, and electrophysiological outcomes in patients with advanced cubital tunnel syndrome. PATIENTS AND METHODS: This retrospective study included 23 adult patients with McGowan Stage 3 ulnar neuropathy treated between February 2022 and June 2024. Patients were assigned to decompression alone (Group 1, n = 13) or decompression combined with distal end-to-side anterior interosseous nerve to ulnar motor branch transfer (Group 2, n = 10). Functional outcomes were evaluated using QuickDASH, British Medical Research Council (BMRC) grading, lateral pinch, and grip strength. Electrophysiological assessments included compound muscle action potential (CMAP) amplitude and motor conduction velocity (MCV) measured preoperatively and at 6 and 12 months postoperatively, with subgroup analyses based on preoperative fibrillation status. RESULTS: At 12 months, QuickDASH improved significantly in both groups (Group 1: 52.4 ± 5.6 to 36.5 ± 10.0, p = 0.001; Group 2: 55.1 ± 8.8 to 34.2 ± 9.8, p = 0.005). British Medical Research Council grades also increased in both groups (Group 1: 2.6 ± 0.8 to 2.9 ± 0.6, p = 0.005; Group 2: 2.1 ± 0.7 to 3.1 ± 0.7, p = 0.047). Lateral pinch improved significantly only in Group 2 (7.8 ± 1.8 kg to 9.4 ± 2.0 kg, p = 0.011), while grip strength showed no significant change (Group 1: 33.6 ± 6.9 kg to 36.1 ± 5.2 kg, p = 0.057; Group 2: 31.9 ± 5.7 kg to 35.0 ± 7.9 kg, p = 0.078). CMAP increased significantly at 12 months in both groups (Group 1: 5.28 ± 1.93 mV to 5.9 ± 1.7 mV, p = 0.017; Group 2: 6.4 ± 1.7 mV to 7.6 ± 2.4 mV, p = 0.036), and MCV also improved (Group 1: 37.9 ± 10.4 m/s to 43.6 ± 9.1 m/s, p = 0.039; Group 2: 42.0 ± 8.5 m/s to 58.1 ± 8.5 m/s, p = 0.008). Among patients with preoperative fibrillation, Group 2 demonstrated better postoperative lateral pinch (10.7 ± 1.2 vs. 8.0 ± 1.0 kg, p = 0.013), QuickDASH (27.5 ± 5.5 vs. 42.3 ± 6.8, p = 0.011), and BMRC grades (3.5 ± 0.6 vs. 3.1 ± 0.4, p = 0.037) compared with Group 1. CONCLUSION: Distal end-to-side anterior interosseous nerve to ulnar motor branch transfer combined with decompression is associated with improved intrinsic muscle recovery and functional outcomes compared with decompression alone in patients with advanced cubital tunnel syndrome, particularly in patients demonstrating active denervation on preoperative needle EMG, as indicated by the presence of fibrillation potentials.",
-      "article_type": "Comparative Study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42037461/",
-      "doi": "https://doi.org/10.1002/micr.70233"
     },
     {
       "pmid": "42063274",
@@ -2094,6 +2482,26 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.ejvsvf.2026.04.007"
     },
     {
+      "pmid": "42062136",
+      "title": "Chronic Thromboembolic Pulmonary Hypertension in Patients With Thoracic Outlet Syndrome-Association With Younger Age and More Distal Disease.",
+      "authors": [
+        "Markku O Pentikäinen",
+        "Elina Heliövaara",
+        "Maija Halme",
+        "Jari Räsänen",
+        "Jussi Ropponen",
+        "Piia Simonen",
+        "Antti I Nykänen"
+      ],
+      "journal": "Heart, lung & circulation",
+      "date": "2026 Apr 29",
+      "date_sort": "2026-04-29",
+      "abstract": "AIM: We aimed to elucidate the potential role for thoracic outlet syndrome (TOS) and upper extremity deep venous thrombosis in the development of chronic thromboembolic pulmonary hypertension (CTEPH). METHOD: Charts from 64 consecutive patients with CTEPH who underwent pulmonary endarterectomy in Helsinki University Hospital between 2015 and 2023 were analysed for baseline characteristics, risk factors for thrombosis, treatments, and outcome at 1 year. RESULTS: We found that seven patients with CTEPH (11%) had TOS with subclavian vein stenosis, impaired flow, and collaterals in provocation contrast venography. These patients with TOS CTEPH were younger (median 23 vs 59 years, p<0.001) and had more often distal (segmental 100% vs 38,6%, p<0.01) disease than other patients with CTEPH and had fewer risk factors for thrombosis (p<0.05). Functional class, N-terminal pro-B-type natriuretic peptide (NT-proBNP), 6-minute walk test and pulmonary vascular resistance (PVR) at baseline were similar. At 1 year postoperatively, there was a similar improvement in PVR (-45% vs -56%), NT-proBNP (-70.0% vs -71.8%), and functional class (improvement in 85.7% vs 91.5%) whereas 6-minute walk test increased more (247 vs 100 m, p<0.05) in patients with TOS. Patients with TOS were more often treated with balloon pulmonary angioplasty postoperatively (57.0 vs 10.5%, p<0.01). Treatment with pulmonary vasodilators did not differ significantly (42.9% vs 15.1%). TOS was later treated with thoracoscopic first-rib resection in three patients (43%). CONCLUSIONS: CTEPH with upper extremity deep venous thrombosis and TOS represents a unique subgroup of patients who benefit from interventional therapies.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42062136/",
+      "doi": "https://doi.org/10.1016/j.hlc.2025.12.023"
+    },
+    {
       "pmid": "42053482",
       "title": "Management of Ulnar Nerve Irritation by Pisiformectomy: A Clinical Anatomical Study.",
       "authors": [
@@ -2130,24 +2538,18 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.tcr.2026.101333"
     },
     {
-      "pmid": "42062136",
-      "title": "Chronic Thromboembolic Pulmonary Hypertension in Patients With Thoracic Outlet Syndrome-Association With Younger Age and More Distal Disease.",
+      "pmid": "42048436",
+      "title": "Nerve Transfer for Intrinsic Hand Dysfunction in Brown-Vialetto-Van Laere Syndrome: Expanding the Role of SETS in Motor Neuronopathies.",
       "authors": [
-        "Markku O Pentikäinen",
-        "Elina Heliövaara",
-        "Maija Halme",
-        "Jari Räsänen",
-        "Jussi Ropponen",
-        "Piia Simonen",
-        "Antti I Nykänen"
+        "Luis Guilherme Rosifini Alves Rezende"
       ],
-      "journal": "Heart, lung & circulation",
-      "date": "2026 Apr 29",
-      "date_sort": "2026-04-29",
-      "abstract": "AIM: We aimed to elucidate the potential role for thoracic outlet syndrome (TOS) and upper extremity deep venous thrombosis in the development of chronic thromboembolic pulmonary hypertension (CTEPH). METHOD: Charts from 64 consecutive patients with CTEPH who underwent pulmonary endarterectomy in Helsinki University Hospital between 2015 and 2023 were analysed for baseline characteristics, risk factors for thrombosis, treatments, and outcome at 1 year. RESULTS: We found that seven patients with CTEPH (11%) had TOS with subclavian vein stenosis, impaired flow, and collaterals in provocation contrast venography. These patients with TOS CTEPH were younger (median 23 vs 59 years, p<0.001) and had more often distal (segmental 100% vs 38,6%, p<0.01) disease than other patients with CTEPH and had fewer risk factors for thrombosis (p<0.05). Functional class, N-terminal pro-B-type natriuretic peptide (NT-proBNP), 6-minute walk test and pulmonary vascular resistance (PVR) at baseline were similar. At 1 year postoperatively, there was a similar improvement in PVR (-45% vs -56%), NT-proBNP (-70.0% vs -71.8%), and functional class (improvement in 85.7% vs 91.5%) whereas 6-minute walk test increased more (247 vs 100 m, p<0.05) in patients with TOS. Patients with TOS were more often treated with balloon pulmonary angioplasty postoperatively (57.0 vs 10.5%, p<0.01). Treatment with pulmonary vasodilators did not differ significantly (42.9% vs 15.1%). TOS was later treated with thoracoscopic first-rib resection in three patients (43%). CONCLUSIONS: CTEPH with upper extremity deep venous thrombosis and TOS represents a unique subgroup of patients who benefit from interventional therapies.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42062136/",
-      "doi": "https://doi.org/10.1016/j.hlc.2025.12.023"
+      "journal": "Hand (New York, N.Y.)",
+      "date": "2026 Apr 28",
+      "date_sort": "2026-04-28",
+      "abstract": "Brown-Vialetto-Van Laere syndrome (BVVLS) is a rare neurodegenerative disorder associated with progressive cranial and spinal motor neuron involvement. While typically managed conservatively, select patients may present with focal peripheral deficits amenable to surgical intervention. We report the first known case of intrinsic hand dysfunction in BVVLS treated using a supercharged end-to-side (SETS) anterior interosseous-to-ulnar motor nerve transfer. Electroneuromyography revealed isolated postganglionic ulnar motor dysfunction with preservation of the median nerve, supporting surgical candidacy. The procedure resulted in restored hand function within 6 months and sustained improvement at 5-year follow-up. This case highlights the potential for SETS nerve transfer to expand beyond compressive neuropathies and serve as a targeted strategy in progressive motor neuron disorders with preserved donor pathways.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42048436/",
+      "doi": "https://doi.org/10.1177/15589447261441825"
     },
     {
       "pmid": "42045631",
@@ -2174,34 +2576,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1007/s10143-026-04307-9"
     },
     {
-      "pmid": "42048436",
-      "title": "Nerve Transfer for Intrinsic Hand Dysfunction in Brown-Vialetto-Van Laere Syndrome: Expanding the Role of SETS in Motor Neuronopathies.",
-      "authors": [
-        "Luis Guilherme Rosifini Alves Rezende"
-      ],
-      "journal": "Hand (New York, N.Y.)",
-      "date": "2026 Apr 28",
-      "date_sort": "2026-04-28",
-      "abstract": "Brown-Vialetto-Van Laere syndrome (BVVLS) is a rare neurodegenerative disorder associated with progressive cranial and spinal motor neuron involvement. While typically managed conservatively, select patients may present with focal peripheral deficits amenable to surgical intervention. We report the first known case of intrinsic hand dysfunction in BVVLS treated using a supercharged end-to-side (SETS) anterior interosseous-to-ulnar motor nerve transfer. Electroneuromyography revealed isolated postganglionic ulnar motor dysfunction with preservation of the median nerve, supporting surgical candidacy. The procedure resulted in restored hand function within 6 months and sustained improvement at 5-year follow-up. This case highlights the potential for SETS nerve transfer to expand beyond compressive neuropathies and serve as a targeted strategy in progressive motor neuron disorders with preserved donor pathways.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42048436/",
-      "doi": "https://doi.org/10.1177/15589447261441825"
-    },
-    {
-      "pmid": "42130932",
-      "title": "Postpartum Parsonage-Turner Syndrome with Hourglass Constrictions and Spontaneous Recovery without Surgical Intervention.",
-      "authors": [
-        "Joanna I Choi-Klier"
-      ],
-      "journal": "European journal of case reports in internal medicine",
-      "date": "2026 Apr 27",
-      "date_sort": "2026-04-27",
-      "abstract": "INTRODUCTION: Parsonage-Turner syndrome (PTS), also known as neuralgic amyotrophy, is an uncommon neurologic disorder characterised by acute onset upper extremity pain followed by muscle weakness, atrophy and paraesthesias. Severity of symptoms is variable and can involve any peripheral motor nerves of the brachial plexus. Its occurrence in the immediate postpartum period is exceedingly uncommon. CASE DESCRIPTION: A 31-year-old G1P1002 with a twin gestation underwent an emergency caesarean delivery for non-reassuring foetal status of twin B following a spontaneous vaginal delivery of twin A. Her pregnancy was complicated by A2 gestational diabetes. Shortly after surgery, the patient experienced right arm numbness, followed by two weeks of severe pain. Upon resolution of pain, she developed profound weakness in the posterior interosseous nerve (PIN) distribution of the right hand. Physical examination revealed loss of finger extension at the metacarpophalangeal joints, weak thumb extension and loss of wrist extension, with decreased sensation to light touch in the radial four digits. Wrist flexion was preserved. Electromyography demonstrated right posterior PIN neuropathy; specialised MR neurography identified multiple hourglass constrictions, pathognomonic for PTS. DISCUSSION: The patient was managed conservatively with analgesics, a trial of corticosteroids, electrical stimulation and occupational therapy. Eleven months after symptom onset, finger extension returned spontaneously. CONCLUSION: This case highlights the presentation of PTS in the immediate postpartum period following caesarean delivery. Recognition of characteristic clinical features and imaging findings is crucial for accurate diagnosis. Conservative management can result in full functional recovery, though symptom resolution may be delayed. LEARNING POINTS: Parsonage-Turner syndrome should be considered in postpartum patients presenting with acute severe upper extremity pain followed by weakness, as the condition may be misdiagnosed as cervical radiculopathy, peripheral nerve compression or carpal tunnel syndrome.Hourglass constriction lesions identified on MR neurography are considered pathognomonic for neuralgic amyotrophy, but the presence of these lesions does not necessarily mandate early surgical intervention.Spontaneous neurologic recovery may occur even in patients with hourglass constriction lesions, supporting the importance of individualised management and careful longitudinal reassessment before proceeding to operative treatment.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42130932/",
-      "doi": "https://doi.org/10.12890/2026_006571"
-    },
-    {
       "pmid": "42299398",
       "title": "Extensive MRSA-positive sternoclavicular septic arthritis with uncommon origin: a case report.",
       "authors": [
@@ -2216,6 +2590,20 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42299398/",
       "doi": "https://doi.org/10.21037/acr-2025-311"
+    },
+    {
+      "pmid": "42130932",
+      "title": "Postpartum Parsonage-Turner Syndrome with Hourglass Constrictions and Spontaneous Recovery without Surgical Intervention.",
+      "authors": [
+        "Joanna I Choi-Klier"
+      ],
+      "journal": "European journal of case reports in internal medicine",
+      "date": "2026 Apr 27",
+      "date_sort": "2026-04-27",
+      "abstract": "INTRODUCTION: Parsonage-Turner syndrome (PTS), also known as neuralgic amyotrophy, is an uncommon neurologic disorder characterised by acute onset upper extremity pain followed by muscle weakness, atrophy and paraesthesias. Severity of symptoms is variable and can involve any peripheral motor nerves of the brachial plexus. Its occurrence in the immediate postpartum period is exceedingly uncommon. CASE DESCRIPTION: A 31-year-old G1P1002 with a twin gestation underwent an emergency caesarean delivery for non-reassuring foetal status of twin B following a spontaneous vaginal delivery of twin A. Her pregnancy was complicated by A2 gestational diabetes. Shortly after surgery, the patient experienced right arm numbness, followed by two weeks of severe pain. Upon resolution of pain, she developed profound weakness in the posterior interosseous nerve (PIN) distribution of the right hand. Physical examination revealed loss of finger extension at the metacarpophalangeal joints, weak thumb extension and loss of wrist extension, with decreased sensation to light touch in the radial four digits. Wrist flexion was preserved. Electromyography demonstrated right posterior PIN neuropathy; specialised MR neurography identified multiple hourglass constrictions, pathognomonic for PTS. DISCUSSION: The patient was managed conservatively with analgesics, a trial of corticosteroids, electrical stimulation and occupational therapy. Eleven months after symptom onset, finger extension returned spontaneously. CONCLUSION: This case highlights the presentation of PTS in the immediate postpartum period following caesarean delivery. Recognition of characteristic clinical features and imaging findings is crucial for accurate diagnosis. Conservative management can result in full functional recovery, though symptom resolution may be delayed. LEARNING POINTS: Parsonage-Turner syndrome should be considered in postpartum patients presenting with acute severe upper extremity pain followed by weakness, as the condition may be misdiagnosed as cervical radiculopathy, peripheral nerve compression or carpal tunnel syndrome.Hourglass constriction lesions identified on MR neurography are considered pathognomonic for neuralgic amyotrophy, but the presence of these lesions does not necessarily mandate early surgical intervention.Spontaneous neurologic recovery may occur even in patients with hourglass constriction lesions, supporting the importance of individualised management and careful longitudinal reassessment before proceeding to operative treatment.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42130932/",
+      "doi": "https://doi.org/10.12890/2026_006571"
     },
     {
       "pmid": "42032734",
@@ -2377,27 +2765,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.3390/medicina62040735"
     },
     {
-      "pmid": "41963104",
-      "title": "Double Crush Ulnar Nerve Palsy with Vascular Compression Causing First Dorsal Interosseous and Adductor Deficit: A Case Report.",
-      "authors": [
-        "Natalia A Pluta",
-        "Manuela Gaviria",
-        "Braden N Miller",
-        "J Alex Albright",
-        "Mariah Arave",
-        "Josiah Snowden",
-        "David J Wilson",
-        "Casey M Sabbag"
-      ],
-      "journal": "JBJS case connector",
-      "date": "2026 Apr 10",
-      "date_sort": "2026-04-10",
-      "abstract": "CASE: We present a case of a 30-year-old man with severe ulnar nerve neuropraxia and first dorsal interosseous muscle wasting. Intraoperatively, a large venous plexus compressing the terminal division of the deep motor branch of the ulnar nerve was identified as a contributing factor. CONCLUSION: This is the first documented instance of compression of the terminal branch of the ulnar nerve caused by a venous plexus, resulting in neurapraxia. This rare anatomical variant caused progressive functional impairment and was successfully treated with ligation of vessels distally along with proximal and distal nerve decompression.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41963104/",
-      "doi": "https://doi.org/e25.00543"
-    },
-    {
       "pmid": "42039349",
       "title": "Case Report: HHS-spectrum distal palmar arterial thrombosis in a volleyball athlete with provocative-position thoracic outlet narrowing.",
       "authors": [
@@ -2419,6 +2786,27 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.3389/fcvm.2026.1798334"
     },
     {
+      "pmid": "41963104",
+      "title": "Double Crush Ulnar Nerve Palsy with Vascular Compression Causing First Dorsal Interosseous and Adductor Deficit: A Case Report.",
+      "authors": [
+        "Natalia A Pluta",
+        "Manuela Gaviria",
+        "Braden N Miller",
+        "J Alex Albright",
+        "Mariah Arave",
+        "Josiah Snowden",
+        "David J Wilson",
+        "Casey M Sabbag"
+      ],
+      "journal": "JBJS case connector",
+      "date": "2026 Apr 10",
+      "date_sort": "2026-04-10",
+      "abstract": "CASE: We present a case of a 30-year-old man with severe ulnar nerve neuropraxia and first dorsal interosseous muscle wasting. Intraoperatively, a large venous plexus compressing the terminal division of the deep motor branch of the ulnar nerve was identified as a contributing factor. CONCLUSION: This is the first documented instance of compression of the terminal branch of the ulnar nerve caused by a venous plexus, resulting in neurapraxia. This rare anatomical variant caused progressive functional impairment and was successfully treated with ligation of vessels distally along with proximal and distal nerve decompression.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41963104/",
+      "doi": "https://doi.org/e25.00543"
+    },
+    {
       "pmid": "41922108",
       "title": "Traumatic posterior dislocation of the sternoclavicular joint in a 12-year-old boy: a case report.",
       "authors": [
@@ -2436,23 +2824,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.20408/jti.2025.0057"
     },
     {
-      "pmid": "42066274",
-      "title": "Ulnar Nerve Stretch Injury Post Cervical Epidural Steroid Injection: A Case Report.",
-      "authors": [
-        "Alan D Kaye",
-        "Caroline E Gibbs",
-        "Aya Mouhaffel",
-        "Sahar Shekoohi",
-        "Alaa Abd-Elsayed"
-      ],
-      "journal": "Pain medicine case reports",
-      "date": "2026 Apr",
-      "date_sort": "2026-04-01",
-      "abstract": "BACKGROUND: For successful outcomes, interventional pain management procedures commonly require the patient to be prone under fluoroscopy. Nerve injuries can occur from stretching, compression, or direct nerve insult. CASE REPORT: In this case report, we describe a patient receiving a cervical epidural steroid injection while prone over a 17-minute period. He immediately postoperatively reported one-sided severe hand pain and spasm in his lateral fingers. He initially reported cervical radicular pain on the contralateral side, which the patient said felt better immediately after being injected with a mixture of lidocaine, ropivacaine, and dexamethasone into the C5-C6 epidural space. He was sent to the emergency department to rule out a hematoma or any other new pathology; his cervical magnetic resonance image was identical to his baseline preprocedure magnetic resonance image. A variety of medications were administered, including a methylprednisolone dose pack, hydrocodone, gabapentin, and methocarbamol. He was seen in the clinic the following week. At that time he reported ongoing hand pain; an electromyography test was consistent with his physical examination, which showed ulnar dermatome pain and weakness. All symptoms resolved within 2 weeks, and all sensation and motor strength returned to baseline. CONCLUSION: Brachial plexus injury can occur when a patient is prone. In order to minimize nerve injury, care should be taken when positioning patients about to receive an interventional pain management procedure..",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42066274/"
-    },
-    {
       "pmid": "41970767",
       "title": "Rare Presentation of Thoracic Outlet Syndrome with First Rib Fracture - Case Report.",
       "authors": [
@@ -2467,75 +2838,6 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41970767/",
       "doi": "https://doi.org/10.13107/jocr.2026.v16.i04.7068"
-    },
-    {
-      "pmid": "41933401",
-      "title": "Performance benchmarking of deep learning models for real-time median nerve segmentation and cross-sectional area measurement in ultrasound imaging.",
-      "authors": [
-        "Vaddadi Venkatesh",
-        "Lokesh Bathala",
-        "Raji Susan Mathew",
-        "Phaneendra K Yalavarthy"
-      ],
-      "journal": "Medical physics",
-      "date": "2026 Apr",
-      "date_sort": "2026-04-01",
-      "abstract": "BACKGROUND: Median nerve, a major peripheral nerve, connects the hand to the central nervous system, facilitating upper limb motor function and sensation by transmitting sensory data from the palm and fingers. Damage to this nerve can result in motor and sensory deficits, with carpal tunnel syndrome (CTS) causing compression, leading to tingling and numbness in the thumb, index, middle, and lateral ring fingers. PURPOSE: This study aimed to develop an accurate deep-learning-based segmentation method for measuring the cross-sectional area (CSA) of the median nerve to facilitate the diagnosis of nerve entrapment syndromes and aid in surgical planning, with a focus on CTS. METHODS: This study introduces MNSeg-Net, a novel lightweight multiscale feature fusion network with 2.46M parameters for median nerve segmentation in ultrasound (US) frames, specifically designed to enable a fully automated, end-to-end clinical setup supporting real-time segmentation and CSA computation. The dataset comprised 100 subjects and 30 000 ultrasound frames, which were split into training (80%), validation (10%), and testing (10%) subsets with subject-wise separation to avoid data leakage. MNSeg-Net was benchmarked against state-of-the-art segmentation models, including UNet and its variants (UNet++ and U2Net). The performance was assessed using metrics such as the Dice similarity coefficient (DSC) and CSA difference. The statistical significance of performance differences was evaluated using paired t-tests, effect size (Cohen's d), and one-way ANOVA with Tukey's HSD correction for multiple comparisons at a p $p$  -value threshold of 0.05, while statistical equivalence between models within predefined margins was formally assessed using the two one-sided test (TOST) procedure. Following quantitative validation, the model was deployed in a real-time clinical setup utilizing an Av.io HD Epiphan frame grabber to stream ultrasound images from the ultrasound machine to a GPU-equipped system. A secondary display running parallel to the original ultrasound screen visualized the segmented median nerve and computed the CSA values in real time. RESULTS: MNSeg-Net achieved high segmentation performance, with average DSC scores of 94.7% at the wrist and 83.4% from the wrist to the elbow, and the lowest Hausdorff distance, matching the performance of the best-performing 44-million-parameter heavy U2Net model. Compared to U2Net, MNSeg-Net showed no statistically significant difference in DSC performance (  p = 9.11 × 10 - 1   $p = 9.11 \\times 10^{-1}$  ; Cohen's  d = - 0.003 $d = -0.003$  ; mean difference = -0.001), with formal equivalence testing confirming equivalence across all tested margins (  ± 0.01 , ± 0.03 , ± 0.05 $\\pm 0.01, \\pm 0.03, \\pm 0.05$  ). For CSA estimation, MNSeg-Net also showed no statistically significant difference from clinician-annotated values (  p = 1.14 × 10 - 1   $p = 1.14 \\times 10^{-1}$  ; Cohen's  d = - 0.041 $d = -0.041$  ; mean difference = -0.081), and equivalence was established at the  ± 0.5 $\\pm 0.5$  margin, confirming a strong alignment with expert clinical assessments. MNSeg-Net demonstrated real-time performance by processing up to 43 frames per second on a single GPU, successfully segmenting the median nerve and computing CSA from ultrasound frames. CONCLUSION: The developed MNSeg-Net-based clinical system represents an important step toward real-time median nerve assessment, enabling a fully automated solution for CTS diagnosis. By combining a lightweight architecture, real-time processing capability, and successful clinical deployment, it represents a substantial advancement in the CTS detection and management.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41933401/",
-      "doi": "https://doi.org/10.1002/mp.70414"
-    },
-    {
-      "pmid": "41664623",
-      "title": "An algorithmic addition for Carotid Blowout Syndrome type 1.",
-      "authors": [
-        "Roel Henneman",
-        "Abrahim Al-Mamgani",
-        "Peter Lohuis",
-        "Alfons Balm"
-      ],
-      "journal": "The Journal of laryngology and otology",
-      "date": "2026 Apr",
-      "date_sort": "2026-04-01",
-      "abstract": "OBJECTIVE: This study focuses on early recognition of carotid blowout syndrome type 1 (threatened artery) and the results of integrity restoration of the surrounding tissue by a pectoralis major myofascial flap. METHODS: This retrospective study included all patients in the period 2010-2020 with carotid blowout syndrome type 1 of the common or internal carotid artery, treated by pectoralis major myofascial flap. RESULTS: Fifteen patients with carotid blowout syndrome type 1 were included, all but one after previous radiotherapy with a total dose up to 136 Gray (range 46-136). Median time from diagnosis till treatment was 1 day. None of the patients progressed to actual bleeding (type 2 or 3). CONCLUSION: Carotid blowout syndrome type 1 should be early recognised and treated by insertion of a pectoralis major myofascial flap that protects the common or internal carotid artery and might prevent progression to a potentially fatal bleed. In our opinion, this policy should be part of the algorithmic approach of this complication.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41664623/",
-      "doi": "https://doi.org/10.1017/S002221512610440X"
-    },
-    {
-      "pmid": "41914701",
-      "title": "A Rare Cadaveric Case Report of the Median Nerve Passing Through the Brachialis Muscle.",
-      "authors": [
-        "Georgios Paraskevas",
-        "Christos Lyrtzis",
-        "Georgios Trikoilis",
-        "Alexia Maistrellis",
-        "Maria Piagkou"
-      ],
-      "journal": "Acta medica academica",
-      "date": "2026 Apr",
-      "date_sort": "2026-04-01",
-      "abstract": "OBJECTIVE: To describe a rare cadaveric topographical variation of the median nerve (MN) involving an atypical relationship with the brachialis muscle (BM). Such variations, although uncommon, may complicate surgical procedures, regional anesthesia, and imaging interpretation. This report documents a variation in which the MN traverses the BM without providing motor innervation. CASE REPORT: During the routine dissection of the right upper limb of a 75-year-old male donated cadaver, a unilateral (right-sided) topographical variation of the MN was identified. The MN diverged from its usual close association with the brachial artery (BA) and followed a medial and posterior course toward the BM. Within the middle third of the arm, the nerve penetrated a macroscopically distinct bundle of BM fibers, traversed the muscle belly, and exited in its distal third. Distally, the MN resumed a superficial course, re-approached the BA, and continued normally through the cubital fossa. No motor or accessory branches from the MN to the BM were identified during its intramuscular course. The surrounding muscle fibers closely encircled the nerve along its intramuscular segment, indicating a restricted anatomical corridor. The musculocutaneous nerve, BA, and the remaining neurovascular structures followed their typical anatomical pathways. CONCLUSION: This anatomical configuration may represent a potential anatomical substrate for proximal MN irritation or compression and may clinically resemble pronator teres syndrome. Awareness of such variants is important for clinicians evaluating MN neuropathies and for surgeons, anesthesiologists, and radiologists working in the anterior compartment of the arm.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41914701/",
-      "doi": "https://doi.org/10.5644/ama2006-124.503"
-    },
-    {
-      "pmid": "42226791",
-      "title": "Quantitative Analysis of the Radial Nerve Pathway Relative to the Humerus Shaft Length: A Cadaveric Study Aimed at Minimizing Nerve Injury in Fracture Treatment.",
-      "authors": [
-        "Chang-Jin Yon",
-        "Beom-Soo Kim",
-        "Eun-Seok Son",
-        "Chul-Hyun Cho"
-      ],
-      "journal": "Clinics in orthopedic surgery",
-      "date": "2026 Apr 1",
-      "date_sort": "2026-04-01",
-      "abstract": "BACKGROUND: The aim of this study was to provide a detailed anatomical mapping of the radial nerve's course relative to the humerus and to propose a length-normalized, ratio-based posterior \"safe zone\" for dual plate fixation in distal shaft fractures to reduce the risk of iatrogenic radial nerve injury. METHODS: We dissected 42 upper arms from 21 embalmed adult cadavers (mean age, 74.1 years) and measured the radial nerve in relation to key humeral landmarks from the posterior aspect. Two orthopedic surgeons performed 2 trials each, and intra- and interobserver reliability were high with Cronbach's alpha values of 0.813 and 0.910, respectively. A posterior safe zone for dual plate fixation using an 8-hole 3.5 locking compression plate (LCP) medially and a 7-hole LCP laterally with at least 2 screws per side was defined by expressing fracture location as proportions of humeral length relative to established landmarks. RESULTS: The radial nerve entered the medial humerus at 40.5% and exited laterally at 57.0% of humeral length measured from the proximal end. Key absolute measurements were as follows: proximal humerus to the upper margin of the radial groove, 101.4 mm (range, 58-134 mm); groove length, 43.8 mm (range, 14-72 mm); upper margin of the groove to the olecranon fossa, 127.3 mm (range, 118-159 mm). Expressed as proportions, the posterior safe zone for dual plating spanned 49.1%-76.8% on the posteromedial aspect and 65.5%-88.9% on the posterolateral aspect of the proximal-to-lateral-epicondyle distance, corresponding to 115.3-180.4 mm and 153.7-208.8 mm, respectively, based on the mean humeral length. CONCLUSIONS: This cadaveric study proposes a length-normalized posterior safe zone for dual plating in distal humerus fractures. These anatomical guidelines may assist preoperative planning to avoid radial nerve injury, but clinical validation is required.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42226791/",
-      "doi": "https://doi.org/10.4055/cios25016"
     },
     {
       "pmid": "42099380",
@@ -2557,6 +2859,92 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42099380/",
       "doi": "https://doi.org/10.1016/j.xrrt.2026.100740"
+    },
+    {
+      "pmid": "42226791",
+      "title": "Quantitative Analysis of the Radial Nerve Pathway Relative to the Humerus Shaft Length: A Cadaveric Study Aimed at Minimizing Nerve Injury in Fracture Treatment.",
+      "authors": [
+        "Chang-Jin Yon",
+        "Beom-Soo Kim",
+        "Eun-Seok Son",
+        "Chul-Hyun Cho"
+      ],
+      "journal": "Clinics in orthopedic surgery",
+      "date": "2026 Apr 1",
+      "date_sort": "2026-04-01",
+      "abstract": "BACKGROUND: The aim of this study was to provide a detailed anatomical mapping of the radial nerve's course relative to the humerus and to propose a length-normalized, ratio-based posterior \"safe zone\" for dual plate fixation in distal shaft fractures to reduce the risk of iatrogenic radial nerve injury. METHODS: We dissected 42 upper arms from 21 embalmed adult cadavers (mean age, 74.1 years) and measured the radial nerve in relation to key humeral landmarks from the posterior aspect. Two orthopedic surgeons performed 2 trials each, and intra- and interobserver reliability were high with Cronbach's alpha values of 0.813 and 0.910, respectively. A posterior safe zone for dual plate fixation using an 8-hole 3.5 locking compression plate (LCP) medially and a 7-hole LCP laterally with at least 2 screws per side was defined by expressing fracture location as proportions of humeral length relative to established landmarks. RESULTS: The radial nerve entered the medial humerus at 40.5% and exited laterally at 57.0% of humeral length measured from the proximal end. Key absolute measurements were as follows: proximal humerus to the upper margin of the radial groove, 101.4 mm (range, 58-134 mm); groove length, 43.8 mm (range, 14-72 mm); upper margin of the groove to the olecranon fossa, 127.3 mm (range, 118-159 mm). Expressed as proportions, the posterior safe zone for dual plating spanned 49.1%-76.8% on the posteromedial aspect and 65.5%-88.9% on the posterolateral aspect of the proximal-to-lateral-epicondyle distance, corresponding to 115.3-180.4 mm and 153.7-208.8 mm, respectively, based on the mean humeral length. CONCLUSIONS: This cadaveric study proposes a length-normalized posterior safe zone for dual plating in distal humerus fractures. These anatomical guidelines may assist preoperative planning to avoid radial nerve injury, but clinical validation is required.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42226791/",
+      "doi": "https://doi.org/10.4055/cios25016"
+    },
+    {
+      "pmid": "41664623",
+      "title": "An algorithmic addition for Carotid Blowout Syndrome type 1.",
+      "authors": [
+        "Roel Henneman",
+        "Abrahim Al-Mamgani",
+        "Peter Lohuis",
+        "Alfons Balm"
+      ],
+      "journal": "The Journal of laryngology and otology",
+      "date": "2026 Apr",
+      "date_sort": "2026-04-01",
+      "abstract": "OBJECTIVE: This study focuses on early recognition of carotid blowout syndrome type 1 (threatened artery) and the results of integrity restoration of the surrounding tissue by a pectoralis major myofascial flap. METHODS: This retrospective study included all patients in the period 2010-2020 with carotid blowout syndrome type 1 of the common or internal carotid artery, treated by pectoralis major myofascial flap. RESULTS: Fifteen patients with carotid blowout syndrome type 1 were included, all but one after previous radiotherapy with a total dose up to 136 Gray (range 46-136). Median time from diagnosis till treatment was 1 day. None of the patients progressed to actual bleeding (type 2 or 3). CONCLUSION: Carotid blowout syndrome type 1 should be early recognised and treated by insertion of a pectoralis major myofascial flap that protects the common or internal carotid artery and might prevent progression to a potentially fatal bleed. In our opinion, this policy should be part of the algorithmic approach of this complication.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41664623/",
+      "doi": "https://doi.org/10.1017/S002221512610440X"
+    },
+    {
+      "pmid": "42066274",
+      "title": "Ulnar Nerve Stretch Injury Post Cervical Epidural Steroid Injection: A Case Report.",
+      "authors": [
+        "Alan D Kaye",
+        "Caroline E Gibbs",
+        "Aya Mouhaffel",
+        "Sahar Shekoohi",
+        "Alaa Abd-Elsayed"
+      ],
+      "journal": "Pain medicine case reports",
+      "date": "2026 Apr",
+      "date_sort": "2026-04-01",
+      "abstract": "BACKGROUND: For successful outcomes, interventional pain management procedures commonly require the patient to be prone under fluoroscopy. Nerve injuries can occur from stretching, compression, or direct nerve insult. CASE REPORT: In this case report, we describe a patient receiving a cervical epidural steroid injection while prone over a 17-minute period. He immediately postoperatively reported one-sided severe hand pain and spasm in his lateral fingers. He initially reported cervical radicular pain on the contralateral side, which the patient said felt better immediately after being injected with a mixture of lidocaine, ropivacaine, and dexamethasone into the C5-C6 epidural space. He was sent to the emergency department to rule out a hematoma or any other new pathology; his cervical magnetic resonance image was identical to his baseline preprocedure magnetic resonance image. A variety of medications were administered, including a methylprednisolone dose pack, hydrocodone, gabapentin, and methocarbamol. He was seen in the clinic the following week. At that time he reported ongoing hand pain; an electromyography test was consistent with his physical examination, which showed ulnar dermatome pain and weakness. All symptoms resolved within 2 weeks, and all sensation and motor strength returned to baseline. CONCLUSION: Brachial plexus injury can occur when a patient is prone. In order to minimize nerve injury, care should be taken when positioning patients about to receive an interventional pain management procedure..",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42066274/"
+    },
+    {
+      "pmid": "41933401",
+      "title": "Performance benchmarking of deep learning models for real-time median nerve segmentation and cross-sectional area measurement in ultrasound imaging.",
+      "authors": [
+        "Vaddadi Venkatesh",
+        "Lokesh Bathala",
+        "Raji Susan Mathew",
+        "Phaneendra K Yalavarthy"
+      ],
+      "journal": "Medical physics",
+      "date": "2026 Apr",
+      "date_sort": "2026-04-01",
+      "abstract": "BACKGROUND: Median nerve, a major peripheral nerve, connects the hand to the central nervous system, facilitating upper limb motor function and sensation by transmitting sensory data from the palm and fingers. Damage to this nerve can result in motor and sensory deficits, with carpal tunnel syndrome (CTS) causing compression, leading to tingling and numbness in the thumb, index, middle, and lateral ring fingers. PURPOSE: This study aimed to develop an accurate deep-learning-based segmentation method for measuring the cross-sectional area (CSA) of the median nerve to facilitate the diagnosis of nerve entrapment syndromes and aid in surgical planning, with a focus on CTS. METHODS: This study introduces MNSeg-Net, a novel lightweight multiscale feature fusion network with 2.46M parameters for median nerve segmentation in ultrasound (US) frames, specifically designed to enable a fully automated, end-to-end clinical setup supporting real-time segmentation and CSA computation. The dataset comprised 100 subjects and 30 000 ultrasound frames, which were split into training (80%), validation (10%), and testing (10%) subsets with subject-wise separation to avoid data leakage. MNSeg-Net was benchmarked against state-of-the-art segmentation models, including UNet and its variants (UNet++ and U2Net). The performance was assessed using metrics such as the Dice similarity coefficient (DSC) and CSA difference. The statistical significance of performance differences was evaluated using paired t-tests, effect size (Cohen's d), and one-way ANOVA with Tukey's HSD correction for multiple comparisons at a p $p$  -value threshold of 0.05, while statistical equivalence between models within predefined margins was formally assessed using the two one-sided test (TOST) procedure. Following quantitative validation, the model was deployed in a real-time clinical setup utilizing an Av.io HD Epiphan frame grabber to stream ultrasound images from the ultrasound machine to a GPU-equipped system. A secondary display running parallel to the original ultrasound screen visualized the segmented median nerve and computed the CSA values in real time. RESULTS: MNSeg-Net achieved high segmentation performance, with average DSC scores of 94.7% at the wrist and 83.4% from the wrist to the elbow, and the lowest Hausdorff distance, matching the performance of the best-performing 44-million-parameter heavy U2Net model. Compared to U2Net, MNSeg-Net showed no statistically significant difference in DSC performance (  p = 9.11 × 10 - 1   $p = 9.11 \\times 10^{-1}$  ; Cohen's  d = - 0.003 $d = -0.003$  ; mean difference = -0.001), with formal equivalence testing confirming equivalence across all tested margins (  ± 0.01 , ± 0.03 , ± 0.05 $\\pm 0.01, \\pm 0.03, \\pm 0.05$  ). For CSA estimation, MNSeg-Net also showed no statistically significant difference from clinician-annotated values (  p = 1.14 × 10 - 1   $p = 1.14 \\times 10^{-1}$  ; Cohen's  d = - 0.041 $d = -0.041$  ; mean difference = -0.081), and equivalence was established at the  ± 0.5 $\\pm 0.5$  margin, confirming a strong alignment with expert clinical assessments. MNSeg-Net demonstrated real-time performance by processing up to 43 frames per second on a single GPU, successfully segmenting the median nerve and computing CSA from ultrasound frames. CONCLUSION: The developed MNSeg-Net-based clinical system represents an important step toward real-time median nerve assessment, enabling a fully automated solution for CTS diagnosis. By combining a lightweight architecture, real-time processing capability, and successful clinical deployment, it represents a substantial advancement in the CTS detection and management.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41933401/",
+      "doi": "https://doi.org/10.1002/mp.70414"
+    },
+    {
+      "pmid": "41914701",
+      "title": "A Rare Cadaveric Case Report of the Median Nerve Passing Through the Brachialis Muscle.",
+      "authors": [
+        "Georgios Paraskevas",
+        "Christos Lyrtzis",
+        "Georgios Trikoilis",
+        "Alexia Maistrellis",
+        "Maria Piagkou"
+      ],
+      "journal": "Acta medica academica",
+      "date": "2026 Apr",
+      "date_sort": "2026-04-01",
+      "abstract": "OBJECTIVE: To describe a rare cadaveric topographical variation of the median nerve (MN) involving an atypical relationship with the brachialis muscle (BM). Such variations, although uncommon, may complicate surgical procedures, regional anesthesia, and imaging interpretation. This report documents a variation in which the MN traverses the BM without providing motor innervation. CASE REPORT: During the routine dissection of the right upper limb of a 75-year-old male donated cadaver, a unilateral (right-sided) topographical variation of the MN was identified. The MN diverged from its usual close association with the brachial artery (BA) and followed a medial and posterior course toward the BM. Within the middle third of the arm, the nerve penetrated a macroscopically distinct bundle of BM fibers, traversed the muscle belly, and exited in its distal third. Distally, the MN resumed a superficial course, re-approached the BA, and continued normally through the cubital fossa. No motor or accessory branches from the MN to the BM were identified during its intramuscular course. The surrounding muscle fibers closely encircled the nerve along its intramuscular segment, indicating a restricted anatomical corridor. The musculocutaneous nerve, BA, and the remaining neurovascular structures followed their typical anatomical pathways. CONCLUSION: This anatomical configuration may represent a potential anatomical substrate for proximal MN irritation or compression and may clinically resemble pronator teres syndrome. Awareness of such variants is important for clinicians evaluating MN neuropathies and for surgeons, anesthesiologists, and radiologists working in the anterior compartment of the arm.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41914701/",
+      "doi": "https://doi.org/10.5644/ama2006-124.503"
     },
     {
       "pmid": "41879507",
@@ -2608,23 +2996,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1007/s12565-026-00927-9"
     },
     {
-      "pmid": "41929389",
-      "title": "Resection of the entire first rib for a malignant tumor via the transclavicular approach: a case report and literature review.",
-      "authors": [
-        "Zhiqing Zhao",
-        "Xinli Sun",
-        "Bing Wang",
-        "Taiqiang Yan"
-      ],
-      "journal": "Frontiers in surgery",
-      "date": "2026 Mar 18",
-      "date_sort": "2026-03-18",
-      "abstract": "BACKGROUND: Malignant tumors of the first rib are extremely rare. Resection of the entire first rib is surgically challenging and requires an ingenious approach due to the complex anatomical characteristics. Currently, there is no standardized surgical approach. We herein report a case requiring resection of the entire first rib for a malignant tumor via the transclavicular approach and review relevant literature. CASE PRESENTATION: A 43-year-old Chinese male suffered from right-sided neck and back pain for 1 month. Imaging studies (chest computed tomography, magnetic resonance imaging, and positron emission tomography-computed tomography) revealed an osteolytic lesion with pathological fracture in the right first rib, suggestive of malignancy. Due to the lesion's proximity to critical neurovascular structures, percutaneous biopsy was not feasible. The patient underwent en bloc resection of the entire first rib via the transclavicular approach, which included a V-shaped clavicular osteotomy for exposure, meticulous mobilization and protection of the subclavian vessels and brachial plexus, and subsequent anatomical clavicular reconstruction with a locking plate. The postoperative course was uneventful, with resolution of symptoms and no neurological deficits. Histopathology confirmed lymphoma. CONCLUSIONS: The transclavicular approach provides excellent exposure for the safe and complete resection of first rib tumors, facilitating neurovascular protection and direct visualization. This technique offers a valuable surgical option for selected tumors in this challenging location.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41929389/",
-      "doi": "https://doi.org/10.3389/fsurg.2026.1729706"
-    },
-    {
       "pmid": "41844289",
       "title": "Anatomical study of the dorsal scapular artery in cadavers and its clinical significance.",
       "authors": [
@@ -2640,6 +3011,23 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41844289/",
       "doi": "https://doi.org/10.5115/acb.25.280"
+    },
+    {
+      "pmid": "41929389",
+      "title": "Resection of the entire first rib for a malignant tumor via the transclavicular approach: a case report and literature review.",
+      "authors": [
+        "Zhiqing Zhao",
+        "Xinli Sun",
+        "Bing Wang",
+        "Taiqiang Yan"
+      ],
+      "journal": "Frontiers in surgery",
+      "date": "2026 Mar 18",
+      "date_sort": "2026-03-18",
+      "abstract": "BACKGROUND: Malignant tumors of the first rib are extremely rare. Resection of the entire first rib is surgically challenging and requires an ingenious approach due to the complex anatomical characteristics. Currently, there is no standardized surgical approach. We herein report a case requiring resection of the entire first rib for a malignant tumor via the transclavicular approach and review relevant literature. CASE PRESENTATION: A 43-year-old Chinese male suffered from right-sided neck and back pain for 1 month. Imaging studies (chest computed tomography, magnetic resonance imaging, and positron emission tomography-computed tomography) revealed an osteolytic lesion with pathological fracture in the right first rib, suggestive of malignancy. Due to the lesion's proximity to critical neurovascular structures, percutaneous biopsy was not feasible. The patient underwent en bloc resection of the entire first rib via the transclavicular approach, which included a V-shaped clavicular osteotomy for exposure, meticulous mobilization and protection of the subclavian vessels and brachial plexus, and subsequent anatomical clavicular reconstruction with a locking plate. The postoperative course was uneventful, with resolution of symptoms and no neurological deficits. Histopathology confirmed lymphoma. CONCLUSIONS: The transclavicular approach provides excellent exposure for the safe and complete resection of first rib tumors, facilitating neurovascular protection and direct visualization. This technique offers a valuable surgical option for selected tumors in this challenging location.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41929389/",
+      "doi": "https://doi.org/10.3389/fsurg.2026.1729706"
     },
     {
       "pmid": "41900528",
@@ -2832,26 +3220,19 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1186/s12893-026-03617-5"
     },
     {
-      "pmid": "41939658",
-      "title": "Ultrasound-Guided Hydrodissection for Neurogenic Thoracic Outlet Syndrome Caused by a Cervical Rib: A Case Report.",
+      "pmid": "41927150",
+      "title": "Robotic-Assisted Approaches to Chest Wall Resection: Considerations and Operative Techniques.",
       "authors": [
-        "Yonghyun Yoon",
-        "Ji Hyo Hwang",
-        "Jaeyoung Lee",
-        "Jaewoo Lim",
-        "Teinny Suryadi",
-        "Anwar Suhaimi",
-        "Seungbeom Kim",
-        "Hyeongjik Kim",
-        "King Hei Stanley Lam"
+        "Vignesh Raman",
+        "Bryan M Burt"
       ],
-      "journal": "Cureus",
+      "journal": "Thoracic surgery clinics",
       "date": "2026 Mar 3",
       "date_sort": "2026-03-03",
-      "abstract": "Thoracic outlet syndrome (TOS) is an underdiagnosed condition that is frequently misattributed to cervical spine pathology. Neurogenic TOS (nTOS), the most common subtype, often presents nonspecific upper extremity pain and paresthesia, making diagnosis challenging. We report a case of nTOS associated with a cervical rib that was successfully treated with ultrasound-guided hydrodissection (HD). Dynamic ultrasound examination demonstrated brachial plexus tethering with symptom reproduction. Serial HD resulted in immediate and sustained symptom relief, suggesting that this minimally invasive technique may represent a potential diagnostic adjunct and minimally invasive therapeutic option in carefully selected patients with cervical rib-associated nTOS.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41939658/",
-      "doi": "https://doi.org/10.7759/cureus.104595"
+      "abstract": "Although data are lacking, the authors believe robotic-assisted thoracoscopic chest wall resection is safe and oncologically effective and might be associated with decreased postoperative pain and morbidity compared with traditional open techniques. The criteria for robotic thoracoscopic resection are similar to those used for video-assisted thoracoscopic surgery-guided resection with the exception that a robotic approach is feasible even for superior sulcus and first rib-based lesions. A totally robotic or hybrid approach may be used, with the latter including an incision over the chest wall lesion to enable rib division and extraction following thoracoscopic mobilization.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41927150/",
+      "doi": "https://doi.org/10.1016/j.thorsurg.2026.01.002"
     },
     {
       "pmid": "41766079",
@@ -2874,19 +3255,26 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1097/CND.0000000000000553"
     },
     {
-      "pmid": "41927150",
-      "title": "Robotic-Assisted Approaches to Chest Wall Resection: Considerations and Operative Techniques.",
+      "pmid": "41939658",
+      "title": "Ultrasound-Guided Hydrodissection for Neurogenic Thoracic Outlet Syndrome Caused by a Cervical Rib: A Case Report.",
       "authors": [
-        "Vignesh Raman",
-        "Bryan M Burt"
+        "Yonghyun Yoon",
+        "Ji Hyo Hwang",
+        "Jaeyoung Lee",
+        "Jaewoo Lim",
+        "Teinny Suryadi",
+        "Anwar Suhaimi",
+        "Seungbeom Kim",
+        "Hyeongjik Kim",
+        "King Hei Stanley Lam"
       ],
-      "journal": "Thoracic surgery clinics",
+      "journal": "Cureus",
       "date": "2026 Mar 3",
       "date_sort": "2026-03-03",
-      "abstract": "Although data are lacking, the authors believe robotic-assisted thoracoscopic chest wall resection is safe and oncologically effective and might be associated with decreased postoperative pain and morbidity compared with traditional open techniques. The criteria for robotic thoracoscopic resection are similar to those used for video-assisted thoracoscopic surgery-guided resection with the exception that a robotic approach is feasible even for superior sulcus and first rib-based lesions. A totally robotic or hybrid approach may be used, with the latter including an incision over the chest wall lesion to enable rib division and extraction following thoracoscopic mobilization.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41927150/",
-      "doi": "https://doi.org/10.1016/j.thorsurg.2026.01.002"
+      "abstract": "Thoracic outlet syndrome (TOS) is an underdiagnosed condition that is frequently misattributed to cervical spine pathology. Neurogenic TOS (nTOS), the most common subtype, often presents nonspecific upper extremity pain and paresthesia, making diagnosis challenging. We report a case of nTOS associated with a cervical rib that was successfully treated with ultrasound-guided hydrodissection (HD). Dynamic ultrasound examination demonstrated brachial plexus tethering with symptom reproduction. Serial HD resulted in immediate and sustained symptom relief, suggesting that this minimally invasive technique may represent a potential diagnostic adjunct and minimally invasive therapeutic option in carefully selected patients with cervical rib-associated nTOS.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41939658/",
+      "doi": "https://doi.org/10.7759/cureus.104595"
     },
     {
       "pmid": "42023676",
@@ -2906,6 +3294,21 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1093/jvimsj/aalag068"
     },
     {
+      "pmid": "41781844",
+      "title": "Cubital Tunnel Syndrome Caused by Ulnar Nerve Compression by a Flexor Ulnaris Tendon Sheath Cyst.",
+      "authors": [
+        "Xiaoli Zhu",
+        "Yao Huang"
+      ],
+      "journal": "Journal of the College of Physicians and Surgeons--Pakistan : JCPSP",
+      "date": "2026 Mar",
+      "date_sort": "2026-03-01",
+      "abstract": "",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41781844/",
+      "doi": "https://doi.org/10.29271/jcpsp.2026.03.421"
+    },
+    {
       "pmid": "40990056",
       "title": "Backpack Load Carriage Affects Motor and Sensory Responses of the Median Nerve.",
       "authors": [
@@ -2920,21 +3323,6 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40990056/",
       "doi": "https://doi.org/10.1093/milmed/usaf459"
-    },
-    {
-      "pmid": "41781844",
-      "title": "Cubital Tunnel Syndrome Caused by Ulnar Nerve Compression by a Flexor Ulnaris Tendon Sheath Cyst.",
-      "authors": [
-        "Xiaoli Zhu",
-        "Yao Huang"
-      ],
-      "journal": "Journal of the College of Physicians and Surgeons--Pakistan : JCPSP",
-      "date": "2026 Mar",
-      "date_sort": "2026-03-01",
-      "abstract": "",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41781844/",
-      "doi": "https://doi.org/10.29271/jcpsp.2026.03.421"
     },
     {
       "pmid": "41760087",
@@ -3116,23 +3504,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.wneu.2026.124872"
     },
     {
-      "pmid": "41846666",
-      "title": "Brentuximab-Induced Peripheral Neuropathy in the Setting of Radiation-Induced Brachial Plexopathy.",
-      "authors": [
-        "Auden Gu",
-        "Yehuda Masturov",
-        "Mark Rekant",
-        "Andrew Miller"
-      ],
-      "journal": "Cureus",
-      "date": "2026 Feb 13",
-      "date_sort": "2026-02-13",
-      "abstract": "Peripheral neuropathy is characterized by progressive, debilitating sensory loss and motor dysfunction. Radiation-induced brachial plexopathy (RIBP) causes significant motor disability in approximately 1.2% of patients receiving radiotherapy. The incidence of chemotherapy-induced peripheral neuropathy (CIPN) has increased with the expanded use of chemotherapeutic agents. Brentuximab vedotin (BV), an anti-CD30 monoclonal antibody approved for Hodgkin's lymphoma (HL) in the pediatric population, induces sensory neuropathy. The double crush phenomenon describes two sites of nerve compression along a peripheral nerve, resulting in greater neurological dysfunction than at one site. One example is when CIPN is concomitant with RIBP, although these cases are not well described in the literature. A patient with BV-induced CIPN with concomitant RIBP was seen at our tertiary referral center, which specializes in complex upper extremity care. This case contributes to the literature by describing the diagnosis and clinical characteristics of chemoradiotherapy-related neuropathies and their subsequent management. A 16-year-old male with a history of refractory HL presented with significant right upper extremity weakness. Nine months prior, he had completed 14 rounds of stereotactic body radiotherapy; seven months prior, he had begun maintenance therapy with BV. Within four months of his visit, weakness progressed to his bilateral lower extremities and contralateral upper extremity with mild distal sensory loss. Electromyography and nerve conduction studies evaluating peripheral nerve function demonstrated an asymmetric, non-length-dependent, predominantly motor-sensory polyradiculoneuropathy. MRI of the brachial plexus and cervical spine demonstrated asymmetric thickening of the right C5-C8 nerve roots and trunks with a high T2 signal and subtle enhancement with contrast and no infiltrative neoplastic lesion. Treatment with oral prednisone for four weeks resulted in objective clinical improvement three months after treatment was initiated. Neurotoxic chemotherapeutic agents may potentiate the effects of radiotherapy, resulting in progressive sensory symptoms. BV neurotoxicity may be related to autoimmunity or inhibition of axonal transport. The double crush phenomenon accounts for atypical presentations in patients receiving local radiotherapy or chemotherapeutic agents. Further studies are required to characterize the double crush phenomenon in cancer patients.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41846666/",
-      "doi": "https://doi.org/10.7759/cureus.103554"
-    },
-    {
       "pmid": "41783201",
       "title": "Complications and clinical benefits of the combined supra- and infraclavicular approach in neurogenic thoracic outlet syndrome.",
       "authors": [
@@ -3148,6 +3519,23 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41783201/",
       "doi": "https://doi.org/10.25259/SNI_1362_2025"
+    },
+    {
+      "pmid": "41846666",
+      "title": "Brentuximab-Induced Peripheral Neuropathy in the Setting of Radiation-Induced Brachial Plexopathy.",
+      "authors": [
+        "Auden Gu",
+        "Yehuda Masturov",
+        "Mark Rekant",
+        "Andrew Miller"
+      ],
+      "journal": "Cureus",
+      "date": "2026 Feb 13",
+      "date_sort": "2026-02-13",
+      "abstract": "Peripheral neuropathy is characterized by progressive, debilitating sensory loss and motor dysfunction. Radiation-induced brachial plexopathy (RIBP) causes significant motor disability in approximately 1.2% of patients receiving radiotherapy. The incidence of chemotherapy-induced peripheral neuropathy (CIPN) has increased with the expanded use of chemotherapeutic agents. Brentuximab vedotin (BV), an anti-CD30 monoclonal antibody approved for Hodgkin's lymphoma (HL) in the pediatric population, induces sensory neuropathy. The double crush phenomenon describes two sites of nerve compression along a peripheral nerve, resulting in greater neurological dysfunction than at one site. One example is when CIPN is concomitant with RIBP, although these cases are not well described in the literature. A patient with BV-induced CIPN with concomitant RIBP was seen at our tertiary referral center, which specializes in complex upper extremity care. This case contributes to the literature by describing the diagnosis and clinical characteristics of chemoradiotherapy-related neuropathies and their subsequent management. A 16-year-old male with a history of refractory HL presented with significant right upper extremity weakness. Nine months prior, he had completed 14 rounds of stereotactic body radiotherapy; seven months prior, he had begun maintenance therapy with BV. Within four months of his visit, weakness progressed to his bilateral lower extremities and contralateral upper extremity with mild distal sensory loss. Electromyography and nerve conduction studies evaluating peripheral nerve function demonstrated an asymmetric, non-length-dependent, predominantly motor-sensory polyradiculoneuropathy. MRI of the brachial plexus and cervical spine demonstrated asymmetric thickening of the right C5-C8 nerve roots and trunks with a high T2 signal and subtle enhancement with contrast and no infiltrative neoplastic lesion. Treatment with oral prednisone for four weeks resulted in objective clinical improvement three months after treatment was initiated. Neurotoxic chemotherapeutic agents may potentiate the effects of radiotherapy, resulting in progressive sensory symptoms. BV neurotoxicity may be related to autoimmunity or inhibition of axonal transport. The double crush phenomenon accounts for atypical presentations in patients receiving local radiotherapy or chemotherapeutic agents. Further studies are required to characterize the double crush phenomenon in cancer patients.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41846666/",
+      "doi": "https://doi.org/10.7759/cureus.103554"
     },
     {
       "pmid": "41677348",
@@ -3219,22 +3607,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.3390/medicina62020332"
     },
     {
-      "pmid": "41809023",
-      "title": "Congenital first and second rib fusion causing neurogenic thoracic outlet syndrome in an adolescent.",
-      "authors": [
-        "Daiven S Sharma",
-        "Ulugbek Negmadjanov",
-        "Kevin Z Chang"
-      ],
-      "journal": "Journal of vascular surgery cases and innovative techniques",
-      "date": "2026 Feb 5",
-      "date_sort": "2026-02-05",
-      "abstract": "A 14-year-old girl presented with progressive right-sided neck and shoulder pain and ulnar-distribution paresthesia, consistent with neurogenic thoracic outlet syndrome. Computed tomography imaging revealed congenital fusion of the right first and second ribs causing brachial plexus compression. Conservative therapy was ineffective, and she underwent a transaxillary resection of the fused right first and second ribs with anterior scalenectomy. Intraoperatively, dense periosteal scarring and brachial plexus entrapment were identified. Symptoms fully resolved postoperatively. Congenital first-second rib synostosis is an exceptionally rare cause of pediatric neurogenic thoracic outlet syndrome. Early recognition and surgical decompression can prevent chronic disability and restore normal function.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41809023/",
-      "doi": "https://doi.org/10.1016/j.jvscit.2026.102178"
-    },
-    {
       "pmid": "41653968",
       "title": "Functional Short-Term Outcomes After Transaxillary First Rib Resection in Thoracic Outlet Syndrome.",
       "authors": [
@@ -3293,6 +3665,22 @@ window.pubmedArticles = {
       "article_type": "Review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41657761/",
       "doi": "https://doi.org/10.1177/17589983251411877"
+    },
+    {
+      "pmid": "41809023",
+      "title": "Congenital first and second rib fusion causing neurogenic thoracic outlet syndrome in an adolescent.",
+      "authors": [
+        "Daiven S Sharma",
+        "Ulugbek Negmadjanov",
+        "Kevin Z Chang"
+      ],
+      "journal": "Journal of vascular surgery cases and innovative techniques",
+      "date": "2026 Feb 5",
+      "date_sort": "2026-02-05",
+      "abstract": "A 14-year-old girl presented with progressive right-sided neck and shoulder pain and ulnar-distribution paresthesia, consistent with neurogenic thoracic outlet syndrome. Computed tomography imaging revealed congenital fusion of the right first and second ribs causing brachial plexus compression. Conservative therapy was ineffective, and she underwent a transaxillary resection of the fused right first and second ribs with anterior scalenectomy. Intraoperatively, dense periosteal scarring and brachial plexus entrapment were identified. Symptoms fully resolved postoperatively. Congenital first-second rib synostosis is an exceptionally rare cause of pediatric neurogenic thoracic outlet syndrome. Early recognition and surgical decompression can prevent chronic disability and restore normal function.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41809023/",
+      "doi": "https://doi.org/10.1016/j.jvscit.2026.102178"
     },
     {
       "pmid": "41643844",
@@ -3357,21 +3745,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1186/s13018-026-06694-7"
     },
     {
-      "pmid": "41779989",
-      "title": "Bilateral Upper Extremity Neuropathy and Paraplegia: A Case Report.",
-      "authors": [
-        "Alexander E Deiongh",
-        "Komalpreet K Badial",
-        "Kyaw Z Lin"
-      ],
-      "journal": "Pain medicine case reports",
-      "date": "2026 Feb",
-      "date_sort": "2026-02-01",
-      "abstract": "BACKGROUND: Patients who experience spinal injury and secondary paraplegia encounter a variety of risk factors that contribute to the development of subsequent upper extremity pathology. Trauma to surrounding structures, invasive surgical interventions, hardware placement, and overuse of the upper extremity among manual wheelchair users may further increase this risk. CASE REPORT: A 36-year-old woman suffered spinal and rib injuries, requiring surgical fixation, and recently developed paresthesias in her upper extremities. Prolonged manual wheelchair use presumably contributed to further associated injury. Thorough evaluation of the patient, including electrodiagnostic studies, supported a diagnosis of carpal tunnel syndrome. However, additional factors in the patient's history and physical examination findings supported concomitant thoracic outlet syndrome. CONCLUSIONS: Our case emphasizes the importance of recognizing the nonclassical presentation of peripheral compression syndromes, performing a thorough evaluation, and providing the most appropriate management to promote optimal functioning and ultimately preserve one's quality of life.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41779989/"
-    },
-    {
       "pmid": "40742865",
       "title": "Coordinate-Independent Ultrasound Assessment for Complex Tissue Kinematics: A Preliminary Study on Median Nerve Mobility.",
       "authors": [
@@ -3390,6 +3763,21 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40742865/",
       "doi": "https://doi.org/10.1109/TBME.2025.3590541"
+    },
+    {
+      "pmid": "41779989",
+      "title": "Bilateral Upper Extremity Neuropathy and Paraplegia: A Case Report.",
+      "authors": [
+        "Alexander E Deiongh",
+        "Komalpreet K Badial",
+        "Kyaw Z Lin"
+      ],
+      "journal": "Pain medicine case reports",
+      "date": "2026 Feb",
+      "date_sort": "2026-02-01",
+      "abstract": "BACKGROUND: Patients who experience spinal injury and secondary paraplegia encounter a variety of risk factors that contribute to the development of subsequent upper extremity pathology. Trauma to surrounding structures, invasive surgical interventions, hardware placement, and overuse of the upper extremity among manual wheelchair users may further increase this risk. CASE REPORT: A 36-year-old woman suffered spinal and rib injuries, requiring surgical fixation, and recently developed paresthesias in her upper extremities. Prolonged manual wheelchair use presumably contributed to further associated injury. Thorough evaluation of the patient, including electrodiagnostic studies, supported a diagnosis of carpal tunnel syndrome. However, additional factors in the patient's history and physical examination findings supported concomitant thoracic outlet syndrome. CONCLUSIONS: Our case emphasizes the importance of recognizing the nonclassical presentation of peripheral compression syndromes, performing a thorough evaluation, and providing the most appropriate management to promote optimal functioning and ultimately preserve one's quality of life.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41779989/"
     },
     {
       "pmid": "41660453",
@@ -3436,6 +3824,25 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41588369/",
       "doi": "https://doi.org/10.1186/s12893-025-03432-4"
+    },
+    {
+      "pmid": "41582308",
+      "title": "Enhancing Carpal Tunnel Syndrome Diagnosis: The Combined Use of CTS-6 and Ultrasound Measured Median Nerve CSA.",
+      "authors": [
+        "Rachel Hyzny",
+        "Stacia Ruse",
+        "Michael Niemann",
+        "Christopher Gonzalez",
+        "Jenna Dvorsky",
+        "John Fowler"
+      ],
+      "journal": "Hand (New York, N.Y.)",
+      "date": "2026 Jan 25",
+      "date_sort": "2026-01-25",
+      "abstract": "BACKGROUND: While clinical examination for carpal tunnel syndrome (CTS) is the first-line diagnostic method, its accuracy can vary, particularly among clinicians without specialized training. The CTS-6 questionnaire and ultrasound measurement of the median nerve's cross-sectional area (CSA) are two widely studied diagnostic methods. Combining these tools may provide a more reliable and standardized approach to CTS diagnosis. METHODS: A review was conducted of patients aged 18 years or older screened for CTS from June 2023 to Sept 2023. We combined scores using the formula (CTS-6 score + 2 × CSA) based on a previous study by Kimura et al. We then used the Index of Union and positive likelihood ratio (PLR) to analyze the optimal cutoff values for the combined score. RESULTS: A total of 142 hands were analyzed. The combined score had the highest sensitivity, while the CTS-6 alone had the highest specificity. The accuracy of the combined score with a cutoff value of 31.25 was equal to that of the CTS-6 score alone. Per the Index of Union, the optimized cutoff for the combined score was 27.68. Maximizing the PLR, the combined score cutoff was found to be 34.08. CONCLUSIONS: Combining the CTS-6 and median nerve CSA offers the most accurate method for diagnosing CTS. A lower cutoff value (27.68 vs. 31.25) improved the sensitivity of the combined score, demonstrating a strong diagnostic performance for CTS as a screening tool. Alternatively, using the PLR-optimized cutoff (34.08), this becomes a highly specific confirmatory test.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41582308/",
+      "doi": "https://doi.org/10.1177/15589447251411545"
     },
     {
       "pmid": "41581800",
@@ -3541,23 +3948,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1177/10538127251411107"
     },
     {
-      "pmid": "41545217",
-      "title": "Complex revision elbow arthroplasty for periprosthetic Holstein-Lewis fracture with delayed onset radial nerve entrapment after skydiving injury.",
-      "authors": [
-        "Karthik Saravanan",
-        "Alexander Kristian Woods",
-        "Leela Sayed",
-        "Christopher Paul Little"
-      ],
-      "journal": "BMJ case reports",
-      "date": "2026 Jan 16",
-      "date_sort": "2026-01-16",
-      "abstract": "Holstein-Lewis fractures are spiral fractures in the distal third of the humeral shaft, which carry increased risk of radial nerve palsy compared with other humeral shaft fractures; these fractures are usually managed conservatively. However, there is no case in the existing literature that describes the management of Holstein-Lewis fractures with radial nerve entrapment in a patient with a history of total elbow arthroplasty (TEA). Here, we present the first documented case of a complex revision elbow arthroplasty for Holstein-Lewis fracture with delayed onset radial nerve entrapment after a skydiving injury. In patients with Holstein-Lewis fractures who underwent previous TEA, we identify the increased risk of nerve entrapment due to loose metallosis surrounding the fracture site and discuss the operative challenges that these rarer cases pose. We also necessitate the early monitoring of suspected neurapraxia in these patients and highlight the prognostic benefits of performing timely nerve exploration and operative intervention.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41545217/",
-      "doi": "https://doi.org/10.1136/bcr-2025-268469"
-    },
-    {
       "pmid": "41704797",
       "title": "Patient-reported outcomes after upper-extremity deep vein thrombosis due to compression syndromes: a multinational longitudinal retrospective study.",
       "authors": [
@@ -3585,6 +3975,23 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41704797/",
       "doi": "https://doi.org/10.1016/j.rpth.2026.103358"
+    },
+    {
+      "pmid": "41545217",
+      "title": "Complex revision elbow arthroplasty for periprosthetic Holstein-Lewis fracture with delayed onset radial nerve entrapment after skydiving injury.",
+      "authors": [
+        "Karthik Saravanan",
+        "Alexander Kristian Woods",
+        "Leela Sayed",
+        "Christopher Paul Little"
+      ],
+      "journal": "BMJ case reports",
+      "date": "2026 Jan 16",
+      "date_sort": "2026-01-16",
+      "abstract": "Holstein-Lewis fractures are spiral fractures in the distal third of the humeral shaft, which carry increased risk of radial nerve palsy compared with other humeral shaft fractures; these fractures are usually managed conservatively. However, there is no case in the existing literature that describes the management of Holstein-Lewis fractures with radial nerve entrapment in a patient with a history of total elbow arthroplasty (TEA). Here, we present the first documented case of a complex revision elbow arthroplasty for Holstein-Lewis fracture with delayed onset radial nerve entrapment after a skydiving injury. In patients with Holstein-Lewis fractures who underwent previous TEA, we identify the increased risk of nerve entrapment due to loose metallosis surrounding the fracture site and discuss the operative challenges that these rarer cases pose. We also necessitate the early monitoring of suspected neurapraxia in these patients and highlight the prognostic benefits of performing timely nerve exploration and operative intervention.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41545217/",
+      "doi": "https://doi.org/10.1136/bcr-2025-268469"
     },
     {
       "pmid": "41539700",
@@ -3734,25 +4141,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.3174/ajnr.A8915"
     },
     {
-      "pmid": "41792064",
-      "title": "A New Method for the Diagnosis of Early Carpal Tunnel Syndrome by Means of Pressurised Electromyography.",
-      "authors": [
-        "Lishuai Miao",
-        "Xiaokuan Fu",
-        "Peng Li",
-        "Tongling Wu",
-        "Yuanhui Zhou",
-        "Yue Liu"
-      ],
-      "journal": "Journal of the College of Physicians and Surgeons--Pakistan : JCPSP",
-      "date": "2026 Jan",
-      "date_sort": "2026-01-01",
-      "abstract": "OBJECTIVE: To test the diagnosis of early carpal tunnel syndrome (CTS) by assessing dorsal extension, distal sensation, and motor latency. STUDY DESIGN: An observational study. Place and Duration of the Study: Department of Orthopaedic Surgery, Longgang District People's Hospital of Shenzhen and the Second Affiliated Hospital of the Chinese University of Hong Kong, Shenzhen, China, from March 2018 to July 2023. METHODOLOGY: Electromyography was performed on 82 hands of 62 patients with CTS. Distal sensory and motor latency measurements before and after the compression were analysed. Paired t-test was used to analyse the experimental data. RESULTS: Compared to before compression (DSL = 4.17 ms, DML = 5.25 ms), the results showed that the distal sensory and motor latency of the median nerve were significantly longer in mild cases (DSL = 4.73 ms, DML = 5.51 ms). However, the sensory nerve action potential (SNAP) and compound muscle action potential (CMAP) were significantly lower, decreasing from 13.56 μv and 6.69 mv to 13.09 μv and 6.27 mv, respectively. In moderately severe patients, the DSL was significantly longer than before compression, with the mean value increasing from 4.38 ms to 4.86 ms. CONCLUSION: Electromyography in the dorsal extension position of the wrist has practical value in the diagnosis of early CTS. KEY WORDS: Wrist carpal tunnel syndrome, Median nerve, Electromyography, Dorsal extension.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41792064/",
-      "doi": "https://doi.org/10.29271/jcpsp.2026.01.38"
-    },
-    {
       "pmid": "41289458",
       "title": "Neuropathies of the Shoulder Girdle and Brachium.",
       "authors": [
@@ -3788,6 +4176,22 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.5603/fm.109749"
     },
     {
+      "pmid": "42036341",
+      "title": "[Shortening the Scan Time of Three-dimensional T2-weighted Fat-suppressed Imaging Using DIXON and Compressed Sensing for the Brachial Plexus].",
+      "authors": [
+        "Tatsuya Yamasaki",
+        "Takuya Kobata",
+        "Yuji Miyatake"
+      ],
+      "journal": "Nihon Hoshasen Gijutsu Gakkai zasshi",
+      "date": "2026 Jan",
+      "date_sort": "2026-01-01",
+      "abstract": "PURPOSE: The purpose of this study was to shorten scan time for three-dimensional fat-suppressed T2-weighted imaging (3D FS-T2WI) using DIXON and compressed sensing (HyperSense: HS), while maintaining adequate visualization of the brachial plexus. METHODS: 3D FS-T2WI of a phantom and the neck of healthy volunteers were acquired while varying the echo time (TE), echo train length (ETL) and HS factor (HSf). Image quality was evaluated based on the visual assessment of the brachial plexus in volunteers and the contrast ratios between nerve-mimicking, muscle-mimicking, blood-mimicking, and fat-mimicking materials in the phantom. RESULTS: The highest nerve-to-muscle and nerve-to-blood contrast ratios, as well as the best visual evaluation scores, were observed with longer TE values. As ETL increased, both tissue contrast ratios and visual evaluation scores decreased; however, scan time became shorter. Increasing the HSf did not significantly affect contrast ratios or visual evaluation scores, but it also contributed to a shorter scan time. CONCLUSION: Using the parameters TE=110 ms, ETL=120, and HSf=2.5, it was possible to shorten scan time while maintaining visualization of the brachial plexus.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42036341/",
+      "doi": "https://doi.org/10.6009/jjrt.26-1615"
+    },
+    {
       "pmid": "41563882",
       "title": "Reverse End-to-Side Abductor Digiti Minimi-to-Recurrent Motor Branch Nerve Transfer for Severe Carpal Tunnel Syndrome: Report of Three Cases.",
       "authors": [
@@ -3806,20 +4210,23 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1002/micr.70184"
     },
     {
-      "pmid": "42036341",
-      "title": "[Shortening the Scan Time of Three-dimensional T2-weighted Fat-suppressed Imaging Using DIXON and Compressed Sensing for the Brachial Plexus].",
+      "pmid": "41792064",
+      "title": "A New Method for the Diagnosis of Early Carpal Tunnel Syndrome by Means of Pressurised Electromyography.",
       "authors": [
-        "Tatsuya Yamasaki",
-        "Takuya Kobata",
-        "Yuji Miyatake"
+        "Lishuai Miao",
+        "Xiaokuan Fu",
+        "Peng Li",
+        "Tongling Wu",
+        "Yuanhui Zhou",
+        "Yue Liu"
       ],
-      "journal": "Nihon Hoshasen Gijutsu Gakkai zasshi",
+      "journal": "Journal of the College of Physicians and Surgeons--Pakistan : JCPSP",
       "date": "2026 Jan",
       "date_sort": "2026-01-01",
-      "abstract": "PURPOSE: The purpose of this study was to shorten scan time for three-dimensional fat-suppressed T2-weighted imaging (3D FS-T2WI) using DIXON and compressed sensing (HyperSense: HS), while maintaining adequate visualization of the brachial plexus. METHODS: 3D FS-T2WI of a phantom and the neck of healthy volunteers were acquired while varying the echo time (TE), echo train length (ETL) and HS factor (HSf). Image quality was evaluated based on the visual assessment of the brachial plexus in volunteers and the contrast ratios between nerve-mimicking, muscle-mimicking, blood-mimicking, and fat-mimicking materials in the phantom. RESULTS: The highest nerve-to-muscle and nerve-to-blood contrast ratios, as well as the best visual evaluation scores, were observed with longer TE values. As ETL increased, both tissue contrast ratios and visual evaluation scores decreased; however, scan time became shorter. Increasing the HSf did not significantly affect contrast ratios or visual evaluation scores, but it also contributed to a shorter scan time. CONCLUSION: Using the parameters TE=110 ms, ETL=120, and HSf=2.5, it was possible to shorten scan time while maintaining visualization of the brachial plexus.",
+      "abstract": "OBJECTIVE: To test the diagnosis of early carpal tunnel syndrome (CTS) by assessing dorsal extension, distal sensation, and motor latency. STUDY DESIGN: An observational study. Place and Duration of the Study: Department of Orthopaedic Surgery, Longgang District People's Hospital of Shenzhen and the Second Affiliated Hospital of the Chinese University of Hong Kong, Shenzhen, China, from March 2018 to July 2023. METHODOLOGY: Electromyography was performed on 82 hands of 62 patients with CTS. Distal sensory and motor latency measurements before and after the compression were analysed. Paired t-test was used to analyse the experimental data. RESULTS: Compared to before compression (DSL = 4.17 ms, DML = 5.25 ms), the results showed that the distal sensory and motor latency of the median nerve were significantly longer in mild cases (DSL = 4.73 ms, DML = 5.51 ms). However, the sensory nerve action potential (SNAP) and compound muscle action potential (CMAP) were significantly lower, decreasing from 13.56 μv and 6.69 mv to 13.09 μv and 6.27 mv, respectively. In moderately severe patients, the DSL was significantly longer than before compression, with the mean value increasing from 4.38 ms to 4.86 ms. CONCLUSION: Electromyography in the dorsal extension position of the wrist has practical value in the diagnosis of early CTS. KEY WORDS: Wrist carpal tunnel syndrome, Median nerve, Electromyography, Dorsal extension.",
       "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42036341/",
-      "doi": "https://doi.org/10.6009/jjrt.26-1615"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41792064/",
+      "doi": "https://doi.org/10.29271/jcpsp.2026.01.38"
     },
     {
       "pmid": "41474925",
@@ -3837,6 +4244,23 @@ window.pubmedArticles = {
       "abstract": "The brachial plexus is a complex network that transmits motor and sensory signals between the spinal cord and the upper limbs. Klumpke's palsy, a rare injury affecting the lower brachial plexus (C8-T1 roots), commonly occurs in newborns or adults after severe trauma and is characterized by a claw-hand deformity, sensory loss along the medial forearm and hand and weakness in the small muscles of the hand. Adult-onset Klumpke's palsy following minor trauma is exceptionally rare. We report a unique case of isolated right-sided Klumpke's palsy in a 31-year-old male after a trivial fall from bed. Nerve conduction studies confirmed the diagnosis, showing reduced compound muscle action potentials and absent F-wave responses in the right median and ulnar nerves, consistent with a postganglionic lesion in the lower brachial plexus. A previously healthy 31-year-old man presented with two months of pain, numbness and tingling in his right forearm and hand following a minor fall. He experienced difficulty grasping objects, weakness and claw hand deformity. Examination revealed reduced motor strength in wrist and finger muscles, decreased sensation in C8-T1 dermatomes and hypothenar atrophy, with preserved reflexes and intact cranial nerves. Electrophysiological tests showed absent CMAP in the right ulnar nerve and reduced CMAP in the right median nerve, with no F-waves detected, while sensory conduction was normal. The patient received conservative treatment through a multidisciplinary approach. Physiotherapy focused on range-of-motion exercises, strengthening unaffected muscles, using splints to reduce claw deformity, gabapentin for neuropathic pain and NSAIDs for inflammation and nerve conduction studies were scheduled every three months to monitor recovery. The patient reported prior upper arm compression from a tight bandage, which may have contributed. This case emphasizes the importance of considering lower brachial plexus injury after minor trauma and highlights the key role of electrophysiological diagnosis.",
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41474925/"
+    },
+    {
+      "pmid": "41625720",
+      "title": "Horseshoe Lung Associated with Left-sided Scimitar Syndrome in an Infant with Complex Congenital Heart Disease.",
+      "authors": [
+        "Elia Spinelli",
+        "Domenico Sirico",
+        "Vladimiro Vida",
+        "Giovanni Di Salvo"
+      ],
+      "journal": "Journal of cardiovascular echography",
+      "date": "2025 Dec 31",
+      "date_sort": "2025-12-31",
+      "abstract": "We report a unique case of left-sided scimitar syndrome associated with horseshoe lung (HL) in a newborn with a prenatal diagnosis, confirmed at birth, of complex congenital heart disease (CHD). The cardiac anomalies included right atrial isomerism, persistent left superior vena cava, unbalanced complete atrioventricular (AV) atrial septal defect with atresia of the left component of the AV valve and a hypoplastic left ventricle, double outlet right ventricle, malposition of the great arteries, and anomalous origin of left pulmonary artery (AOLPA) from the perihilar portion of the right pulmonary artery. The combination of echocardiography, cardiac computed tomography, three-dimensional virtual reconstruction, and diagnostic heart catheterization provided complementary insights, each contributing critically to the final diagnosis. This case represents the first reported association of HL with left-sided scimitar syndrome and pseudo-pulmonary sling in a neonate with complex CHD, emphasizing the role of multimodality imaging for accurate diagnosis and clinical decision-making.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41625720/",
+      "doi": "https://doi.org/10.4103/jcecho.jcecho_125_25"
     },
     {
       "pmid": "41472546",
@@ -3857,23 +4281,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1177/00034894251408693"
     },
     {
-      "pmid": "41625720",
-      "title": "Horseshoe Lung Associated with Left-sided Scimitar Syndrome in an Infant with Complex Congenital Heart Disease.",
-      "authors": [
-        "Elia Spinelli",
-        "Domenico Sirico",
-        "Vladimiro Vida",
-        "Giovanni Di Salvo"
-      ],
-      "journal": "Journal of cardiovascular echography",
-      "date": "2025 Dec 31",
-      "date_sort": "2025-12-31",
-      "abstract": "We report a unique case of left-sided scimitar syndrome associated with horseshoe lung (HL) in a newborn with a prenatal diagnosis, confirmed at birth, of complex congenital heart disease (CHD). The cardiac anomalies included right atrial isomerism, persistent left superior vena cava, unbalanced complete atrioventricular (AV) atrial septal defect with atresia of the left component of the AV valve and a hypoplastic left ventricle, double outlet right ventricle, malposition of the great arteries, and anomalous origin of left pulmonary artery (AOLPA) from the perihilar portion of the right pulmonary artery. The combination of echocardiography, cardiac computed tomography, three-dimensional virtual reconstruction, and diagnostic heart catheterization provided complementary insights, each contributing critically to the final diagnosis. This case represents the first reported association of HL with left-sided scimitar syndrome and pseudo-pulmonary sling in a neonate with complex CHD, emphasizing the role of multimodality imaging for accurate diagnosis and clinical decision-making.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41625720/",
-      "doi": "https://doi.org/10.4103/jcecho.jcecho_125_25"
-    },
-    {
       "pmid": "41805620",
       "title": "[Accessory cervical rib as a cause of arterial thoracic outlet syndrome (clinical case)].",
       "authors": [
@@ -3889,6 +4296,25 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41805620/",
       "doi": "https://doi.org/10.33029/1027-6661-2025-31-4-132-136"
+    },
+    {
+      "pmid": "41475622",
+      "title": "Bibliometric and Visualization Analysis of Ultrasound Imaging in Carpal Tunnel Syndrome Based on CiteSpace.",
+      "authors": [
+        "Chao Wang",
+        "Jing Wang",
+        "Xiaoqing Shen",
+        "Fengyu Zheng",
+        "Congxin Zhuang",
+        "Jinzhong Wang"
+      ],
+      "journal": "Seminars in ultrasound, CT, and MR",
+      "date": "2025 Dec 29",
+      "date_sort": "2025-12-29",
+      "abstract": "Carpal tunnel syndrome (CTS) is a common peripheral nerve disease that is addressed by hand surgery, and it is caused by increased pressure in the carpal tunnel, which compresses the median nerve. Ultrasound can clearly visualize the internal structures of the carpal tunnel and assess the morphology and mobility of the median nerve, which play an important role in the diagnosis of CTS. In this study, CiteSpace (version 6.2 R6) was employed to analyze the academic literature concerning countries, institutions, journals, authors, and keywords to identify the research trends and hotspots of ultrasound in CTS and to identify future research directions. Literature on ultrasound imaging of CTS published between 1998 and June 2025 was retrieved from the Web of Science Core Collection. CiteSpace software was used to analyze countries, institutions, journals, authors, and keywords. The United States had the highest number of publications. Keyword analysis showed that CTS, the median nerve, diagnosis, cross-sectional area reference values, and ultrasound evaluation were the main research focuses. The United States, the United Kingdom, and Austria play important roles in ultrasound research on CTS. Ultrasound evaluation of the median nerve cross-sectional area and mobility is a key direction for the diagnosis of CTS, and current research hotspots focus on shear wave elastography techniques. In addition, we predict that with the advancement of ultrasound blood flow detection technology, assessing blood flow in the median nerve will become an important research direction.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41475622/",
+      "doi": "https://doi.org/10.1053/j.sult.2025.12.005"
     },
     {
       "pmid": "41457202",
@@ -3911,25 +4337,6 @@ window.pubmedArticles = {
       "article_type": "Review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41457202/",
       "doi": "https://doi.org/10.1007/s11916-025-01457-1"
-    },
-    {
-      "pmid": "41475622",
-      "title": "Bibliometric and Visualization Analysis of Ultrasound Imaging in Carpal Tunnel Syndrome Based on CiteSpace.",
-      "authors": [
-        "Chao Wang",
-        "Jing Wang",
-        "Xiaoqing Shen",
-        "Fengyu Zheng",
-        "Congxin Zhuang",
-        "Jinzhong Wang"
-      ],
-      "journal": "Seminars in ultrasound, CT, and MR",
-      "date": "2025 Dec 29",
-      "date_sort": "2025-12-29",
-      "abstract": "Carpal tunnel syndrome (CTS) is a common peripheral nerve disease that is addressed by hand surgery, and it is caused by increased pressure in the carpal tunnel, which compresses the median nerve. Ultrasound can clearly visualize the internal structures of the carpal tunnel and assess the morphology and mobility of the median nerve, which play an important role in the diagnosis of CTS. In this study, CiteSpace (version 6.2 R6) was employed to analyze the academic literature concerning countries, institutions, journals, authors, and keywords to identify the research trends and hotspots of ultrasound in CTS and to identify future research directions. Literature on ultrasound imaging of CTS published between 1998 and June 2025 was retrieved from the Web of Science Core Collection. CiteSpace software was used to analyze countries, institutions, journals, authors, and keywords. The United States had the highest number of publications. Keyword analysis showed that CTS, the median nerve, diagnosis, cross-sectional area reference values, and ultrasound evaluation were the main research focuses. The United States, the United Kingdom, and Austria play important roles in ultrasound research on CTS. Ultrasound evaluation of the median nerve cross-sectional area and mobility is a key direction for the diagnosis of CTS, and current research hotspots focus on shear wave elastography techniques. In addition, we predict that with the advancement of ultrasound blood flow detection technology, assessing blood flow in the median nerve will become an important research direction.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41475622/",
-      "doi": "https://doi.org/10.1053/j.sult.2025.12.005"
     },
     {
       "pmid": "41589147",
@@ -4005,6 +4412,23 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.jvscit.2025.102111"
     },
     {
+      "pmid": "41971849",
+      "title": "Repeat thoracoscopic cryoablation for chronic chest-wall pain after first rib resection.",
+      "authors": [
+        "Theodore Lin",
+        "Mark Shacker",
+        "Andrew Keogan",
+        "Samad Hashimi"
+      ],
+      "journal": "JTCVS techniques",
+      "date": "2025 Dec 18",
+      "date_sort": "2025-12-18",
+      "abstract": "",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41971849/",
+      "doi": "https://doi.org/10.1016/j.xjtc.2025.102186"
+    },
+    {
       "pmid": "41198403",
       "title": "Chronic thromboembolic pulmonary hypertension associated with venous thoracic outlet syndrome: a retrospective case series.",
       "authors": [
@@ -4031,23 +4455,6 @@ window.pubmedArticles = {
       "article_type": "Letter",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41198403/",
       "doi": "https://doi.org/10.1183/13993003.01610-2025"
-    },
-    {
-      "pmid": "41971849",
-      "title": "Repeat thoracoscopic cryoablation for chronic chest-wall pain after first rib resection.",
-      "authors": [
-        "Theodore Lin",
-        "Mark Shacker",
-        "Andrew Keogan",
-        "Samad Hashimi"
-      ],
-      "journal": "JTCVS techniques",
-      "date": "2025 Dec 18",
-      "date_sort": "2025-12-18",
-      "abstract": "",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41971849/",
-      "doi": "https://doi.org/10.1016/j.xjtc.2025.102186"
     },
     {
       "pmid": "41412186",
@@ -4182,6 +4589,21 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1007/s10278-025-01767-1"
     },
     {
+      "pmid": "41355082",
+      "title": "Bifid median nerve entrapment by forearm musculature - a case report and systematic literature review.",
+      "authors": [
+        "Luke Jordan Turner",
+        "Adrian Murphy"
+      ],
+      "journal": "The Journal of hand surgery, European volume",
+      "date": "2025 Dec 7",
+      "date_sort": "2025-12-07",
+      "abstract": "We present a 46-year-old man with pain in his left hand caused by entrapment of a bifid median nerve by an accessory belly of the flexor digitorum superficialis muscle in the midforearm. A literature review found this case to be novel.",
+      "article_type": "Systematic Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41355082/",
+      "doi": "https://doi.org/10.1177/17531934251401431"
+    },
+    {
       "pmid": "41401711",
       "title": "Task failure reveals range-dependent neuromuscular fatigue in shoulder muscles during arm elevation.",
       "authors": [
@@ -4196,21 +4618,6 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41401711/",
       "doi": "https://doi.org/10.1016/j.jelekin.2025.103100"
-    },
-    {
-      "pmid": "41355082",
-      "title": "Bifid median nerve entrapment by forearm musculature - a case report and systematic literature review.",
-      "authors": [
-        "Luke Jordan Turner",
-        "Adrian Murphy"
-      ],
-      "journal": "The Journal of hand surgery, European volume",
-      "date": "2025 Dec 7",
-      "date_sort": "2025-12-07",
-      "abstract": "We present a 46-year-old man with pain in his left hand caused by entrapment of a bifid median nerve by an accessory belly of the flexor digitorum superficialis muscle in the midforearm. A literature review found this case to be novel.",
-      "article_type": "Systematic Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41355082/",
-      "doi": "https://doi.org/10.1177/17531934251401431"
     },
     {
       "pmid": "41446316",
@@ -4268,24 +4675,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.avsg.2025.11.137"
     },
     {
-      "pmid": "41084099",
-      "title": "Ultrasound-guided Percutaneous Ulnar Nerve Release at the Elbow: A Stepwise Approach.",
-      "authors": [
-        "Fernando Dávila",
-        "Marc Blasi",
-        "Javier de la Fuente",
-        "Xeber Iruretagoiena",
-        "Thomas Apard"
-      ],
-      "journal": "Techniques in hand & upper extremity surgery",
-      "date": "2025 Dec 1",
-      "date_sort": "2025-12-01",
-      "abstract": "Cubital tunnel syndrome is the second most common compressive neuropathy in the upper limb. A wide range of surgical techniques have been described, from simple in situ decompression to anterior transposition, both through open and endoscopic approaches. Recent advances in ultrasonography and the development of dedicated instrumentation have enabled the emergence of ultrasound-guided cubital tunnel release as a feasible, effective, minimally invasive alternative. However, concerns regarding potential complications and inconsistent outcomes have limited widespread adoption. The aim of this study is to define appropriate indications for ultrasound-guided cubital tunnel release and to present a reproducible, stepwise description of the technique. Twenty-two patients who met the inclusion criteria were treated with this method. Clinical improvement was achieved in 95% of cases, with a mean postoperative modified Bishop score of 8.75. One patient experienced persistent paresthesia with no improvement after surgery. Symptom recurrence was observed in 2 patients, at 2 and 12 months postoperatively. No major complications such as nerve injury, skin necrosis, complex regional pain syndrome, elbow stiffness, or surgical site infection were reported. One case of ulnar nerve instability developed 1 year after surgery. Based on our findings, we propose key technical pearls and patient selection guidelines that may enhance surgical outcomes. A step-by-step surgical video is provided as Supplemental Digital Content, http://links.lww.com/BTH/A237 to facilitate learning and dissemination of the technique.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41084099/",
-      "doi": "https://doi.org/10.1097/BTH.0000000000000537"
-    },
-    {
       "pmid": "41509781",
       "title": "A Twist in the Shoulder Tale: Proximal Humerus Fracture Following Trapezius Transfer - A Case Report.",
       "authors": [
@@ -4303,6 +4692,24 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41509781/",
       "doi": "https://doi.org/10.13107/jocr.2025.v15.i12.6458"
+    },
+    {
+      "pmid": "41084099",
+      "title": "Ultrasound-guided Percutaneous Ulnar Nerve Release at the Elbow: A Stepwise Approach.",
+      "authors": [
+        "Fernando Dávila",
+        "Marc Blasi",
+        "Javier de la Fuente",
+        "Xeber Iruretagoiena",
+        "Thomas Apard"
+      ],
+      "journal": "Techniques in hand & upper extremity surgery",
+      "date": "2025 Dec 1",
+      "date_sort": "2025-12-01",
+      "abstract": "Cubital tunnel syndrome is the second most common compressive neuropathy in the upper limb. A wide range of surgical techniques have been described, from simple in situ decompression to anterior transposition, both through open and endoscopic approaches. Recent advances in ultrasonography and the development of dedicated instrumentation have enabled the emergence of ultrasound-guided cubital tunnel release as a feasible, effective, minimally invasive alternative. However, concerns regarding potential complications and inconsistent outcomes have limited widespread adoption. The aim of this study is to define appropriate indications for ultrasound-guided cubital tunnel release and to present a reproducible, stepwise description of the technique. Twenty-two patients who met the inclusion criteria were treated with this method. Clinical improvement was achieved in 95% of cases, with a mean postoperative modified Bishop score of 8.75. One patient experienced persistent paresthesia with no improvement after surgery. Symptom recurrence was observed in 2 patients, at 2 and 12 months postoperatively. No major complications such as nerve injury, skin necrosis, complex regional pain syndrome, elbow stiffness, or surgical site infection were reported. One case of ulnar nerve instability developed 1 year after surgery. Based on our findings, we propose key technical pearls and patient selection guidelines that may enhance surgical outcomes. A step-by-step surgical video is provided as Supplemental Digital Content, http://links.lww.com/BTH/A237 to facilitate learning and dissemination of the technique.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41084099/",
+      "doi": "https://doi.org/10.1097/BTH.0000000000000537"
     },
     {
       "pmid": "41305877",
@@ -4545,24 +4952,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1097/GOX.0000000000007246"
     },
     {
-      "pmid": "41927182",
-      "title": "Effect of osteopathic technique on respiratory parameters and pain in thoracic outlet syndrome.",
-      "authors": [
-        "Ahmed M Elshinnawy",
-        "Zeezy S Eraky",
-        "Ehab A Abdallah",
-        "Haitham M Elmasry",
-        "Hatem Mohamed El-Samouly"
-      ],
-      "journal": "Journal of bodywork and movement therapies",
-      "date": "2025 Nov 1",
-      "date_sort": "2025-11-01",
-      "abstract": "BACKGROUND: To help patients with thoracic outlet syndrome (TOS) regain pulmonary function and endurance, it's critical to enhance their inspiratory muscle strength and endurance as well as their perception of pain. OBJECTIVE: to reduce pain and enhance breathing characteristics in patients with thoracic outlet syndrome. SUBJECTS AND METHODS: Following the start of TOS, forty adults were divided into two equal groups at random. Group B underwent a traditional physical therapy program consisting of three sessions per week for three months, whereas Group A was assigned to a program consisting of one session of osteopathic technique per week and traditional physical therapy program consisting of three sessions per week for three months. Measured at baseline and three months later, the following respiratory measures were chosen using a spirometer: maximum inspiratory pressure (MIP), maximum expiratory pressure (MEP), and a visual analogue scale of pain severity. RESULTS: The forced expiratory volume in 1 s (P = 0.0001), forced vital capacity (P = 0.0001), maximum inspiratory pressure (P = 0.002), maximal expiratory pressure (P = 0.0001), upper arm discomfort (P = 0.0001), and neck pain (P = 0.0001) between Group A and Group B were all significantly different (P < 0.05). CONCLUSION: Thoracic outlet syndrome pain can be effectively reduced and respiratory parameters can be positively impacted by osteopathic treatment when combined with a traditional physical therapy program.",
-      "article_type": "Clinical Trial",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41927182/",
-      "doi": "https://doi.org/10.1016/j.jbmt.2025.10.051"
-    },
-    {
       "pmid": "41333486",
       "title": "Ultrasound-Guided Physiotherapy for Symptomatic Ulnar Nerve Dislocation in a Collegiate Baseball Pitcher: A Case Report.",
       "authors": [
@@ -4579,6 +4968,24 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41333486/",
       "doi": "https://doi.org/10.7759/cureus.95903"
+    },
+    {
+      "pmid": "41927182",
+      "title": "Effect of osteopathic technique on respiratory parameters and pain in thoracic outlet syndrome.",
+      "authors": [
+        "Ahmed M Elshinnawy",
+        "Zeezy S Eraky",
+        "Ehab A Abdallah",
+        "Haitham M Elmasry",
+        "Hatem Mohamed El-Samouly"
+      ],
+      "journal": "Journal of bodywork and movement therapies",
+      "date": "2025 Nov 1",
+      "date_sort": "2025-11-01",
+      "abstract": "BACKGROUND: To help patients with thoracic outlet syndrome (TOS) regain pulmonary function and endurance, it's critical to enhance their inspiratory muscle strength and endurance as well as their perception of pain. OBJECTIVE: to reduce pain and enhance breathing characteristics in patients with thoracic outlet syndrome. SUBJECTS AND METHODS: Following the start of TOS, forty adults were divided into two equal groups at random. Group B underwent a traditional physical therapy program consisting of three sessions per week for three months, whereas Group A was assigned to a program consisting of one session of osteopathic technique per week and traditional physical therapy program consisting of three sessions per week for three months. Measured at baseline and three months later, the following respiratory measures were chosen using a spirometer: maximum inspiratory pressure (MIP), maximum expiratory pressure (MEP), and a visual analogue scale of pain severity. RESULTS: The forced expiratory volume in 1 s (P = 0.0001), forced vital capacity (P = 0.0001), maximum inspiratory pressure (P = 0.002), maximal expiratory pressure (P = 0.0001), upper arm discomfort (P = 0.0001), and neck pain (P = 0.0001) between Group A and Group B were all significantly different (P < 0.05). CONCLUSION: Thoracic outlet syndrome pain can be effectively reduced and respiratory parameters can be positively impacted by osteopathic treatment when combined with a traditional physical therapy program.",
+      "article_type": "Clinical Trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41927182/",
+      "doi": "https://doi.org/10.1016/j.jbmt.2025.10.051"
     },
     {
       "pmid": "41175526",
@@ -4907,6 +5314,21 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1097/WNP.0000000000001211"
     },
     {
+      "pmid": "41135019",
+      "title": "Graded Improvement of Pectoralis Minor Syndrome Symptom Duration With Repeat Botulinum Neurotoxin Injections: A Case Report.",
+      "authors": [
+        "Jasmine J Lin",
+        "Heidi M Heyman",
+        "Andrew Lobonc"
+      ],
+      "journal": "Pain medicine case reports",
+      "date": "2025 Oct",
+      "date_sort": "2025-10-01",
+      "abstract": "BACKGROUND: Neurogenic thoracic outlet syndrome (NTOS) and pectoralis minor syndrome (PMS) are clinically similar syndromes that originate from different sites of neurovascular compression, respectively, at or below the thoracic outlet. Botulinum neurotoxin (BoNT) has demonstrated therapeutic relief for NTOS but has limited study in PMS. CASE REPORT: We present a case of a 67-year-old woman who experienced graded improvement of PMS symptomatic relief with BoNT treatments. She received 5 rounds of BoNT treatments over 2 years, all with significant symptomatic relief that increased in duration and resulted in decreased severity of symptoms upon pain return. CONCLUSIONS: Our case contributes to the limited body of evidence that BoNT can have therapeutic benefits for PMS. Additionally, this case also shows an interesting finding of graded improvement of symptomatic relief duration, which is not commonly seen with BoNT injections that typically provide neuromuscular relaxation for a predictable 3-4 months.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41135019/"
+    },
+    {
       "pmid": "41135024",
       "title": "Role of Peripheral Nerve Blocks for Management of Chronic Pain From Inoperable Neurofibromatosis Type 1-Associated Neurofibromas: A Case Report.",
       "authors": [
@@ -4924,21 +5346,6 @@ window.pubmedArticles = {
       "abstract": "BACKGROUND: Neurofibromatosis (NF) is a genetic condition resulting in tumor formation around neural structures, including peripheral nerves, spinal cord, and brain. Patients afflicted with NF can develop a constellation of symptoms ranging from cutaneous findings to sensory deficits and pain. When pain occurs, it could be associated with compression of neural structures or development of neuropathy itself. CASE REPORT: A 60-year-old woman with a history of NF Type 1 (NF1) presented to our clinic for evaluation of left arm pain. Despite several neuropathic medications and surgical procedures, she continues to have neuropathic arm pain associated with neurofibromas in her brachial plexus. Further surgery was advised against by her surgeons, and she underwent a supraclavicular nerve block with us, with sustained relief of her pain. CONCLUSIONS: Here, we present a patient diagnosed with NF1 and neuropathic pain due to an inoperable brachial plexus neurofibroma burden in the left axilla, successfully managed by supraclavicular nerve blocks.",
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41135024/"
-    },
-    {
-      "pmid": "41135019",
-      "title": "Graded Improvement of Pectoralis Minor Syndrome Symptom Duration With Repeat Botulinum Neurotoxin Injections: A Case Report.",
-      "authors": [
-        "Jasmine J Lin",
-        "Heidi M Heyman",
-        "Andrew Lobonc"
-      ],
-      "journal": "Pain medicine case reports",
-      "date": "2025 Oct",
-      "date_sort": "2025-10-01",
-      "abstract": "BACKGROUND: Neurogenic thoracic outlet syndrome (NTOS) and pectoralis minor syndrome (PMS) are clinically similar syndromes that originate from different sites of neurovascular compression, respectively, at or below the thoracic outlet. Botulinum neurotoxin (BoNT) has demonstrated therapeutic relief for NTOS but has limited study in PMS. CASE REPORT: We present a case of a 67-year-old woman who experienced graded improvement of PMS symptomatic relief with BoNT treatments. She received 5 rounds of BoNT treatments over 2 years, all with significant symptomatic relief that increased in duration and resulted in decreased severity of symptoms upon pain return. CONCLUSIONS: Our case contributes to the limited body of evidence that BoNT can have therapeutic benefits for PMS. Additionally, this case also shows an interesting finding of graded improvement of symptomatic relief duration, which is not commonly seen with BoNT injections that typically provide neuromuscular relaxation for a predictable 3-4 months.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41135019/"
     },
     {
       "pmid": "41026580",
@@ -4970,20 +5377,21 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1177/23743735251383608"
     },
     {
-      "pmid": "41033642",
-      "title": "Re: \"Quantitative Computed Tomography and Magnetic Resonance Assessment of Vascular Compression in the Thoracic Outlet\".",
+      "pmid": "41023384",
+      "title": "A prospective study of predictors of return to work after surgery for ulnar nerve entrapment.",
       "authors": [
-        "Reshabh Yadav",
-        "Stijn B J Teijink",
-        "Joep A W Teijink"
+        "Alice Giöstad",
+        "Kamil Piotr",
+        "Malin Zimmerman",
+        "Erika Nyman"
       ],
-      "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
+      "journal": "Scientific reports",
       "date": "2025 Sep 29",
       "date_sort": "2025-09-29",
-      "abstract": "",
-      "article_type": "Letter",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41033642/",
-      "doi": "https://doi.org/10.1016/j.ejvs.2025.09.055"
+      "abstract": "Ulnar nerve entrapment at the elbow (UNE) is the second most common compression neuropathy in the upper limb. Immediate return-to-work (RTW) after surgery is seldom possible due to restrictions and recovery demands. We aimed to explore RTW after UNE surgery and investigate factors contributing to variations. A prospective study with patients undergoing primary UNE surgery was conducted. Treatment decisions were based on a novel five-grade clinical scale. In total, 65 patients (25 women and 40 men) with a mean age of 51 ± 16 years were included. Simple decompression was the predominant procedure (n = 57, 88%). Manual laborers (n = 28, 43%) had the longest sick leave (7 weeks, IQR [3]) within the working population (n = 49) compared to non-manual laborers (4 weeks, IQR [6]; p = 0.003). Manual labor, smoking, and preoperative pain (evaluated with the Swedish version of the Patient-Rated Ulnar Nerve Evaluation, PRUNE-S) predicted prolonged sick leave. The type of surgery did not predict RTW variations in the multivariate linear model itself but modified the impact of other predictors. In conclusion, patients with surgically treated UNE have varying sick leave needs, influenced by individual and work-related factors. Incorporating biopsychosocial aspects should be a focus of further research in UNE management.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41023384/",
+      "doi": "https://doi.org/10.1038/s41598-025-21589-z"
     },
     {
       "pmid": "41033638",
@@ -5002,35 +5410,20 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.ejvs.2025.09.054"
     },
     {
-      "pmid": "41023384",
-      "title": "A prospective study of predictors of return to work after surgery for ulnar nerve entrapment.",
+      "pmid": "41033642",
+      "title": "Re: \"Quantitative Computed Tomography and Magnetic Resonance Assessment of Vascular Compression in the Thoracic Outlet\".",
       "authors": [
-        "Alice Giöstad",
-        "Kamil Piotr",
-        "Malin Zimmerman",
-        "Erika Nyman"
+        "Reshabh Yadav",
+        "Stijn B J Teijink",
+        "Joep A W Teijink"
       ],
-      "journal": "Scientific reports",
+      "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
       "date": "2025 Sep 29",
       "date_sort": "2025-09-29",
-      "abstract": "Ulnar nerve entrapment at the elbow (UNE) is the second most common compression neuropathy in the upper limb. Immediate return-to-work (RTW) after surgery is seldom possible due to restrictions and recovery demands. We aimed to explore RTW after UNE surgery and investigate factors contributing to variations. A prospective study with patients undergoing primary UNE surgery was conducted. Treatment decisions were based on a novel five-grade clinical scale. In total, 65 patients (25 women and 40 men) with a mean age of 51 ± 16 years were included. Simple decompression was the predominant procedure (n = 57, 88%). Manual laborers (n = 28, 43%) had the longest sick leave (7 weeks, IQR [3]) within the working population (n = 49) compared to non-manual laborers (4 weeks, IQR [6]; p = 0.003). Manual labor, smoking, and preoperative pain (evaluated with the Swedish version of the Patient-Rated Ulnar Nerve Evaluation, PRUNE-S) predicted prolonged sick leave. The type of surgery did not predict RTW variations in the multivariate linear model itself but modified the impact of other predictors. In conclusion, patients with surgically treated UNE have varying sick leave needs, influenced by individual and work-related factors. Incorporating biopsychosocial aspects should be a focus of further research in UNE management.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41023384/",
-      "doi": "https://doi.org/10.1038/s41598-025-21589-z"
-    },
-    {
-      "pmid": "41020023",
-      "title": "An Unusual Presentation of Paget-Schroetter Syndrome: A Reminder on the Importance of Clinical Judgment.",
-      "authors": [
-        "Ayush Isaac"
-      ],
-      "journal": "Cureus",
-      "date": "2025 Sep 26",
-      "date_sort": "2025-09-26",
-      "abstract": "We discuss the case of a 36-year-old woman who presented with persistent right upper limb swelling and pain. A previous negative D-dimer (434 µg/L (normal range <500 µg/L)) resulted in an inappropriate discharge, despite a significant past medical history. The patient was sent for a right upper limb ultrasound Doppler scan due to persistent pain, and a clot in the right supraclavicular subclavian vein was observed, confirming the diagnosis of Paget-Schroetter syndrome (PSS). The clot was successfully removed under the vascular team in Cardiff without any post-op complications. The literature review demonstrates that PSS should be suspected mostly on a clinical basis; the literature does not support the use of a D-dimer to support a suspected upper limb deep vein thrombosis (DVT), as this could delay vital treatment for the patient, as demonstrated in this case.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41020023/",
-      "doi": "https://doi.org/10.7759/cureus.93286"
+      "abstract": "",
+      "article_type": "Letter",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41033642/",
+      "doi": "https://doi.org/10.1016/j.ejvs.2025.09.055"
     },
     {
       "pmid": "41013789",
@@ -5049,6 +5442,20 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41013789/",
       "doi": "https://doi.org/10.1186/s13256-025-05523-5"
+    },
+    {
+      "pmid": "41020023",
+      "title": "An Unusual Presentation of Paget-Schroetter Syndrome: A Reminder on the Importance of Clinical Judgment.",
+      "authors": [
+        "Ayush Isaac"
+      ],
+      "journal": "Cureus",
+      "date": "2025 Sep 26",
+      "date_sort": "2025-09-26",
+      "abstract": "We discuss the case of a 36-year-old woman who presented with persistent right upper limb swelling and pain. A previous negative D-dimer (434 µg/L (normal range <500 µg/L)) resulted in an inappropriate discharge, despite a significant past medical history. The patient was sent for a right upper limb ultrasound Doppler scan due to persistent pain, and a clot in the right supraclavicular subclavian vein was observed, confirming the diagnosis of Paget-Schroetter syndrome (PSS). The clot was successfully removed under the vascular team in Cardiff without any post-op complications. The literature review demonstrates that PSS should be suspected mostly on a clinical basis; the literature does not support the use of a D-dimer to support a suspected upper limb deep vein thrombosis (DVT), as this could delay vital treatment for the patient, as demonstrated in this case.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41020023/",
+      "doi": "https://doi.org/10.7759/cureus.93286"
     },
     {
       "pmid": "41003707",
@@ -5140,6 +5547,22 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1097/PHM.0000000000002876"
     },
     {
+      "pmid": "40974351",
+      "title": "A Case of Misdiagnosed Thoracic Outlet Syndrome With Extensive Upper Extremity Thrombosis.",
+      "authors": [
+        "Steven Callori",
+        "Thomas C Bower",
+        "Robert D McBane"
+      ],
+      "journal": "Mayo Clinic proceedings",
+      "date": "2025 Sep 19",
+      "date_sort": "2025-09-19",
+      "abstract": "",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40974351/",
+      "doi": "https://doi.org/10.1016/j.mayocp.2025.05.005"
+    },
+    {
       "pmid": "40968515",
       "title": "Comparative Study of Ultrasound-Guided Corticosteroid Injection with Acupotomy Release Versus Injection Alone in Carpal Tunnel Syndrome: A Randomized Controlled Trial.",
       "authors": [
@@ -5176,22 +5599,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.radcr.2025.08.086"
     },
     {
-      "pmid": "40974351",
-      "title": "A Case of Misdiagnosed Thoracic Outlet Syndrome With Extensive Upper Extremity Thrombosis.",
-      "authors": [
-        "Steven Callori",
-        "Thomas C Bower",
-        "Robert D McBane"
-      ],
-      "journal": "Mayo Clinic proceedings",
-      "date": "2025 Sep 19",
-      "date_sort": "2025-09-19",
-      "abstract": "",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40974351/",
-      "doi": "https://doi.org/10.1016/j.mayocp.2025.05.005"
-    },
-    {
       "pmid": "40973017",
       "title": "Upper extremity post-thrombotic syndrome score: consensus results from an international Delphi study.",
       "authors": [
@@ -5208,6 +5615,26 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40973017/",
       "doi": "https://doi.org/10.1016/j.jtha.2025.08.026"
+    },
+    {
+      "pmid": "41064713",
+      "title": "What are the Safest and Easiest Extra-Cardiac Biopsy Sites for the Diagnosis of Wild-Type Transthyretin Cardiac Amyloidosis? Confirmation of the Diagnosis by Biopsy of the Pectoralis Muscle During Pacemaker Insertion.",
+      "authors": [
+        "Koji Takahashi",
+        "Mitsuharu Ueda",
+        "Yushi Utsunomiya",
+        "Hiroe Morioka",
+        "Shigeki Uemura",
+        "Tomoki Sakaue",
+        "Katsuji Inoue"
+      ],
+      "journal": "European journal of case reports in internal medicine",
+      "date": "2025 Sep 16",
+      "date_sort": "2025-09-16",
+      "abstract": "BACKGROUND: The use of nonbiopsy diagnosis of wild-type transthyretin cardiac amyloidosis (ATTRwt-CA) has grown worldwide. However, in specific scenarios, a biopsy of the myocardium or involved tissues must be conducted to confirm deposition of amyloid transthyretin (ATTR). CASE REPORT: An 83-year-old woman was diagnosed with decompensated heart failure, sick sinus syndrome (SSS), and an atrial septal defect (ASD). Cardiac amyloidosis was also suspected. Technetium-99m-labelled pyrophosphate (Tc-99m-PYP) scintigraphy revealed that tracer uptake was greater in the right ventricular (RV) myocardium than in the left. Tc-99m-PYP uptake in many of the skeletal muscles, including the pectoralis major, was also observed. Permanent pacemaker implantation for SSS was performed without complications. A sample of the pectoralis major was resected while forming the pocket for the pacemaker and was used to confirm deposition of ATTR through Congo red staining and immunohistochemical analysis. No mutations were detected in the transthyretin gene. Therefore, the patient was diagnosed with ATTRwt-CA and treatment with tafamidis was initiated. CONCLUSION: Histological confirmation of amyloid type is generally needed when a patient presents with suspected immunoglobulin light chain cardiac amyloidosis, visual grade 1 myocardial Tc-99m-bone-avid isotope uptake, visual grade 2-3 uptake with plasma cell dyscrasia, or suspected infrequent types of amyloidosis. In our patient, a rare Tc-99m-PYP uptake pattern due to RV overload from ASD was observed, and a biopsy was required to confirm amyloid type. A biopsy of the pectoralis major may be performed when a permanent pacemaker is implanted, and it can be useful for confirming deposition of ATTR. LEARNING POINTS: Since 2016, wild-type transthyretin cardiac amyloidosis (ATTRwt-CA) has been diagnosed without biopsy; however, biopsy is still required in some cases to detect deposition of amyloid transthyretin (ATTR).Biopsies to confirm ATTR deposition should be performed at sites where technetium-99m-labelled pyrophosphate uptake indicates deposition.The pectoralis major has a high rate of technetium-99m-labelled pyrophosphate uptake and biopsy of this muscle, which can be performed when creating a permanent pacemaker pocket, may be useful for confirming ATTR deposition in patients with suspected ATTRwt-CA.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41064713/",
+      "doi": "https://doi.org/10.12890/2025_005785"
     },
     {
       "pmid": "40967399",
@@ -5240,24 +5667,19 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.7759/cureus.92425"
     },
     {
-      "pmid": "41064713",
-      "title": "What are the Safest and Easiest Extra-Cardiac Biopsy Sites for the Diagnosis of Wild-Type Transthyretin Cardiac Amyloidosis? Confirmation of the Diagnosis by Biopsy of the Pectoralis Muscle During Pacemaker Insertion.",
+      "pmid": "40938283",
+      "title": "The Impact of Shoulder Abduction on the Anatomy of the Interscalene Triangle.",
       "authors": [
-        "Koji Takahashi",
-        "Mitsuharu Ueda",
-        "Yushi Utsunomiya",
-        "Hiroe Morioka",
-        "Shigeki Uemura",
-        "Tomoki Sakaue",
-        "Katsuji Inoue"
+        "Abbie Randall",
+        "Steven Buddle"
       ],
-      "journal": "European journal of case reports in internal medicine",
-      "date": "2025 Sep 16",
-      "date_sort": "2025-09-16",
-      "abstract": "BACKGROUND: The use of nonbiopsy diagnosis of wild-type transthyretin cardiac amyloidosis (ATTRwt-CA) has grown worldwide. However, in specific scenarios, a biopsy of the myocardium or involved tissues must be conducted to confirm deposition of amyloid transthyretin (ATTR). CASE REPORT: An 83-year-old woman was diagnosed with decompensated heart failure, sick sinus syndrome (SSS), and an atrial septal defect (ASD). Cardiac amyloidosis was also suspected. Technetium-99m-labelled pyrophosphate (Tc-99m-PYP) scintigraphy revealed that tracer uptake was greater in the right ventricular (RV) myocardium than in the left. Tc-99m-PYP uptake in many of the skeletal muscles, including the pectoralis major, was also observed. Permanent pacemaker implantation for SSS was performed without complications. A sample of the pectoralis major was resected while forming the pocket for the pacemaker and was used to confirm deposition of ATTR through Congo red staining and immunohistochemical analysis. No mutations were detected in the transthyretin gene. Therefore, the patient was diagnosed with ATTRwt-CA and treatment with tafamidis was initiated. CONCLUSION: Histological confirmation of amyloid type is generally needed when a patient presents with suspected immunoglobulin light chain cardiac amyloidosis, visual grade 1 myocardial Tc-99m-bone-avid isotope uptake, visual grade 2-3 uptake with plasma cell dyscrasia, or suspected infrequent types of amyloidosis. In our patient, a rare Tc-99m-PYP uptake pattern due to RV overload from ASD was observed, and a biopsy was required to confirm amyloid type. A biopsy of the pectoralis major may be performed when a permanent pacemaker is implanted, and it can be useful for confirming deposition of ATTR. LEARNING POINTS: Since 2016, wild-type transthyretin cardiac amyloidosis (ATTRwt-CA) has been diagnosed without biopsy; however, biopsy is still required in some cases to detect deposition of amyloid transthyretin (ATTR).Biopsies to confirm ATTR deposition should be performed at sites where technetium-99m-labelled pyrophosphate uptake indicates deposition.The pectoralis major has a high rate of technetium-99m-labelled pyrophosphate uptake and biopsy of this muscle, which can be performed when creating a permanent pacemaker pocket, may be useful for confirming ATTR deposition in patients with suspected ATTRwt-CA.",
+      "journal": "Clinical anatomy (New York, N.Y.)",
+      "date": "2025 Sep 12",
+      "date_sort": "2025-09-12",
+      "abstract": "Neurogenic thoracic outlet syndrome (TOS) occurs in three major anatomical locations, including the interscalene triangle. Because symptoms of TOS are reproduced on upper limb abduction, this study aimed to examine the impact of glenohumeral abduction on the triangle's dimensions and whether this may contribute to compression of the structures which traverse it. Ten interscalene triangles were dissected from five body donor specimens bilaterally to measure the length of the anterior and middle scalene muscles, and inferior border of the scalene triangle when the upper limb was abducted to 0°, 90°, and at maximal abduction. Both the anterior and middle scalene lengths decreased as the angle of abduction increased, with the greatest decrease being between 0° and 90° (p = 0.0003). No significant decrease in length was shown between 90° and > 90° abduction (p = 0.48) nor was there a significant change in the overall area of the triangle throughout abduction (p = 0.58). This suggests that TOS symptoms may not correlate with the degree of upper limb abduction as previously thought. Additionally, there were significant differences between parameters of the superficial triangle measured by most previous studies, and a deeper triangle within the same space at all levels of abduction. This study therefore recommends further exploration into the dynamic nature of the interscalene triangle.",
       "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41064713/",
-      "doi": "https://doi.org/10.12890/2025_005785"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40938283/",
+      "doi": "https://doi.org/10.1002/ca.70023"
     },
     {
       "pmid": "41112393",
@@ -5276,37 +5698,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.25259/SNI_840_2025"
     },
     {
-      "pmid": "40938283",
-      "title": "The Impact of Shoulder Abduction on the Anatomy of the Interscalene Triangle.",
-      "authors": [
-        "Abbie Randall",
-        "Steven Buddle"
-      ],
-      "journal": "Clinical anatomy (New York, N.Y.)",
-      "date": "2025 Sep 12",
-      "date_sort": "2025-09-12",
-      "abstract": "Neurogenic thoracic outlet syndrome (TOS) occurs in three major anatomical locations, including the interscalene triangle. Because symptoms of TOS are reproduced on upper limb abduction, this study aimed to examine the impact of glenohumeral abduction on the triangle's dimensions and whether this may contribute to compression of the structures which traverse it. Ten interscalene triangles were dissected from five body donor specimens bilaterally to measure the length of the anterior and middle scalene muscles, and inferior border of the scalene triangle when the upper limb was abducted to 0°, 90°, and at maximal abduction. Both the anterior and middle scalene lengths decreased as the angle of abduction increased, with the greatest decrease being between 0° and 90° (p = 0.0003). No significant decrease in length was shown between 90° and > 90° abduction (p = 0.48) nor was there a significant change in the overall area of the triangle throughout abduction (p = 0.58). This suggests that TOS symptoms may not correlate with the degree of upper limb abduction as previously thought. Additionally, there were significant differences between parameters of the superficial triangle measured by most previous studies, and a deeper triangle within the same space at all levels of abduction. This study therefore recommends further exploration into the dynamic nature of the interscalene triangle.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40938283/",
-      "doi": "https://doi.org/10.1002/ca.70023"
-    },
-    {
-      "pmid": "41224378",
-      "title": "Uses and technique of ultrasound-guided botulinum toxin infiltration.",
-      "authors": [
-        "J Llorente Peris",
-        "J Miranda Bautista",
-        "P Menéndez Fernández-Miranda"
-      ],
-      "journal": "Radiologia",
-      "date": "2025 Sep 12",
-      "date_sort": "2025-09-12",
-      "abstract": "Botulinum toxin (BT) is a neurotoxin that causes flaccid paralysis by inhibiting the release of acetylcholine at the neuromuscular junction, and it may lead to long-term muscle atrophy. It is used to treat conditions associated with muscle hypertrophy or to enhance muscle flexibility, thereby facilitating surgical procedures. It has been shown that ultrasound-guided administration is superior to the anatomical landmarks technique as it reduces side effects and improves efficacy. Although some applications are not officially approved, evidence supports its efficacy and safety in the treatment of various conditions. Some of these more established conditions include anterior abdominal wall hernias, piriformis syndrome, thoracic outlet syndrome, bruxism, spasticity and cervical dystonia. The objective of this study is to review the uses of botulinum toxin in muscular and neuromuscular disorders, analysing its efficacy, safety and the importance of ultrasound guidance in its administration.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41224378/",
-      "doi": "https://doi.org/10.1016/j.rxeng.2025.501695"
-    },
-    {
       "pmid": "40958327",
       "title": "Neurogenic pectoralis minor syndrome in the differential diagnosis of neck pain: A case series with diagnostic ultrasound-guided pectoralis minor muscle block.",
       "authors": [
@@ -5323,22 +5714,20 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1097/MD.0000000000044387"
     },
     {
-      "pmid": "40998664",
-      "title": "Comparison of hand responses to recipient nerve stimulation in sequential variations of supercharged anterior interosseous nerve transfer to the ulnar nerve - Identifying the golden recipient fascicles.",
+      "pmid": "41224378",
+      "title": "Uses and technique of ultrasound-guided botulinum toxin infiltration.",
       "authors": [
-        "Soo Min Cha",
-        "Jing Xu",
-        "Seung Hoo Lee",
-        "In Ho Ga",
-        "Yong Hwan Kim"
+        "J Llorente Peris",
+        "J Miranda Bautista",
+        "P Menéndez Fernández-Miranda"
       ],
-      "journal": "Journal of plastic, reconstructive & aesthetic surgery : JPRAS",
-      "date": "2025 Sep 9",
-      "date_sort": "2025-09-09",
-      "abstract": "BACKGROUND: In supercharged end-to-side (SETS) anterior interosseous nerve (AIN) transfer for compressive ulnar neuropathy, selecting the optimal recipient fascicle remains challenging owing to weak or absent motor responses. We hypothesized that modifying the procedural sequence would improve intraoperative nerve responsiveness, thereby enhancing the identification of recipient fascicles in the thumb, 4 digits, and hypothenar muscles (3 target muscle groups). METHODS: We retrospectively reviewed 52 patients who underwent SETS AIN transfer from 2019 to 2024. Group 1 (n = 25) followed this sequence: Elbow decompression-Guyon's canal release-preparation of the recipient ulnar nerve-donor harvest-coaptation of AIN to the ulnar nerve. Group 2 (n = 27) followed: Guyon-recipient-donor-elbow-coaptation. Intraoperative responses to ulnar nerve stimulation were categorized into 3 muscle groups and graded as \"Definitive\"-(2), \"Trace\"-(1), or \"No response\"-(0). Tourniquet time was recorded during recipient stimulation. RESULTS: Demographics and preoperative clinical status did not differ significantly between the groups. However, tourniquet time was significantly shorter in Group 2 (P < 0.05). Group 2 also demonstrated significantly higher responsiveness scores across all the 3 muscle groups (P < 0.05). When analyzing all the cases, responsiveness in the thumb and 4 digits was significantly associated with total grip strength, key and oppositional pinch strength, specific ulnar-innervated muscle strength, and tourniquet time (P < 0.05). For hypothenar responsiveness, only tourniquet time was a significant factor. CONCLUSIONS: Optimizing the procedural sequence in SETS AIN transfer enhances intraoperative nerve responsiveness, particularly when \"Guyon's canal release-preparation of the recipient\" precedes \"elbow decompression\". This approach facilitates more accurate fascicle selection and may improve surgical outcomes. LEVEL OF EVIDENCE: A retrospective comparative study.",
-      "article_type": "Comparative Study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40998664/",
-      "doi": "https://doi.org/10.1016/j.bjps.2025.08.041"
+      "journal": "Radiologia",
+      "date": "2025 Sep 12",
+      "date_sort": "2025-09-12",
+      "abstract": "Botulinum toxin (BT) is a neurotoxin that causes flaccid paralysis by inhibiting the release of acetylcholine at the neuromuscular junction, and it may lead to long-term muscle atrophy. It is used to treat conditions associated with muscle hypertrophy or to enhance muscle flexibility, thereby facilitating surgical procedures. It has been shown that ultrasound-guided administration is superior to the anatomical landmarks technique as it reduces side effects and improves efficacy. Although some applications are not officially approved, evidence supports its efficacy and safety in the treatment of various conditions. Some of these more established conditions include anterior abdominal wall hernias, piriformis syndrome, thoracic outlet syndrome, bruxism, spasticity and cervical dystonia. The objective of this study is to review the uses of botulinum toxin in muscular and neuromuscular disorders, analysing its efficacy, safety and the importance of ultrasound guidance in its administration.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41224378/",
+      "doi": "https://doi.org/10.1016/j.rxeng.2025.501695"
     },
     {
       "pmid": "40933928",
@@ -5358,6 +5747,24 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40933928/",
       "doi": "https://doi.org/10.1093/jscr/rjaf378"
+    },
+    {
+      "pmid": "40998664",
+      "title": "Comparison of hand responses to recipient nerve stimulation in sequential variations of supercharged anterior interosseous nerve transfer to the ulnar nerve - Identifying the golden recipient fascicles.",
+      "authors": [
+        "Soo Min Cha",
+        "Jing Xu",
+        "Seung Hoo Lee",
+        "In Ho Ga",
+        "Yong Hwan Kim"
+      ],
+      "journal": "Journal of plastic, reconstructive & aesthetic surgery : JPRAS",
+      "date": "2025 Sep 9",
+      "date_sort": "2025-09-09",
+      "abstract": "BACKGROUND: In supercharged end-to-side (SETS) anterior interosseous nerve (AIN) transfer for compressive ulnar neuropathy, selecting the optimal recipient fascicle remains challenging owing to weak or absent motor responses. We hypothesized that modifying the procedural sequence would improve intraoperative nerve responsiveness, thereby enhancing the identification of recipient fascicles in the thumb, 4 digits, and hypothenar muscles (3 target muscle groups). METHODS: We retrospectively reviewed 52 patients who underwent SETS AIN transfer from 2019 to 2024. Group 1 (n = 25) followed this sequence: Elbow decompression-Guyon's canal release-preparation of the recipient ulnar nerve-donor harvest-coaptation of AIN to the ulnar nerve. Group 2 (n = 27) followed: Guyon-recipient-donor-elbow-coaptation. Intraoperative responses to ulnar nerve stimulation were categorized into 3 muscle groups and graded as \"Definitive\"-(2), \"Trace\"-(1), or \"No response\"-(0). Tourniquet time was recorded during recipient stimulation. RESULTS: Demographics and preoperative clinical status did not differ significantly between the groups. However, tourniquet time was significantly shorter in Group 2 (P < 0.05). Group 2 also demonstrated significantly higher responsiveness scores across all the 3 muscle groups (P < 0.05). When analyzing all the cases, responsiveness in the thumb and 4 digits was significantly associated with total grip strength, key and oppositional pinch strength, specific ulnar-innervated muscle strength, and tourniquet time (P < 0.05). For hypothenar responsiveness, only tourniquet time was a significant factor. CONCLUSIONS: Optimizing the procedural sequence in SETS AIN transfer enhances intraoperative nerve responsiveness, particularly when \"Guyon's canal release-preparation of the recipient\" precedes \"elbow decompression\". This approach facilitates more accurate fascicle selection and may improve surgical outcomes. LEVEL OF EVIDENCE: A retrospective comparative study.",
+      "article_type": "Comparative Study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40998664/",
+      "doi": "https://doi.org/10.1016/j.bjps.2025.08.041"
     },
     {
       "pmid": "40933363",
@@ -5437,24 +5844,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.redare.2025.501902"
     },
     {
-      "pmid": "40914491",
-      "title": "Primary Subclavian Venous Thrombosis-Multidisciplinary Collaboration Improves Early Identification and Frequency of Surgical Intervention.",
-      "authors": [
-        "Fredrik Sartipy",
-        "Klara Milles Schalling",
-        "Victor Mill",
-        "Peter Gillgren",
-        "Jonas Malmstedt"
-      ],
-      "journal": "Annals of vascular surgery",
-      "date": "2025 Sep 4",
-      "date_sort": "2025-09-04",
-      "abstract": "",
-      "article_type": "Letter",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40914491/",
-      "doi": "https://doi.org/10.1016/j.avsg.2025.08.032"
-    },
-    {
       "pmid": "40912633",
       "title": "Association between subclavian vein patency and health-related quality of life outcomes among patients with venous thoracic outlet syndrome.",
       "authors": [
@@ -5523,37 +5912,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.avsg.2025.08.024"
     },
     {
-      "pmid": "40986903",
-      "title": "Optimizing Pain Relief in Refractory Thoracic Outlet Syndrome: The Role of Ultrasound-Guided Injections.",
-      "authors": [
-        "Helen Gharaei",
-        "Negin Gholampoor"
-      ],
-      "journal": "Pain physician",
-      "date": "2025 Sep",
-      "date_sort": "2025-09-01",
-      "abstract": "BACKGROUND: Thoracic outlet syndrome (TOS) encompasses a range of symptoms originating from the compression of neurovascular structures, often leading to significant morbidity. Neurogenic thoracic outlet syndrome (N-TOS) frequently manifests as brachial plexus neuropathy, with a subset of patients experiencing refractory pain that does not respond to conservative treatments. OBJECTIVES: This review aims to consolidate current evidence to evaluate the efficacy of available ultrasound (US)-guided injection techniques, including muscle injections, hydrodissection, regenerative therapies, and nerve blocks, in managing refractory pain associated with N-TOS. Additionally, this study aims to provide clinical guidance for pain management in refractory TOS through current treatment strategies, offering structured guides that physicians can use as practical tools. METHODS: A literature search was conducted across various academic databases to identify studies addressing US-guided interventions for refractory N-TOS. Relevant data regarding treatment efficacy, patient outcomes, and procedural details were extracted and synthesized narratively, as well as using structured tables and frameworks to aid in clinical decision-making. RESULTS: US-guided injection techniques have demonstrated effectiveness in managing refractory pain that occurs after TOS surgery. Muscle injections, particularly botulinum toxin and local anesthetics, target muscle spasms, while hydrodissection alleviates nerve entrapment. Additionally, nerve blocks, such as epidurals and stellate ganglion blocks, provide targeted pain relief by addressing specific nerve pathways. However, although regenerative therapies, including dextrose prolotherapy and platelet-rich plasma (PRP), show great potential for tissue healing, they remain under research and available data on them are limited. LIMITATIONS: The effectiveness of these interventions may vary based on individual patient factors, practitioner experience, and the complexity of TOS presentations. Furthermore, while US-guided injections are well-established, the role of regenerative therapies requires further investigation due to a lack of standardized protocols and robust clinical trials, calling for future research. CONCLUSION: US-guided injection techniques represent a promising approach for managing refractory pain in N-TOS, offering tailored pain relief strategies. However, ongoing research is essential to clarify the efficacy of regenerative therapies and to optimize treatment protocols, ultimately enhancing patient outcomes and quality of life.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40986903/"
-    },
-    {
-      "pmid": "40905490",
-      "title": "Unresectable Primary Enteric-Type Thymic Adenocarcinoma Treated With FOLFOX Chemotherapy: A Case Report.",
-      "authors": [
-        "Carl He",
-        "Georgia Bentick",
-        "Patrick Hosking",
-        "Andrew Mant"
-      ],
-      "journal": "Cancer reports (Hoboken, N.J.)",
-      "date": "2025 Sep",
-      "date_sort": "2025-09-01",
-      "abstract": "BACKGROUND: Enteric-type thymic adenocarcinomas are an extremely rare and distinct subtype of thymic malignancies, as classified by the 2021 World Health Organization classification of thymic tumors. These tumors exhibit close molecular and morphologic similarity to primary gastrointestinal malignancies. To date, there are no tailored treatment guidelines for enteric-type thymic adenocarcinoma. CASE: A 65-year-old woman was admitted to the Oncology unit of a Melbourne Metropolitan Hospital after presenting with progressive symptoms of thoracic outlet syndrome, where a CT scan identified a localized anterior mediastinal mass measuring up to 7.5 × 6.0 × 6.0 cm (transverse × Anterior-Posterior × Superior-inferior). The mass was deemed unresectable. A core biopsy diagnosed the patient with a primary enteric-type thymic adenocarcinoma, based on positive immunohistochemical staining for the intestinal markers CK20 and CDX2, positive staining for CD5-a marker commonly associated with thymic carcinoma, and positive staining for CK7-a marker not classically expressed in colonic adenocarcinoma. The patient received five fractions of 20 Gray palliative radiotherapy for superior vena cava syndrome, followed by four cycles of Oxaliplatin/5-fluorouracil/leucovorin (FOLFOX) chemotherapy. FOLFOX, a common systemic therapy for gastrointestinal adenocarcinomas, was chosen due to the tumor's enteric profile and was selected over the then-NCCN-recommended carboplatin/paclitaxel regimen, which did not have trial-backed evidence of efficacy in thymic adenocarcinomas, particularly adenocarcinomas of the enteric type. After starting on frontline systemic therapy with FOLFOX, restaging scans after Cycle 3 showed a reduction in the size of her anterior mediastinal mass, which further decreased in size after cycle 4. Treatment was then discontinued per the patient's goals of care; however, follow-up imaging showed ongoing disease stability for 6 months. The patient died of disease 8 months after treatment discontinuation and 13 months after her initial diagnosis. CONCLUSION: We report the first case of primary enteric-type thymic adenocarcinoma treated at an Australian institution, and the first published case using FOLFOX as frontline systemic therapy in a patient with unresectable primary enteric-type thymic adenocarcinoma. Noting the close molecular resemblance between enteric-type thymic adenocarcinoma and gastrointestinal malignancies, chemotherapy regimens commonly used in the treatment of gastrointestinal cancer may offer a more effective option than standard frontline therapies used in thymic carcinomas for the management of enteric-type thymic adenocarcinoma.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40905490/",
-      "doi": "https://doi.org/10.1002/cnr2.70318"
-    },
-    {
       "pmid": "41031870",
       "title": "Isolated Musculocutaneous Nerve Palsy Following Supraclavicular Nerve Block: A Case Report.",
       "authors": [
@@ -5568,6 +5926,20 @@ window.pubmedArticles = {
       "abstract": "BACKGROUND: The supraclavicular (SC) nerve block is a procedure utilized by anesthesiologists with the goal of providing analgesia to the upper extremity at and below the shoulder. We present a case report of an SC continuous peripheral nerve block (CPNB) complicated by isolated musculocutaneous nerve palsy despite cessation of infusion of local anesthetic. CASE REPORT: Patient was a 39-year-old woman with chronic ischemic left-hand pain for which an SC CPNB was placed. Following sympathectomy of the radial and ulnar digital arteries, she reported inability to flex/extend her elbow or shoulder; motor function and sensation were otherwise intact. Following discontinuation of the CPNB, the patient regained sensation and motor function in her left upper extremity. CONCLUSIONS: This isolated palsy may have been due to an entrapment or compression injury from the catheter itself. This case report demonstrates a potential complication of SC CPNB that had not been previously reported in the literature.",
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41031870/"
+    },
+    {
+      "pmid": "40986903",
+      "title": "Optimizing Pain Relief in Refractory Thoracic Outlet Syndrome: The Role of Ultrasound-Guided Injections.",
+      "authors": [
+        "Helen Gharaei",
+        "Negin Gholampoor"
+      ],
+      "journal": "Pain physician",
+      "date": "2025 Sep",
+      "date_sort": "2025-09-01",
+      "abstract": "BACKGROUND: Thoracic outlet syndrome (TOS) encompasses a range of symptoms originating from the compression of neurovascular structures, often leading to significant morbidity. Neurogenic thoracic outlet syndrome (N-TOS) frequently manifests as brachial plexus neuropathy, with a subset of patients experiencing refractory pain that does not respond to conservative treatments. OBJECTIVES: This review aims to consolidate current evidence to evaluate the efficacy of available ultrasound (US)-guided injection techniques, including muscle injections, hydrodissection, regenerative therapies, and nerve blocks, in managing refractory pain associated with N-TOS. Additionally, this study aims to provide clinical guidance for pain management in refractory TOS through current treatment strategies, offering structured guides that physicians can use as practical tools. METHODS: A literature search was conducted across various academic databases to identify studies addressing US-guided interventions for refractory N-TOS. Relevant data regarding treatment efficacy, patient outcomes, and procedural details were extracted and synthesized narratively, as well as using structured tables and frameworks to aid in clinical decision-making. RESULTS: US-guided injection techniques have demonstrated effectiveness in managing refractory pain that occurs after TOS surgery. Muscle injections, particularly botulinum toxin and local anesthetics, target muscle spasms, while hydrodissection alleviates nerve entrapment. Additionally, nerve blocks, such as epidurals and stellate ganglion blocks, provide targeted pain relief by addressing specific nerve pathways. However, although regenerative therapies, including dextrose prolotherapy and platelet-rich plasma (PRP), show great potential for tissue healing, they remain under research and available data on them are limited. LIMITATIONS: The effectiveness of these interventions may vary based on individual patient factors, practitioner experience, and the complexity of TOS presentations. Furthermore, while US-guided injections are well-established, the role of regenerative therapies requires further investigation due to a lack of standardized protocols and robust clinical trials, calling for future research. CONCLUSION: US-guided injection techniques represent a promising approach for managing refractory pain in N-TOS, offering tailored pain relief strategies. However, ongoing research is essential to clarify the efficacy of regenerative therapies and to optimize treatment protocols, ultimately enhancing patient outcomes and quality of life.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40986903/"
     },
     {
       "pmid": "40919190",
@@ -5606,23 +5978,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.jhsg.2025.100817"
     },
     {
-      "pmid": "41215817",
-      "title": "Letter to the Editor regarding \"Brachial plexus compression following a laterjet procedure\".",
-      "authors": [
-        "Olivier Camuzard",
-        "Tanguy Perraudin",
-        "Lucas Lo Cunsolo",
-        "Elise Lupon"
-      ],
-      "journal": "JPRAS open",
-      "date": "2025 Aug 26",
-      "date_sort": "2025-08-26",
-      "abstract": "",
-      "article_type": "Letter",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41215817/",
-      "doi": "https://doi.org/10.1016/j.jpra.2025.08.025"
-    },
-    {
       "pmid": "40862189",
       "title": "Minimally invasive surgical approach for slipping rib syndrome: A case report.",
       "authors": [
@@ -5645,6 +6000,23 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40862189/",
       "doi": "https://doi.org/10.12998/wjcc.v13.i24.107384"
+    },
+    {
+      "pmid": "41215817",
+      "title": "Letter to the Editor regarding \"Brachial plexus compression following a laterjet procedure\".",
+      "authors": [
+        "Olivier Camuzard",
+        "Tanguy Perraudin",
+        "Lucas Lo Cunsolo",
+        "Elise Lupon"
+      ],
+      "journal": "JPRAS open",
+      "date": "2025 Aug 26",
+      "date_sort": "2025-08-26",
+      "abstract": "",
+      "article_type": "Letter",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41215817/",
+      "doi": "https://doi.org/10.1016/j.jpra.2025.08.025"
     },
     {
       "pmid": "40847403",
@@ -5683,18 +6055,20 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1186/s12891-025-09048-2"
     },
     {
-      "pmid": "40848844",
-      "title": "Cerebral Venous Drainage Disorders: A Potential Missing Piece in Thoracic Outlet Syndrome.",
+      "pmid": "41210565",
+      "title": "Reaching a higher plane: can a T1 erector spinae plane block be a useful adjunct for pain relief in the surgical repair of thoracic outlet syndrome?",
       "authors": [
-        "Joseph Karam"
+        "Christian Horazeck",
+        "Emily H Garmon",
+        "Russell K McAllister"
       ],
-      "journal": "Annals of vascular surgery",
-      "date": "2025 Aug 21",
-      "date_sort": "2025-08-21",
+      "journal": "Proceedings (Baylor University. Medical Center)",
+      "date": "2025 Aug 19",
+      "date_sort": "2025-08-19",
       "abstract": "",
       "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40848844/",
-      "doi": "https://doi.org/10.1016/j.avsg.2025.08.022"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41210565/",
+      "doi": "https://doi.org/10.1080/08998280.2025.2546238"
     },
     {
       "pmid": "40978926",
@@ -5713,22 +6087,6 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40978926/",
       "doi": "https://doi.org/10.7759/cureus.90494"
-    },
-    {
-      "pmid": "41210565",
-      "title": "Reaching a higher plane: can a T1 erector spinae plane block be a useful adjunct for pain relief in the surgical repair of thoracic outlet syndrome?",
-      "authors": [
-        "Christian Horazeck",
-        "Emily H Garmon",
-        "Russell K McAllister"
-      ],
-      "journal": "Proceedings (Baylor University. Medical Center)",
-      "date": "2025 Aug 19",
-      "date_sort": "2025-08-19",
-      "abstract": "",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41210565/",
-      "doi": "https://doi.org/10.1080/08998280.2025.2546238"
     },
     {
       "pmid": "40821725",
@@ -5762,30 +6120,21 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.3389/fsurg.2025.1619195"
     },
     {
-      "pmid": "40818789",
-      "title": "Outcomes of Fontan patients undergoing combined heart-liver transplantation in pediatric hospitals across the United States.",
+      "pmid": "40810529",
+      "title": "Thoracic Outlet Syndrome: A Comprehensive Review.",
       "authors": [
-        "Grant Chappell",
-        "Amir Mehdizadeh-Shrifi",
-        "Darren Turner",
-        "Alexander Bondoc",
-        "Suzanne Evans",
-        "Alexander G Miethke",
-        "Gregory Tiao",
-        "Meghan M Chlebowski",
-        "Alexander R Opotowsky",
-        "David Lehenbauer",
-        "Marco Ricci",
-        "Awais Ashfaq",
-        "David L S Morales"
+        "Tamara Simpson",
+        "Scott Safir",
+        "Miroslav Radulovic",
+        "George Hines"
       ],
-      "journal": "The Journal of thoracic and cardiovascular surgery",
+      "journal": "Cardiology in review",
       "date": "2025 Aug 14",
       "date_sort": "2025-08-14",
-      "abstract": "BACKGROUND: With increasing numbers of patients surviving Fontan palliation, there is a rise in Fontan-associated liver disease and transplantation strategies inclusive of combined heart-liver transplantation (CHLT). Therefore, we reviewed a combined dataset assessing outcomes of pediatric patients undergoing CHLT. METHODS: Patients undergoing Fontan CHLT between 2010 and 2024 at pediatric hospitals were queried from a merged dataset of the Pediatric Health Information System and United Network for Organ Sharing. Matching (2:1) was completed with Fontan heart-only transplant recipients. RESULTS: A total of 34 patients underwent Fontan CHLT at 9 pediatric hospitals between 2010 and 2024, 82% (n = 28) after 2019. Almost one-half (47%; n = 16) were age ≤18 years at the time of CHLT, with a median age of 19 years (interquartile range, 15-24 years). More than two-thirds (68%) had hypoplastic left heart syndrome, 38% had double-inlet left ventricle, 26% had double-outlet right ventricle, and 18% had tricuspid atresia. One-third of the patients (n = 11) had a Model for End-Stage Liver Disease/Pediatric End-Stage Liver Disease score of ≤10 at CHLT, with 91% hospital survival, and those with a score >10 had 82% survival. One-year survival was 85% overall, 94% for those age >18 years, and 75% for those age ≤18 years. All deaths occurred before hospital discharge and within 6 months of transplantation, with a mean follow-up of 4 years. Three-year survival was similar in the CHLT and heart transplant -only (HT) groups (85% vs 84%; P = .96, log-rank test). CONCLUSIONS: This multi-institutional analysis demonstrates the rapidly increasing numbers of Fontan palliated patients successfully undergoing CHLT in pediatric hospitals. Conditional on surviving to discharge, long-term survival has been excellent, demonstrating a success story in transplantation management for this complex population.",
+      "abstract": "Thoracic outlet syndrome (TOS) comprises a range of conditions characterized by compression of the brachial plexus, subclavian artery, or subclavian vein as these structures traverse the thoracic outlet. Although TOS was first documented in 1860 by Willshire, it remains a diagnostic and therapeutic challenge-particularly for cardiologists evaluating upper-extremity ischemia, suspected arm emboli, or unexplained swelling. This article provides a cardiology-focused overview of TOS, emphasizing the condition's subtypes (neurogenic, venous, and arterial), key diagnostic approaches, comparative surgical outcomes, and considerations relevant to cardiovascular specialists. Literature pertaining to TOS pathophysiology, clinical diagnosis, imaging, and surgical management was reviewed. Where available, quantitative outcome data and success rates are highlighted to guide evidence-based decision-making. TOS is commonly categorized into neurogenic, venous, and arterial forms. Each subtype necessitates a distinct approach. Developments in imaging (magnetic resonance imaging, computed tomography angiography, and dynamic ultrasound) and refined surgical techniques have improved diagnostic accuracy and therapeutic success: yet questions remain regarding long-term efficacy and optimal procedural approaches. Prompt differentiation between TOS and intrinsic cardiac or major vascular etiologies is essential for preventing severe complications such as limb ischemia and permanent nerve damage. A multidisciplinary model integrating cardiologists, vascular surgeons, neurologists, and physical therapists offers the best outcomes. Further studies, particularly large-scale comparative trials, are needed to standardize diagnostic protocols and evaluate emerging surgical approaches.",
       "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40818789/",
-      "doi": "https://doi.org/10.1016/j.jtcvs.2025.08.011"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40810529/",
+      "doi": "https://doi.org/10.1097/CRD.0000000000001023"
     },
     {
       "pmid": "40822867",
@@ -5803,23 +6152,6 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40822867/",
       "doi": "https://doi.org/10.1136/bmjno-2025-001218"
-    },
-    {
-      "pmid": "40810529",
-      "title": "Thoracic Outlet Syndrome: A Comprehensive Review.",
-      "authors": [
-        "Tamara Simpson",
-        "Scott Safir",
-        "Miroslav Radulovic",
-        "George Hines"
-      ],
-      "journal": "Cardiology in review",
-      "date": "2025 Aug 14",
-      "date_sort": "2025-08-14",
-      "abstract": "Thoracic outlet syndrome (TOS) comprises a range of conditions characterized by compression of the brachial plexus, subclavian artery, or subclavian vein as these structures traverse the thoracic outlet. Although TOS was first documented in 1860 by Willshire, it remains a diagnostic and therapeutic challenge-particularly for cardiologists evaluating upper-extremity ischemia, suspected arm emboli, or unexplained swelling. This article provides a cardiology-focused overview of TOS, emphasizing the condition's subtypes (neurogenic, venous, and arterial), key diagnostic approaches, comparative surgical outcomes, and considerations relevant to cardiovascular specialists. Literature pertaining to TOS pathophysiology, clinical diagnosis, imaging, and surgical management was reviewed. Where available, quantitative outcome data and success rates are highlighted to guide evidence-based decision-making. TOS is commonly categorized into neurogenic, venous, and arterial forms. Each subtype necessitates a distinct approach. Developments in imaging (magnetic resonance imaging, computed tomography angiography, and dynamic ultrasound) and refined surgical techniques have improved diagnostic accuracy and therapeutic success: yet questions remain regarding long-term efficacy and optimal procedural approaches. Prompt differentiation between TOS and intrinsic cardiac or major vascular etiologies is essential for preventing severe complications such as limb ischemia and permanent nerve damage. A multidisciplinary model integrating cardiologists, vascular surgeons, neurologists, and physical therapists offers the best outcomes. Further studies, particularly large-scale comparative trials, are needed to standardize diagnostic protocols and evaluate emerging surgical approaches.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40810529/",
-      "doi": "https://doi.org/10.1097/CRD.0000000000001023"
     },
     {
       "pmid": "41179415",
@@ -5908,21 +6240,6 @@ window.pubmedArticles = {
       "url": "https://pubmed.ncbi.nlm.nih.gov/41822396/"
     },
     {
-      "pmid": "40922866",
-      "title": "A Case of Paget-Schroetter Syndrome in a Young, Healthy Woman.",
-      "authors": [
-        "Jane Ma",
-        "Patrick H Poquiz"
-      ],
-      "journal": "Cureus",
-      "date": "2025 Aug 7",
-      "date_sort": "2025-08-07",
-      "abstract": "This report discusses a case of a 33-year-old healthy woman who presented with upper extremity swelling and pain, which she attributed to an injury sustained during her work as a professional dancer. Given her persistent symptoms, she was eventually referred to the emergency room for evaluation of possible thrombosis. She was found to have an elevated D-dimer, and a CT angiogram of the chest revealed narrowing of the bilateral subclavian veins suggestive of venous thoracic outlet syndrome (VTOS). A right upper extremity deep vein thrombus was subsequently confirmed on ultrasound imaging. The patient was started on anticoagulation, vascular surgery was consulted, and the patient was diagnosed with Paget-Schroetter syndrome. She underwent thrombolysis and venoplasty with symptomatic improvement. Decompressive surgery of the thoracic outlet was recommended to the patient as a means of definitive treatment to avoid recurrent thrombosis; however, the patient elected to defer at this time due to her active occupation. This case illustrates how this condition is diagnosed, the pathophysiology behind it, and the various treatment options available. It highlights the importance of shared decision-making between patient and physician in determining management that best fits the patient's lifestyle and goals.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40922866/",
-      "doi": "https://doi.org/10.7759/cureus.89588"
-    },
-    {
       "pmid": "40760926",
       "title": "Effects of electroacupuncture on carpal tunnel syndrome: a clinical, electrophysiological and ultrasonographical pilot study.",
       "authors": [
@@ -5961,24 +6278,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1097/MD.0000000000043735"
     },
     {
-      "pmid": "40744904",
-      "title": "Round table discussion. Neurogenic thoracic outlet syndrome.",
-      "authors": [
-        "Harvey Chim",
-        "Henk Giele",
-        "Steven Koehler",
-        "Taku Suzuki",
-        "Robert Thompson"
-      ],
-      "journal": "The Journal of hand surgery, European volume",
-      "date": "2025 Jul 31",
-      "date_sort": "2025-07-31",
-      "abstract": "The diagnosis and treatment of neurogenic thoracic outlet syndrome (NTOS) remains an area of controversy. Criteria for diagnosis are not uniform. Advanced imaging modalities such as magnetic resonance imaging (MRI) may have varying utility based on institutional expertise, availability of equipment and familiarity with protocols. The use of diagnostic scalene blocks, or botulinum toxin injection is very dependent on surgeon experience and preference.Techniques for surgical management vary among surgeons, with biases between surgical subspecialities. In the field of hand surgery, outcomes following surgical treatment of NTOS are one of the most variable, with different surgeons achieving good outcomes with routine use of either rib sparing scalenectomy or first rib resection in primary management of supraclavicular NTOS. Further high-quality studies are needed to guide surgeons on best practices for management of NTOS. In this round table discussion, a group of expert surgeons from different surgical specialties discuss areas of consensus and controversy in NTOS.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40744904/",
-      "doi": "https://doi.org/10.1177/17531934251361644"
-    },
-    {
       "pmid": "40742668",
       "title": "Management of the ulnar nerve using an adipofascial flap in elbow surgery.",
       "authors": [
@@ -5995,6 +6294,24 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40742668/",
       "doi": "https://doi.org/10.1007/s12306-025-00916-7"
+    },
+    {
+      "pmid": "40744904",
+      "title": "Round table discussion. Neurogenic thoracic outlet syndrome.",
+      "authors": [
+        "Harvey Chim",
+        "Henk Giele",
+        "Steven Koehler",
+        "Taku Suzuki",
+        "Robert Thompson"
+      ],
+      "journal": "The Journal of hand surgery, European volume",
+      "date": "2025 Jul 31",
+      "date_sort": "2025-07-31",
+      "abstract": "The diagnosis and treatment of neurogenic thoracic outlet syndrome (NTOS) remains an area of controversy. Criteria for diagnosis are not uniform. Advanced imaging modalities such as magnetic resonance imaging (MRI) may have varying utility based on institutional expertise, availability of equipment and familiarity with protocols. The use of diagnostic scalene blocks, or botulinum toxin injection is very dependent on surgeon experience and preference.Techniques for surgical management vary among surgeons, with biases between surgical subspecialities. In the field of hand surgery, outcomes following surgical treatment of NTOS are one of the most variable, with different surgeons achieving good outcomes with routine use of either rib sparing scalenectomy or first rib resection in primary management of supraclavicular NTOS. Further high-quality studies are needed to guide surgeons on best practices for management of NTOS. In this round table discussion, a group of expert surgeons from different surgical specialties discuss areas of consensus and controversy in NTOS.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40744904/",
+      "doi": "https://doi.org/10.1177/17531934251361644"
     },
     {
       "pmid": "41220830",
@@ -6132,6 +6449,21 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.7759/cureus.87623"
     },
     {
+      "pmid": "40626394",
+      "title": "Neurogenic Thoracic Outlet Syndrome: A Current Literature Review.",
+      "authors": [
+        "Numair Attaar",
+        "Luigi Pascarella"
+      ],
+      "journal": "The American surgeon",
+      "date": "2025 Jul 8",
+      "date_sort": "2025-07-08",
+      "abstract": "Neurogenic Thoracic Outlet Syndrome (nTOS), the most prevalent type of thoracic outlet syndrome, results from compression of the compression of the brachial plexus as it traverses the scalene triangle and rectopectoralis minor space. It typically presents with upper extremity pain, hand weakness, paresthesia, and muscle atrophy that is often exacerbated by arm elevation or overhead activity. Etiology commonly includes congenital anatomical variants, trauma, and repetitive overhead activity. Diagnosis remains challenging as a result of significant symptom overlap with cervical radiculopathy, brachial plexopathies, and entrapment neuropathies. Work up involves a combination of thorough history and physical with electrophysiologic testing, diagnostic injections and imaging such as MRI or duplex ultrasonography. Initial therapy indicates physical therapy with a focus on decompression and postural correction. In patients with persistent symptoms, motor deficits or failed conservative management, surgical decompression using transaxillary, supraclavicular or minimally invasive techniques is indicated. Rib-sparing surgical decompression is increasingly favored given lower complication rates. Postoperative rehabilitation focuses on restoring range of motion and shoulder girdle strength. This review serves to outline clinical presentation, diagnostic strategies and operative options for nTOS while emphasizing an individualized, stepwise approach to optimize outcomes and minimize risk.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40626394/",
+      "doi": "https://doi.org/10.1177/00031348251358432"
+    },
+    {
       "pmid": "40639714",
       "title": "Brachial Artery Entrapment in a Professional Athlete.",
       "authors": [
@@ -6148,21 +6480,6 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40639714/",
       "doi": "https://doi.org/10.1016/j.avsg.2025.07.004"
-    },
-    {
-      "pmid": "40626394",
-      "title": "Neurogenic Thoracic Outlet Syndrome: A Current Literature Review.",
-      "authors": [
-        "Numair Attaar",
-        "Luigi Pascarella"
-      ],
-      "journal": "The American surgeon",
-      "date": "2025 Jul 8",
-      "date_sort": "2025-07-08",
-      "abstract": "Neurogenic Thoracic Outlet Syndrome (nTOS), the most prevalent type of thoracic outlet syndrome, results from compression of the compression of the brachial plexus as it traverses the scalene triangle and rectopectoralis minor space. It typically presents with upper extremity pain, hand weakness, paresthesia, and muscle atrophy that is often exacerbated by arm elevation or overhead activity. Etiology commonly includes congenital anatomical variants, trauma, and repetitive overhead activity. Diagnosis remains challenging as a result of significant symptom overlap with cervical radiculopathy, brachial plexopathies, and entrapment neuropathies. Work up involves a combination of thorough history and physical with electrophysiologic testing, diagnostic injections and imaging such as MRI or duplex ultrasonography. Initial therapy indicates physical therapy with a focus on decompression and postural correction. In patients with persistent symptoms, motor deficits or failed conservative management, surgical decompression using transaxillary, supraclavicular or minimally invasive techniques is indicated. Rib-sparing surgical decompression is increasingly favored given lower complication rates. Postoperative rehabilitation focuses on restoring range of motion and shoulder girdle strength. This review serves to outline clinical presentation, diagnostic strategies and operative options for nTOS while emphasizing an individualized, stepwise approach to optimize outcomes and minimize risk.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40626394/",
-      "doi": "https://doi.org/10.1177/00031348251358432"
     },
     {
       "pmid": "40615867",
@@ -6353,21 +6670,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1097/MD.0000000000042817"
     },
     {
-      "pmid": "41054747",
-      "title": "Poland's Scoliosis: A Case Report and Literature Review.",
-      "authors": [
-        "Rajat Mahajan",
-        "Ganesh Kumar"
-      ],
-      "journal": "Indian journal of orthopaedics",
-      "date": "2025 Jun 6",
-      "date_sort": "2025-06-06",
-      "abstract": "INTRODUCTION: Poland's syndrome (PS) is a rare congenital abnormality characterized by the absence of the pectoralis major. The associated anomalies are well described in the literature, while scoliosis in PS has received very little attention. CASE PRESENTATION: A 16-year-old male presented with complaints of worsening deformity in his back with associated pain due to right iliocostal impingement. On examination, he had absent chest wall muscles, pectus carinatum, and a protuberant abdomen with a hypoplastic right nipple. Radiographic studies showed a rigid thoracolumbar scoliotic curve that did not reduce with halo gravity traction for one month. He underwent posterior-only deformity correction using multiple apical Smith-Peterson osteotomy. During the third-year follow-up visit, the coronal balance was maintained with SRS-22r scores of 4.4% from 2.6% preoperatively. CONCLUSION: Scoliosis in Poland syndrome is a rare trait. The absence of the pectoralis major, coupled with the absence of other chest wall muscles, might be the cause of scoliosis in PS. If symptomatic, it can be managed similarly to early-onset scoliosis to prevent further complications.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41054747/",
-      "doi": "https://doi.org/10.1007/s43465-025-01436-z"
-    },
-    {
       "pmid": "40484199",
       "title": "Complications of first rib resection for thoracic outlet syndrome - A national registry study from Finland.",
       "authors": [
@@ -6384,22 +6686,19 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.hansur.2025.102199"
     },
     {
-      "pmid": "40462421",
-      "title": "Sonography of Orthopedic Hardware (K-Wire) Abutment of the Superficial Radial Nerve (SRN)-A Case Report.",
+      "pmid": "41054747",
+      "title": "Poland's Scoliosis: A Case Report and Literature Review.",
       "authors": [
-        "Shashank Chapala",
-        "Joban Babhulkar",
-        "Anil Bhatia",
-        "Karthikeyan P Iyengar",
-        "Rajesh Botchu"
+        "Rajat Mahajan",
+        "Ganesh Kumar"
       ],
-      "journal": "Journal of clinical ultrasound : JCU",
-      "date": "2025 Jun 3",
-      "date_sort": "2025-06-03",
-      "abstract": "Orthopedic hardware can cause impingement on soft tissues, which include tendons, muscles, nerves, and vessels. We describe a rare case of impingement of the superficial radial nerve (SRN) by a Kirschner wire used for distal radio ulnar stabilization in a 53-year-old female who presented with new symptoms of pain and paraesthesia involving the distribution of SRN at 6 weeks follow-up post surgery, which is further managed by neurolysis and trimming of the impinging K wire. In this report, we highlight the role of ultrasound and advise the incorporation of innovative approaches in the diagnosis and management.",
+      "journal": "Indian journal of orthopaedics",
+      "date": "2025 Jun 6",
+      "date_sort": "2025-06-06",
+      "abstract": "INTRODUCTION: Poland's syndrome (PS) is a rare congenital abnormality characterized by the absence of the pectoralis major. The associated anomalies are well described in the literature, while scoliosis in PS has received very little attention. CASE PRESENTATION: A 16-year-old male presented with complaints of worsening deformity in his back with associated pain due to right iliocostal impingement. On examination, he had absent chest wall muscles, pectus carinatum, and a protuberant abdomen with a hypoplastic right nipple. Radiographic studies showed a rigid thoracolumbar scoliotic curve that did not reduce with halo gravity traction for one month. He underwent posterior-only deformity correction using multiple apical Smith-Peterson osteotomy. During the third-year follow-up visit, the coronal balance was maintained with SRS-22r scores of 4.4% from 2.6% preoperatively. CONCLUSION: Scoliosis in Poland syndrome is a rare trait. The absence of the pectoralis major, coupled with the absence of other chest wall muscles, might be the cause of scoliosis in PS. If symptomatic, it can be managed similarly to early-onset scoliosis to prevent further complications.",
       "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40462421/",
-      "doi": "https://doi.org/10.1002/jcu.24099"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41054747/",
+      "doi": "https://doi.org/10.1007/s43465-025-01436-z"
     },
     {
       "pmid": "40459732",
@@ -6418,6 +6717,24 @@ window.pubmedArticles = {
       "article_type": "Review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40459732/",
       "doi": "https://doi.org/10.1007/s00064-025-00906-9"
+    },
+    {
+      "pmid": "40462421",
+      "title": "Sonography of Orthopedic Hardware (K-Wire) Abutment of the Superficial Radial Nerve (SRN)-A Case Report.",
+      "authors": [
+        "Shashank Chapala",
+        "Joban Babhulkar",
+        "Anil Bhatia",
+        "Karthikeyan P Iyengar",
+        "Rajesh Botchu"
+      ],
+      "journal": "Journal of clinical ultrasound : JCU",
+      "date": "2025 Jun 3",
+      "date_sort": "2025-06-03",
+      "abstract": "Orthopedic hardware can cause impingement on soft tissues, which include tendons, muscles, nerves, and vessels. We describe a rare case of impingement of the superficial radial nerve (SRN) by a Kirschner wire used for distal radio ulnar stabilization in a 53-year-old female who presented with new symptoms of pain and paraesthesia involving the distribution of SRN at 6 weeks follow-up post surgery, which is further managed by neurolysis and trimming of the impinging K wire. In this report, we highlight the role of ultrasound and advise the incorporation of innovative approaches in the diagnosis and management.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40462421/",
+      "doi": "https://doi.org/10.1002/jcu.24099"
     },
     {
       "pmid": "40510275",
@@ -6452,22 +6769,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1007/s12055-025-01975-y"
     },
     {
-      "pmid": "40469334",
-      "title": "Thoracic outlet syndrome associated with cervicothoracic scoliosis.",
-      "authors": [
-        "Kelsey Marie Bowman",
-        "Darius S Ansari",
-        "Amgad S Hanna"
-      ],
-      "journal": "Surgical neurology international",
-      "date": "2025 May 30",
-      "date_sort": "2025-05-30",
-      "abstract": "BACKGROUND: Thoracic outlet syndrome (TOS) is a debilitating neurologic condition that is commonly encountered in routine neurosurgical practice. It causes severe pain, paresthesias, and weakness in the affected limb and can negatively impact patients' quality of life. Classically, TOS is caused by compression of the neurovascular bundle in the thoracic outlet region, often by soft tissue or bony anomalies. A relationship to cervicothoracic scoliosis has not been previously reported. The purpose of this case series is to report on the clinical and radiographic findings, surgical interventions, and clinical outcomes in patients with TOS and concurrent cervicothoracic scoliosis. We hypothesize that the abnormal cervicothoracic curvature may contribute to compression within the thoracic outlet. METHODS: Patients who presented to the senior author's clinic and had both cervicothoracic scoliosis and TOS were identified, and a retrospective chart review was performed. A review of the electronic medical records was used to collect clinical information and outcomes data. The study is a retrospective case series of patients who presented to the senior author's clinic and underwent surgical intervention by the senior author at a university hospital. Ten patients were identified as having symptoms consistent with TOS and were also found to have coexisting cervicothoracic scoliosis. We report on the preoperative physiology measures, such as imaging and electrodiagnostic findings, and postoperative self-reported symptoms and functional measures. RESULTS: Ten patients who presented to the clinic for evaluation of symptoms consistent with TOS were also noted to have mild-to-moderate cervicothoracic scoliosis. Eight of these patients underwent surgical intervention for their TOS, including anterior scalenectomy, pectoralis minor release, first rib resection, or a combination of the three procedures. Four patients underwent bilateral procedures. At 3 months, all patients (100%) had improvement in their numeric rating scale, and at 1 year, this dropped to 83%. CONCLUSION: It is well-known that bony abnormalities, such as the presence of a cervical rib or elongated C7 transverse process, can lead to the development of TOS; however, a relationship to scoliosis, which similarly may deform the thoracic outlet region has not been reported. The relationship between these two conditions merits ongoing clinical evaluation.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40469334/",
-      "doi": "https://doi.org/10.25259/SNI_330_2024"
-    },
-    {
       "pmid": "40444693",
       "title": "Brachial Plexus Functional Outcomes After Thoracic Outlet Surgery as Measured by the Validated Brachial Assessment Tool.",
       "authors": [
@@ -6482,6 +6783,22 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40444693/",
       "doi": "https://doi.org/10.1111/ans.70202"
+    },
+    {
+      "pmid": "40469334",
+      "title": "Thoracic outlet syndrome associated with cervicothoracic scoliosis.",
+      "authors": [
+        "Kelsey Marie Bowman",
+        "Darius S Ansari",
+        "Amgad S Hanna"
+      ],
+      "journal": "Surgical neurology international",
+      "date": "2025 May 30",
+      "date_sort": "2025-05-30",
+      "abstract": "BACKGROUND: Thoracic outlet syndrome (TOS) is a debilitating neurologic condition that is commonly encountered in routine neurosurgical practice. It causes severe pain, paresthesias, and weakness in the affected limb and can negatively impact patients' quality of life. Classically, TOS is caused by compression of the neurovascular bundle in the thoracic outlet region, often by soft tissue or bony anomalies. A relationship to cervicothoracic scoliosis has not been previously reported. The purpose of this case series is to report on the clinical and radiographic findings, surgical interventions, and clinical outcomes in patients with TOS and concurrent cervicothoracic scoliosis. We hypothesize that the abnormal cervicothoracic curvature may contribute to compression within the thoracic outlet. METHODS: Patients who presented to the senior author's clinic and had both cervicothoracic scoliosis and TOS were identified, and a retrospective chart review was performed. A review of the electronic medical records was used to collect clinical information and outcomes data. The study is a retrospective case series of patients who presented to the senior author's clinic and underwent surgical intervention by the senior author at a university hospital. Ten patients were identified as having symptoms consistent with TOS and were also found to have coexisting cervicothoracic scoliosis. We report on the preoperative physiology measures, such as imaging and electrodiagnostic findings, and postoperative self-reported symptoms and functional measures. RESULTS: Ten patients who presented to the clinic for evaluation of symptoms consistent with TOS were also noted to have mild-to-moderate cervicothoracic scoliosis. Eight of these patients underwent surgical intervention for their TOS, including anterior scalenectomy, pectoralis minor release, first rib resection, or a combination of the three procedures. Four patients underwent bilateral procedures. At 3 months, all patients (100%) had improvement in their numeric rating scale, and at 1 year, this dropped to 83%. CONCLUSION: It is well-known that bony abnormalities, such as the presence of a cervical rib or elongated C7 transverse process, can lead to the development of TOS; however, a relationship to scoliosis, which similarly may deform the thoracic outlet region has not been reported. The relationship between these two conditions merits ongoing clinical evaluation.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40469334/",
+      "doi": "https://doi.org/10.25259/SNI_330_2024"
     },
     {
       "pmid": "40443532",
@@ -6952,21 +7269,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.avsg.2025.03.024"
     },
     {
-      "pmid": "40219767",
-      "title": "Outcomes of Corticosteroid Injection for Lacertus Syndrome.",
-      "authors": [
-        "Michelle Frees",
-        "Christina M Ward"
-      ],
-      "journal": "Hand (New York, N.Y.)",
-      "date": "2025 Apr 12",
-      "date_sort": "2025-04-12",
-      "abstract": "BACKGROUND: Lacertus syndrome is a proximal median nerve compression neuropathy characterized by weakness of flexor pollicis longus (FPL), index finger flexor digitorum profundus (FDP), and flexor carpi radialis (FCR) and pain with compression of the median nerve at the lacertus fibrosus. The purpose of this study was to investigate the efficacy of corticosteroid injection (CSI) for symptom management in lacertus syndrome. METHODS: A retrospective review of patients with lacertus syndrome who underwent lacertus CSI between 2016 and 2021 was performed. Patient demographics, history, and physical examination were extracted from the electronic medical record. Outcomes included subjective improvement in symptoms, physical examination findings, incidence of repeat lacertus CSI, and/or subsequent surgical lacertus fibrosus release. RESULTS: A total of 64 patients met the inclusion criteria. Chief complaint included hand/forearm pain in 44 patients (69%), median nerve paresthesias in 49 patients (77%), and hand weakness in 9 patients (14%). On examination, 63 (98%) had tenderness at the lacertus fibrosus. Manual motor testing identified weakness of the index FDP in 50 patients, FPL weakness in 42 patients, and FCR weakness in 23 patients. Forty-eight (75%) patients had subjective improvement in symptoms following CSI. Seventeen patients who had an initial response to CSI subsequently underwent surgical lacertus release, with 16 of 17 surgical patients reporting postoperative symptom relief. CONCLUSIONS: Seventy-five percent of patients with lacertus syndrome who underwent CSI at the lacertus fibrosus experienced at least temporary subjective symptomatic relief. Of the 35% of patients who had recurrent symptoms after CSI and underwent surgery, the vast majority experienced symptom relief.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40219767/",
-      "doi": "https://doi.org/10.1177/15589447251331103"
-    },
-    {
       "pmid": "40228620",
       "title": "High radial nerve entrapment neuropathy: an anatomical cadaver study and case report.",
       "authors": [
@@ -6989,6 +7291,21 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40228620/",
       "doi": "https://doi.org/10.1016/j.jse.2025.02.060"
+    },
+    {
+      "pmid": "40219767",
+      "title": "Outcomes of Corticosteroid Injection for Lacertus Syndrome.",
+      "authors": [
+        "Michelle Frees",
+        "Christina M Ward"
+      ],
+      "journal": "Hand (New York, N.Y.)",
+      "date": "2025 Apr 12",
+      "date_sort": "2025-04-12",
+      "abstract": "BACKGROUND: Lacertus syndrome is a proximal median nerve compression neuropathy characterized by weakness of flexor pollicis longus (FPL), index finger flexor digitorum profundus (FDP), and flexor carpi radialis (FCR) and pain with compression of the median nerve at the lacertus fibrosus. The purpose of this study was to investigate the efficacy of corticosteroid injection (CSI) for symptom management in lacertus syndrome. METHODS: A retrospective review of patients with lacertus syndrome who underwent lacertus CSI between 2016 and 2021 was performed. Patient demographics, history, and physical examination were extracted from the electronic medical record. Outcomes included subjective improvement in symptoms, physical examination findings, incidence of repeat lacertus CSI, and/or subsequent surgical lacertus fibrosus release. RESULTS: A total of 64 patients met the inclusion criteria. Chief complaint included hand/forearm pain in 44 patients (69%), median nerve paresthesias in 49 patients (77%), and hand weakness in 9 patients (14%). On examination, 63 (98%) had tenderness at the lacertus fibrosus. Manual motor testing identified weakness of the index FDP in 50 patients, FPL weakness in 42 patients, and FCR weakness in 23 patients. Forty-eight (75%) patients had subjective improvement in symptoms following CSI. Seventeen patients who had an initial response to CSI subsequently underwent surgical lacertus release, with 16 of 17 surgical patients reporting postoperative symptom relief. CONCLUSIONS: Seventy-five percent of patients with lacertus syndrome who underwent CSI at the lacertus fibrosus experienced at least temporary subjective symptomatic relief. Of the 35% of patients who had recurrent symptoms after CSI and underwent surgery, the vast majority experienced symptom relief.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40219767/",
+      "doi": "https://doi.org/10.1177/15589447251331103"
     },
     {
       "pmid": "40488182",
@@ -7171,22 +7488,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.hansur.2025.102131"
     },
     {
-      "pmid": "40127092",
-      "title": "Enhanced diagnosis and severity assessment of carpal tunnel syndrome using combined shear wave elastography and cross-sectional area analysis: A prospective case-control study.",
-      "authors": [
-        "Jaewon Kim",
-        "Min-Wook Kim",
-        "Jae Min Kim"
-      ],
-      "journal": "PloS one",
-      "date": "2025 Mar 24",
-      "date_sort": "2025-03-24",
-      "abstract": "Carpal tunnel syndrome (CTS) is a prevalent neuropathy resulting from median nerve compression, typically diagnosed through electrodiagnostic studies. Shear wave elastography (SWE) has emerged as an essential imaging technique, especially in evaluating tissue elasticity, which could enhance the diagnosis and severity assessment of CTS. This study aimed to examine the combined effect of the median nerve's cross-sectional area (CSA) and elasticity assessed through SWE in diagnosing CTS and evaluating its severity. A total of 50 participants were involved in this prospective study, with 99 wrists analyzed (51 affected by CTS and 48 normal controls). Measurements of both CSA and elasticity were taken at the carpal tunnel inlet. The findings indicated that CSA and elasticity were considerably higher in CTS patients than in the controls. The combined parameter of CSA ×  elasticity outperformed other measures for differentiating between normal and CTS cases (Area Under the Curve 0.91, sensitivity 0.90, specificity 0.83, cutoff 753.7 kPa·mm²). This combined metric also showed potential for distinguishing CTS severity levels, particularly between mild and severe cases. Although CSA and elasticity alone had limitations in severity classification, their combined values illustrated significant distinctions across severity levels. Integrating SWE with CSA notably improves diagnostic accuracy for CTS and shows potential for severity grading. This approach offers a more detailed evaluation of the structural and mechanical changes in the median nerve, potentially enhancing both the diagnosis and management of CTS.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40127092/",
-      "doi": "https://doi.org/10.1371/journal.pone.0320011"
-    },
-    {
       "pmid": "40535308",
       "title": "Cervicothoracic lipoma in a child: A case report.",
       "authors": [
@@ -7220,113 +7521,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.5397/cise.2024.00717"
     },
     {
-      "pmid": "40107349",
-      "title": "Improving Short-Term Outcomes of Cubital Tunnel Syndrome Decompression with Intraoperative Dexamethasone.",
-      "authors": [
-        "Tianyou Hu",
-        "Yujie Bian",
-        "Tao Zhou",
-        "Qiankun Wang",
-        "Ding Zhou",
-        "Liang He",
-        "Zifu Wang",
-        "Hongxiang Zhou"
-      ],
-      "journal": "World neurosurgery",
-      "date": "2025 Mar 17",
-      "date_sort": "2025-03-17",
-      "abstract": "OBJECTIVE: To evaluate the effect of intraoperative dexamethasone on short-term clinical outcomes following decompression procedures for cubital tunnel syndrome (CuTS) and its role in controlling postoperative inflammation. METHODS: A retrospective analysis was conducted on 114 patients with severe CuTS, categorized into a dexamethasone group (n=55) and a control group (n=59). All patients underwent anterior ulnar nerve transposition. The dexamethasone group received 10 mg of dexamethasone injected subepineurally after decompression. Outcomes were assessed at 4 weeks and 6 months postoperatively using visual analog scale, patient-reported ulnar nerve evaluation, Modified Bishop score, two-point discrimination, and electromyography. RESULTS: At 4 weeks, the dexamethasone group showed significantly better improvements in visual analog scale (3.56 ± 0.88 vs. 4.03 ± 0.99, P = 0.014), patient-reported ulnar nerve evaluation (40.87 ± 7.82 vs. 43.49 ± 7.16, P = 0.045), and Bishop scores (8.69 ± 1.18 vs. 7.49 ± 0.88, P < 0.001) compared to the control group. Electrophysiological testing at 6 months also revealed higher motor nerve conduction velocity (50.04 ± 3.92 vs. 46.49 ± 4.84 m/s, P < 0.001) and sensory nerve conduction velocity (49.06 ± 4.60 vs. 47.10 ± 5.63 m/s, P = 0.041) in the dexamethasone group. No adverse effects were observed. CONCLUSIONS: Intraoperative dexamethasone effectively reduces inflammation and edema, promoting early nerve recovery and improved short-term outcomes in CuTS decompression. It is a safe and effective adjunctive treatment strategy.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40107349/",
-      "doi": "https://doi.org/10.1016/j.wneu.2025.123885"
-    },
-    {
-      "pmid": "40095070",
-      "title": "Single incision surgical approach for the release of lacertus syndrome and cubital tunnel syndrome.",
-      "authors": [
-        "Mohammed Muneer",
-        "Salwa Al-Maraghi"
-      ],
-      "journal": "International orthopaedics",
-      "date": "2025 Mar 17",
-      "date_sort": "2025-03-17",
-      "abstract": "BACKGROUND: understanding the concept of multiple compression neuropathy syndrome has recently evolved, leading to better clinical assessment and evaluation. However, decompression of the involved nerves might require multiple incisions. Concomitant compression neuropathy, such as Lacertus Syndrome (LS) and cubital tunnel syndrome, is not uncommon. The traditional approach for releasing both nerves encompasses two separate surgical incisions. Minimazing surgical incisions is essential for postoperative scar management and nerve gliding. In this paper we describe a single surgical incision for releasing both compressions. SURGICAL TECHNIQUE: To release the Lacertus Fibrosis using the classical surgical incision for cubital tunnel syndrome, an incision is made between the medial epicondyle and olecranon. After reaching the brachial fascia, the skin and subcutaneous tissue are raised as a one flap off the fascia. The lacertus fibrosis, identified as a thick rectangular or trapezoid stracture attached to the brachial fascia, is then incised to expose the median nerve beneath it. CONCLUSION: As we advance towards the concept of multiple compression neuropathy, it is crucial to minimize surgical incisions to reduce pain, wound breakdown, scar formation, traction neuropathy, neuroma formation, and unsatisfactory aesthetic outcomes.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40095070/",
-      "doi": "https://doi.org/10.1007/s00264-025-06494-4"
-    },
-    {
-      "pmid": "40098001",
-      "title": "Ulnar nerve double crush by entrapment of a peri-cubital tunnel ganglion cyst and cubital tunnel: a case report.",
-      "authors": [
-        "Gaoming Gong",
-        "Leining Wang",
-        "Jinhao Zhang",
-        "Zhihui Huang",
-        "Yulong Wang",
-        "Kunpeng Song"
-      ],
-      "journal": "BMC musculoskeletal disorders",
-      "date": "2025 Mar 17",
-      "date_sort": "2025-03-17",
-      "abstract": "BACKGROUND: Double crush syndrome (DCS) is a relatively rare nerve compression syndrome among peripheral nerve compression diseases. However, ulnar nerve double entrapment caused by peri-cubital tunnel ganglion cysts has been rarely reported. CASE PRESENTATION: Here, we present a case of a 54-year-old woman who experienced occasional pain, numbness and paralysis in her right half hand for 1 year. A B-ultrasound of the right elbow initially revealed cubital tunnel syndrome only. Further Magnetic Resonance Imaging (MRI) showed a ganglion cyst near the cubital tunnel. After evaluation, we performed open surgery to excise the cyst and incise the cubital tunnel, completely decompressing the ulnar nerve entrapment. Ulnar nerve anterior transposition was also performed simultaneously. CONCLUSIONS: The patient was followed up for 1 month, and she experienced a complete recovery with no functional limitations. CLINICAL TRIAL NUMBER: Not applicable.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40098001/",
-      "doi": "https://doi.org/10.1186/s12891-025-08526-x"
-    },
-    {
-      "pmid": "40088430",
-      "title": "Grip Force Modulation on Median Nerve Morphology Changes.",
-      "authors": [
-        "Shengwei Li",
-        "Aaron M Kociolek",
-        "Lizbeth A Mariano",
-        "Ping Yeap Loh"
-      ],
-      "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
-      "date": "2025 Mar 15",
-      "date_sort": "2025-03-15",
-      "abstract": "Compression on the median nerve can lead to carpal tunnel syndrome (CTS), and median nerve indicators measured from ultrasound images can be used for CTS diagnosis. The aim of this study was to investigate the relationship between grip force modulation and dynamic morphological changes of the median nerve. We used a digital grip dynamometer to measure grip force while simultaneously conducting ultrasound examinations. Ultrasound images were sampled for both the dominant and nondominant hands of all participants (n = 20) during a baseline condition at approximately 0% maximum voluntary force (MVF), during sustained grip force conditions at 25%, 50%, 75%, and 100% MVF, and during the return to a relaxed state (≈0% MVF) directly following each grip force condition. Regardless of hand dominance, grip force level, and grip force modulation, median nerve cross-sectional area (MNCSA) during the grip tasks was smaller relative to the initial baseline condition without grip force. With respect to shape change, the median nerve became more flattened, including increased longitudinal diameter (D1) and decreased vertical diameter (D2), when grip force was relaxed compared to the preceding sustained grip force condition for the dominant hand; however, there were no significant shape changes for the nondominant hand. As morphological changes to tissue result in strain, our results indicate that median nerve injury development may be associated with more hand usage (dominant hand, grip exertion, and grip force modulation), and further suggests the evaluative potential for median nerve dynamics within the carpal tunnel.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40088430/",
-      "doi": "https://doi.org/10.1002/jor.26068"
-    },
-    {
-      "pmid": "40082299",
-      "title": "Lacertus fibrosus release in proximal median nerve entrapment- a systematic review.",
-      "authors": [
-        "Qutaiba N M Shah Mardan",
-        "Alreem Al-Khayarin",
-        "Fadi Bouri",
-        "Mohammed Muneer"
-      ],
-      "journal": "International orthopaedics",
-      "date": "2025 Mar 14",
-      "date_sort": "2025-03-14",
-      "abstract": "BACKGROUND: The role of lacertus fibrosis as the primary perpetrator behind the illusive pronator teres syndrome is becoming increasingly recognized in recent literature. The aim of this systematic review is to explore the outcomes of lacertus fibrosis release in patients complaining of proximal median nerve entrapment signs and symptoms. METHODOLOGY: In this systematic review, Pubmed, Cochrane Library, Scopus, Ovid databases were reviewed. Studies in which structures, other than the lacertus fibrosus, in the proximal forearm had been concomitantly released were deemed illegible. Various outcome assessment tools were utilized; those were pain, numbness, and satisfaction visual analog scales, return of function and muscle strength, quick DASH, work DASH, and activity DASH scores. Adherence to PRISMA guidelines was maintained. RESULTS: A total of seven studies, three interventional and 4 retrospective observational studies, were included in this review out of 118 articles. These included 446 participants who underwent lacertus fibrosis release with a mean age of 45 years old across a mean duration of postoperative follow-up of 16.1 months. A significant proportion of the patients had a history of unsuccessful conservative or surgical management (prior carpal tunnel release in 10.5%). Minimal access surgery under WALANT was performed in 95%, US-guided release under WALANT in 3.3%, and open exploration was done in 1.5%. A horizontal incision hidden in the elbow flexion creese was done in 74.2%, oblique incision 2 cm distal and 2 cm radial to the medial epicondyle in 20.8%, and open exploration through a Z-shaped incision over the antecubital fossa in 1.5%. Immediate pain relief and return of function and strength was reported in 99.6%. A significant improvement was reported in postoperative quick DASH (mean = 24 points), work DASH (mean = 28.8 points), and activity DASH (mean = 44.8 points). Further, a significantly lower VAS score was obtained on pain, numbness, and paraesthesia scales. There were two complications, a case of postoperative haematoma and another case of surgical site infection. Seven patients complained of residual symptoms by the end of the follow up duration; carpal tunnel release was done in three and release of superficialis arcade was necessitated in four other cases. CONCLUSION: Lacertus syndrome can be optimally managed by surgically releasing the lacertus fibrosus. This can be done as a minimally invasive procedure under WALANT. A high index of suspicion is required when encountering patients with signs and symptoms of median nerve entrapment, specifically those who were treated unsuccessfully with the presumption of carpal tunnel syndrome.",
-      "article_type": "Systematic Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40082299/",
-      "doi": "https://doi.org/10.1007/s00264-025-06493-5"
-    },
-    {
-      "pmid": "40082300",
-      "title": "Dark side of the shoulder: suprascapular and axillary nerve compressions.",
-      "authors": [
-        "Gokhan Ayik",
-        "Ulas Can Kolac",
-        "Mehmet Kaymakoglu",
-        "Edward McFarland",
-        "Gazi Huri"
-      ],
-      "journal": "International orthopaedics",
-      "date": "2025 Mar 14",
-      "date_sort": "2025-03-14",
-      "abstract": "BACKGROUND: The suprascapular and axillary nerves can be subject to entrapment due to both their anatomical courses and their anatomical relationships with surrounding anatomical structures around shoulder. These entrapments were previously considered as a diagnosis of exclusion. However, today these pathologies can be diagnosed as primary. The most common complaints of patients are pain and sometimes weakness. The clinician's suspicion is very important in making diagnosis. The patient's history, duration of symptoms, and information such as the movements in which the complaints increase should be questioned carefully and in detail. In physical examination, symmetrical evaluation of both shoulders can provide important information. In addition, cervical and brachial plexus pathologies should be kept in mind. According to the suprascapular and axillary nerve innervations, muscle atrophy should be evaluated during inspection. Range of motion and neurological examination around shoulder should be performed. Since these entrapments can be seen together with rotator cuff tears and labrum pathologies etc., these additional pathologies should also be targeted during evaluation. The evaluation should be expanded with imaging methods such as plain radiographs, ultrasonography, computed tomography, magnetic resonance imaging, electrodiagnostic studies and local anaesthetic injections to the entrapment area. There is no definitive method to diagnose these pathologies. As a result of all these evaluations, a diagnosis can be made. There is no consensus on treatment. In isolated entrapment cases where there are no additional surgical pathologies such as space-occupying lesions, non-operative treatment is primarily recommended. It is generally recommended to try non-operative treatment for at least six months. Surgical treatment is recommended in cases where non-operative treatment fails or in cases where there are additional pathologies requiring surgery or in cases where there is extrinsic compression such as sapce-occupying lesions. In the decision and choice of surgical treatment, it is very important to determine the aetiology precisely. Surgical treatment can be performed open and arthroscopically. Various additional arthroscopic portals and techniques have been described. However, there is no clear consensus on the superiority of these treatments over each other. Although physical therapy is recommended after surgical treatment, there is no consensus on this issue in the literature. AIM: This review aims to summarize the diagnosis and management of suprascapular and axillary nerve entrapments in athletes, focusing on clinical presentation, diagnostic methods, treatment options, and current controversies.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40082300/",
-      "doi": "https://doi.org/10.1007/s00264-025-06465-9"
-    },
-    {
       "pmid": "40094077",
       "title": "Arthroscopic Pectoralis Minor Release and Infraclavicular Brachial Plexus Decompression for Neurogenic Thoracic Outlet Syndrome: A Novel Treatment for an Old Problem.",
       "authors": [
@@ -7348,21 +7542,6 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/40094077/",
       "doi": "https://doi.org/10.2106/JBJS.OA.24.00203"
-    },
-    {
-      "pmid": "40067139",
-      "title": "Utility of Median Nerve Electrophysiological Parameters in Differentiating Immune-Mediated Demyelination From Compressive Median Neuropathy at the Wrist.",
-      "authors": [
-        "Metin Mercan",
-        "Vildan Yayla"
-      ],
-      "journal": "Muscle & nerve",
-      "date": "2025 Mar 11",
-      "date_sort": "2025-03-11",
-      "abstract": "INTRODUCTION/AIMS: Prolonged distal median motor latency (DML) may occur in carpal tunnel syndrome (CTS), potentially causing an electrodiagnostic dilemma in acquired demyelinating polyneuropathies. We aimed to demonstrate that parameter values obtained from conventional median nerve conduction studies can distinguish immune-mediated demyelination from compression-induced damage. METHODS: We retrospectively reviewed the median nerve records of 73 control individuals, 125 patients with pure CTS, 31 with CTS and diabetic distal symmetric polyneuropathy, 36 with acute inflammatory demyelinating polyneuropathy, and 23 with chronic inflammatory demyelinating polyneuropathy. All patients exhibited DML prolonged by ≥ 50%. Optimal cut-off values were calculated with receiver operating characteristic curves. RESULTS: The sensitivity and specificity of the optimal cut-off values forming the modified electrodiagnostic criteria were as follows: (a) distal compound muscle action potential duration of ≥ 8 ms (55.4% and 99.5%, respectively), (b) reduction of forearm motor conduction velocity by ≥ 30% (30.4% and 99.5%, respectively), (c) prolongation of minimum F-wave latency by ≥ 30% (58.9% and 99%, respectively), or (d) abnormal temporal dispersion of > 30% (14.1% and 100%, respectively). Using the modified electrodiagnostic criteria and the 2021 European Academy of Neurology/Peripheral Nerve Society electrodiagnostic criteria to define immune-mediated demyelination yielded sensitivities of 79.3% and 89.1% and specificities of 98.5% and 92.3%, respectively. Increased proximal conduction time and the presence of a mixed nerve-sparing pattern in the forearm did not offer additional diagnostic accuracy. DISCUSSION: The proposed electrodiagnostic criteria for the median nerve are reliable for differentiating between immune-mediated demyelination and compression-induced damage, even in patients with extremely prolonged DML.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40067139/",
-      "doi": "https://doi.org/10.1002/mus.28392"
     },
     {
       "pmid": "40095905",
@@ -7545,23 +7724,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1186/s13019-025-03340-x"
     },
     {
-      "pmid": "41018820",
-      "title": "Incidentally Detected McCleery Syndrome during Handheld Breast Ultrasound.",
-      "authors": [
-        "Aydan Arslan",
-        "Nilgün Güldoğan",
-        "Özlem Fidanci",
-        "Bahadır Balkanli"
-      ],
-      "journal": "Journal of medical ultrasound",
-      "date": "2025 Jan 18",
-      "date_sort": "2025-01-18",
-      "abstract": "BACKGROUND: The goal of our study is to identify the prevalence of McCleery syndrome and categorize its clinical manifestations in patients who obtained a diagnostic breast ultrasonography at our clinic. METHODS: Five thousand four hundred and twenty cases were reviewed in our clinic for diagnostic breast imaging between May 2021 and May 2022. Five thousand three hundred and two of the cases were female, while 118 were male. Duplex Doppler scanning was used to assess the subclavian vein and the axillary venous structures. The same radiologist performed all examinations; in cases where suspicion was warranted, a second radiologist's opinion was acquired. The diagnosis was confirmed by consensus. RESULTS: In 52 cases, McCleery syndrome was identified. Between the ages of 36 and 54 years, the average age was 47 years. In four of the patients, magnetic resonance venography supported the diagnosis. In most cases, McCleery syndrome was unilateral. In only two cases was it bilateral. The incidence of McCleery syndrome was 0.95% in our study. Pain was the most often reported symptom (53.8% of 28 cases). No symptoms were reported in 26.9% of the patients. CONCLUSION: During a breast ultrasound, radiologists should be aware of McCleery syndrome while assessing the axilla.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41018820/",
-      "doi": "https://doi.org/10.4103/jmu.jmu_46_24"
-    },
-    {
       "pmid": "39826007",
       "title": "Associations of fat, bone, and muscle indices with disease severity in patients with obstructive sleep apnea hypopnea syndrome.",
       "authors": [
@@ -7614,6 +7776,23 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39860607/",
       "doi": "https://doi.org/10.3390/jcm14020601"
+    },
+    {
+      "pmid": "41018820",
+      "title": "Incidentally Detected McCleery Syndrome during Handheld Breast Ultrasound.",
+      "authors": [
+        "Aydan Arslan",
+        "Nilgün Güldoğan",
+        "Özlem Fidanci",
+        "Bahadır Balkanli"
+      ],
+      "journal": "Journal of medical ultrasound",
+      "date": "2025 Jan 18",
+      "date_sort": "2025-01-18",
+      "abstract": "BACKGROUND: The goal of our study is to identify the prevalence of McCleery syndrome and categorize its clinical manifestations in patients who obtained a diagnostic breast ultrasonography at our clinic. METHODS: Five thousand four hundred and twenty cases were reviewed in our clinic for diagnostic breast imaging between May 2021 and May 2022. Five thousand three hundred and two of the cases were female, while 118 were male. Duplex Doppler scanning was used to assess the subclavian vein and the axillary venous structures. The same radiologist performed all examinations; in cases where suspicion was warranted, a second radiologist's opinion was acquired. The diagnosis was confirmed by consensus. RESULTS: In 52 cases, McCleery syndrome was identified. Between the ages of 36 and 54 years, the average age was 47 years. In four of the patients, magnetic resonance venography supported the diagnosis. In most cases, McCleery syndrome was unilateral. In only two cases was it bilateral. The incidence of McCleery syndrome was 0.95% in our study. Pain was the most often reported symptom (53.8% of 28 cases). No symptoms were reported in 26.9% of the patients. CONCLUSION: During a breast ultrasound, radiologists should be aware of McCleery syndrome while assessing the axilla.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41018820/",
+      "doi": "https://doi.org/10.4103/jmu.jmu_46_24"
     },
     {
       "pmid": "40083811",
@@ -7704,65 +7883,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.jhsg.2024.12.001"
     },
     {
-      "pmid": "41403868",
-      "title": "Esophageal Cancer in a Patient With Poland Syndrome.",
-      "authors": [
-        "Glen D Myatt",
-        "Kyle Finney",
-        "Vani Vijayakumar"
-      ],
-      "journal": "Ochsner journal",
-      "date": "2025 Jan",
-      "date_sort": "2025-01-01",
-      "abstract": "BACKGROUND: Poland syndrome is an uncommon congenital condition marked by the absence of major chest muscles, typically on one side. Individuals with congenital abnormalities such as Poland syndrome are at increased risk for cancer. CASE REPORT: A 53-year-old male with undiagnosed Poland syndrome initially presented with dysphagia. The patient had a 20 pack-year smoking history but had quit smoking at the time of presentation. Endoscopic ultrasound showed a large obstructing mass in the distal third of the esophagus, and computed tomography (CT) scan showed an esophageal mass and congenital absence of the left pectoralis major and pectoralis minor muscles. Positron emission tomography-CT (PET-CT) showed a hypermetabolic mass with no evidence of distant metastases. The patient was treated with radiation, chemotherapy, and distal esophagectomy. PET-CT obtained nearly a year postoperatively showed no esophageal mass but some reactive hilar and mediastinal lymph nodes. The patient is monitored annually via CT imaging for recurrent or metastatic disease. CONCLUSION: While Poland syndrome has been associated with various malignancies, to our knowledge, the occurrence of esophageal adenocarcinoma in a patient with Poland syndrome has not been previously reported.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41403868/",
-      "doi": "https://doi.org/10.31486/toj.25.0036"
-    },
-    {
-      "pmid": "40183619",
-      "title": "Combined extravasal compression of the right subclavian artery caused by stellate ganglion schwannoma and additional rudimentary cervical rib. Clinical case and literature review.",
-      "authors": [
-        "D Yu Usachev",
-        "V A Lukshin",
-        "A A Shulgina",
-        "E V Vinogradov",
-        "A S Nazarova",
-        "G A Denisova",
-        "A D Akhmedov"
-      ],
-      "journal": "Zhurnal voprosy neirokhirurgii imeni N. N. Burdenko",
-      "date": "2025 Jan",
-      "date_sort": "2025-01-01",
-      "abstract": "Unlike widespread and well-studied atherosclerosis of supra-aortic arteries, non-atherosclerotic vascular diseases are less common. Of these, one of the most unusual is extravasal compression by additional structures between scalene muscles. Close topographic and anatomical connections of scalene muscles, vertebral and subclavian arteries, brachial plexus and stellate ganglion can lead to complex syndrome including impaired blood supply to the arm, brachial plexus compression and vertebrobasilar circulatory disorders. The main treatment method for supraclavicular compression syndromes is surgery. However, differential diagnosis, indications for surgical treatment and optimal technique are still discussable due to small incidence of disease. The key factor in determining treatment strategy is the cause of compression (congenital or acquired scalene muscle hypertrophy, age-related ptosis of the shoulder girdle; neck injuries; cervical spine degeneration). One of the rarest causes of compression is rudimentary additional cervical rib («cervical rib syndrome») and vessels. Combination of these factors is a casuistic etiology. The authors present a 25-year-old patient with stellate ganglion schwannoma whose mass effect caused dislocation and compression of subclavian artery by rudimentary additional cervical rib and scalene muscle. Surgical treatment including resection of tumor, release of the artery and scalenotomy restored arterial patency and eliminated clinical symptoms.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40183619/",
-      "doi": "https://doi.org/10.17116/neiro20258902172"
-    },
-    {
-      "pmid": "41307980",
-      "title": "[Neurovascular compression syndrome of the upper thoracic outlet].",
-      "authors": [
-        "I I Tsuladze",
-        "D Yu Usachev",
-        "O N Dreval",
-        "R K Magomedov",
-        "A V Kuznetsov",
-        "D V Vakatov",
-        "Yu A Kozlova",
-        "G N Chapandze",
-        "K A Kuldashev",
-        "O V Mukhina"
-      ],
-      "journal": "Zhurnal voprosy neirokhirurgii imeni N. N. Burdenko",
-      "date": "2025 Jan",
-      "date_sort": "2025-01-01",
-      "abstract": "UNLABELLED: Neurovascular compression syndrome of the upper thoracic outlet is a collective term encompassing various entities: cervical ribs, structural variations of the first rib, costoclavicular syndrome, fibromuscular anomalies of anterior and middle scalene muscles, pectoralis minor syndrome and various pathologies of subclavian vessels. Their combination is based on the common substrate subject to compression (neurovascular bundle passing through narrow cervicoaxillary canal). OBJECTIVE: To analyze research of etiology, pathogenesis and treatment of neurovascular compression syndrome of the upper thoracic outlet. RESULTS: Cervical ribs were described by Galen. However, these ribs have been associated with symptoms of neurovascular compression only in the 18th century. In 1903, F. Bramwell identified the second possible cause of neurovascular compression (structural variations of the first rib). In 1912, T.W. Todd described narrowing of costoclavicular space. In 1920, A.A. Law described fibromuscular bands in costoclavicular space. In 1929, H.C. Naffziger and W.I. Grant pointed out the role of hypertrophy or spasm of anterior scalene muscle. In 1945, I.S. Wright described pectoralis minor muscle syndrome («hyperabduction»). The main treatment was scalenotomy. Less common option was rib or clavicle resection. Modern methods of pathogenetic treatment and less traumatic surgical approaches began to be developed only in the late 20th - early 21st centuries. All above-described entities were considered separately. The common term «thoracic outlet syndrome» does not accurately reflect the mechanism and structures subject to compression. CONCLUSION: It seems appropriate to group all forms of thoracic outlet pathology causing neurovascular compression into a single unit (neurovascular compression syndrome of the upper thoracic outlet).",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41307980/",
-      "doi": "https://doi.org/10.17116/neiro202589061106"
-    },
-    {
       "pmid": "39900072",
       "title": "Thoracic outlet syndrome secondary to a cavernous hemangioma of the first rib.",
       "authors": [
@@ -7782,22 +7902,6 @@ window.pubmedArticles = {
       "abstract": "Bone hemangiomas are slow-growing benign tumors, with rib involvement being exceptionally rare. Thoracic outlet syndrome caused by a bone neoplasm of the first rib is even more uncommon, with only a few cases documented in the literature. We present the case of a patient with a clinical diagnosis of neurogenic thoracic outlet syndrome secondary to a bone tumor of the first rib, treated using a combined approach of video-assisted thoracoscopy and posterior access for resection. To our knowledge, this is the second reported case in the literature of a young man with thoracic outlet syndrome secondary to a cavernous hemangioma of the first rib.",
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39900072/"
-    },
-    {
-      "pmid": "40966050",
-      "title": "Clinically relevant variations in the area of the ulnar nerve sulcus and their relationship to surgical approaches to the elbow.",
-      "authors": [
-        "J Kamlerová",
-        "H Zítek",
-        "V Kunc"
-      ],
-      "journal": "Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti",
-      "date": "2025 Jan",
-      "date_sort": "2025-01-01",
-      "abstract": "Clinically relevant variations in the area of the groove for the ulnar nerve include accessory muscles, accessory bones, and fibrous structures. Accessory muscles involve the epitrochleoanconeus muscle, chondroepitrochlearis muscle, and high origin of the pronator teres muscle. The nerve can also be compressed by the medial head of the triceps brachii muscle. Fibrous structures are found proximally, distally to the cubital tunnel, or directly at the location of the cubital tunnel and can cause compression of the ulnar nerve. Structures located proximally to the cubital tunnel include the medial intermuscular septum of the arm and Struthers' arcade. The roof of the cubital tunnel is formed by Osborne's ligament, which can cause compression of the ulnar nerve. Its absence is a predisposing factor for nerve dislocation. Among the bony structures, the clinical significance lies in the variability of the depth of the groove for the ulnar nerve. A shallow groove is a predisposing factor for compression of the ulnar nerve, especially during elbow flexion, which can lead to its subluxation or dislocation. The ulnar nerve itself also shows considerable variability. The ulnar nerve gives off branches inner-vating the joint capsule and motor branches for the both heads of the flexor carpi ulnaris muscle and a part of the flexor digitorum profundus muscle. Articular branches can hinder sufficient mobilization of the nerve during transposition, which can be over-come by intraneural dissection. During transposition, it is important to protect the motor branches to prevent paresis of the innervated muscles. The variability of anatomical structures in the groove for the ulnar nerve is cru-cial for clinical practice, as it can complicate surgical approaches to the elbow, limit ulnar nerve transposition, or contribute to the development of cubital tunnel syndrome.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40966050/",
-      "doi": "https://doi.org/10.48095/ccrvch2025332"
     },
     {
       "pmid": "40421399",
@@ -7827,23 +7931,63 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.18502/ijhoscr.v19i1.17830"
     },
     {
-      "pmid": "40864538",
-      "title": "[Neurovascular compression syndrome in the upper thoracic aperture region: diagnosis and surgical treatment].",
+      "pmid": "41403868",
+      "title": "Esophageal Cancer in a Patient With Poland Syndrome.",
+      "authors": [
+        "Glen D Myatt",
+        "Kyle Finney",
+        "Vani Vijayakumar"
+      ],
+      "journal": "Ochsner journal",
+      "date": "2025 Jan",
+      "date_sort": "2025-01-01",
+      "abstract": "BACKGROUND: Poland syndrome is an uncommon congenital condition marked by the absence of major chest muscles, typically on one side. Individuals with congenital abnormalities such as Poland syndrome are at increased risk for cancer. CASE REPORT: A 53-year-old male with undiagnosed Poland syndrome initially presented with dysphagia. The patient had a 20 pack-year smoking history but had quit smoking at the time of presentation. Endoscopic ultrasound showed a large obstructing mass in the distal third of the esophagus, and computed tomography (CT) scan showed an esophageal mass and congenital absence of the left pectoralis major and pectoralis minor muscles. Positron emission tomography-CT (PET-CT) showed a hypermetabolic mass with no evidence of distant metastases. The patient was treated with radiation, chemotherapy, and distal esophagectomy. PET-CT obtained nearly a year postoperatively showed no esophageal mass but some reactive hilar and mediastinal lymph nodes. The patient is monitored annually via CT imaging for recurrent or metastatic disease. CONCLUSION: While Poland syndrome has been associated with various malignancies, to our knowledge, the occurrence of esophageal adenocarcinoma in a patient with Poland syndrome has not been previously reported.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41403868/",
+      "doi": "https://doi.org/10.31486/toj.25.0036"
+    },
+    {
+      "pmid": "41307980",
+      "title": "[Neurovascular compression syndrome of the upper thoracic outlet].",
       "authors": [
         "I I Tsuladze",
+        "D Yu Usachev",
         "O N Dreval",
         "R K Magomedov",
-        "D Yu Usachev",
+        "A V Kuznetsov",
         "D V Vakatov",
-        "Yu V Sidorova"
+        "Yu A Kozlova",
+        "G N Chapandze",
+        "K A Kuldashev",
+        "O V Mukhina"
       ],
       "journal": "Zhurnal voprosy neirokhirurgii imeni N. N. Burdenko",
       "date": "2025 Jan",
       "date_sort": "2025-01-01",
-      "abstract": "UNLABELLED: Neurovascular compression syndrome (NVCS) in the region of the upper thoracic aperture (UTA) occurs due to significant compression of the vascular-nervous bundle (VNB) in narrow anatomical spaces, which are represented by an interscalene space, costoclavicular space and area under the pectoralis minor tendon. Based on the data of traditional clinical and instrumental research methods, it is not always possible to accurately determine the nature and level of damage to the vascular-nervous bundle (VNB), that is often caused by variability of anatomical organization of the peripheral nervous system. OBJECTIVE: To identify and describe the specific clinical features of NVCS in the region of UTA and propose an informative instrumental method of diagnosis for development of the optimal surgical treatment algorithm. MATERIAL AND METHODS: The study included 130 patients with signs of compression of vascular-nervous structures in the region of UTA: 83 (63.8%) women and 47 (36.2%) men. Age of patients ranged from 18 to 75 years (mean age was 44.59±12.48 years). The study algorithm included evaluation of clinical and instrumental research methods. All patients underwent MSCT angiography of UTA structures for determination of the surgical treatment tactics. A total of 110 patients were operated, and 121 surgical interventions were performed using three types of surgical access. RESULTS: The main neurological symptom was a pronounced pain syndrome, which covered the entire shoulder girdle, cervico-occipital region with distribution along the anterior surface of the chest and interscapular region with radiation to the upper limb. Pain syndrome had a diffuse and constant nature, changing the intensity depending on the position of the body and physical loads. Specific trigger points were also identified. Clinical signs of circulatory disorders have been observed in the area of subclavian artery (n=54), subclavian vein (n=31) and vertebral artery (n=43). In 90 patients with MSCT angiography, 110 X-ray macro features of compression (bone, muscular, fibrous and vascular abnormalities) were identified. CONCLUSION: Evaluation of specific clinical symptoms of VNB compression and use of data from MSCT angiography of structures of UTA and BCA allow to determine the level and nature of damage to the vascular-nervous complex and choose the optimal surgical treatment method.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40864538/",
-      "doi": "https://doi.org/10.17116/neiro20258904177"
+      "abstract": "UNLABELLED: Neurovascular compression syndrome of the upper thoracic outlet is a collective term encompassing various entities: cervical ribs, structural variations of the first rib, costoclavicular syndrome, fibromuscular anomalies of anterior and middle scalene muscles, pectoralis minor syndrome and various pathologies of subclavian vessels. Their combination is based on the common substrate subject to compression (neurovascular bundle passing through narrow cervicoaxillary canal). OBJECTIVE: To analyze research of etiology, pathogenesis and treatment of neurovascular compression syndrome of the upper thoracic outlet. RESULTS: Cervical ribs were described by Galen. However, these ribs have been associated with symptoms of neurovascular compression only in the 18th century. In 1903, F. Bramwell identified the second possible cause of neurovascular compression (structural variations of the first rib). In 1912, T.W. Todd described narrowing of costoclavicular space. In 1920, A.A. Law described fibromuscular bands in costoclavicular space. In 1929, H.C. Naffziger and W.I. Grant pointed out the role of hypertrophy or spasm of anterior scalene muscle. In 1945, I.S. Wright described pectoralis minor muscle syndrome («hyperabduction»). The main treatment was scalenotomy. Less common option was rib or clavicle resection. Modern methods of pathogenetic treatment and less traumatic surgical approaches began to be developed only in the late 20th - early 21st centuries. All above-described entities were considered separately. The common term «thoracic outlet syndrome» does not accurately reflect the mechanism and structures subject to compression. CONCLUSION: It seems appropriate to group all forms of thoracic outlet pathology causing neurovascular compression into a single unit (neurovascular compression syndrome of the upper thoracic outlet).",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41307980/",
+      "doi": "https://doi.org/10.17116/neiro202589061106"
+    },
+    {
+      "pmid": "40183619",
+      "title": "Combined extravasal compression of the right subclavian artery caused by stellate ganglion schwannoma and additional rudimentary cervical rib. Clinical case and literature review.",
+      "authors": [
+        "D Yu Usachev",
+        "V A Lukshin",
+        "A A Shulgina",
+        "E V Vinogradov",
+        "A S Nazarova",
+        "G A Denisova",
+        "A D Akhmedov"
+      ],
+      "journal": "Zhurnal voprosy neirokhirurgii imeni N. N. Burdenko",
+      "date": "2025 Jan",
+      "date_sort": "2025-01-01",
+      "abstract": "Unlike widespread and well-studied atherosclerosis of supra-aortic arteries, non-atherosclerotic vascular diseases are less common. Of these, one of the most unusual is extravasal compression by additional structures between scalene muscles. Close topographic and anatomical connections of scalene muscles, vertebral and subclavian arteries, brachial plexus and stellate ganglion can lead to complex syndrome including impaired blood supply to the arm, brachial plexus compression and vertebrobasilar circulatory disorders. The main treatment method for supraclavicular compression syndromes is surgery. However, differential diagnosis, indications for surgical treatment and optimal technique are still discussable due to small incidence of disease. The key factor in determining treatment strategy is the cause of compression (congenital or acquired scalene muscle hypertrophy, age-related ptosis of the shoulder girdle; neck injuries; cervical spine degeneration). One of the rarest causes of compression is rudimentary additional cervical rib («cervical rib syndrome») and vessels. Combination of these factors is a casuistic etiology. The authors present a 25-year-old patient with stellate ganglion schwannoma whose mass effect caused dislocation and compression of subclavian artery by rudimentary additional cervical rib and scalene muscle. Surgical treatment including resection of tumor, release of the artery and scalenotomy restored arterial patency and eliminated clinical symptoms.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40183619/",
+      "doi": "https://doi.org/10.17116/neiro20258902172"
     },
     {
       "pmid": "40577502",
@@ -7867,6 +8011,41 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.5137/1019-5149.JTN.46720-24.2"
     },
     {
+      "pmid": "40864538",
+      "title": "[Neurovascular compression syndrome in the upper thoracic aperture region: diagnosis and surgical treatment].",
+      "authors": [
+        "I I Tsuladze",
+        "O N Dreval",
+        "R K Magomedov",
+        "D Yu Usachev",
+        "D V Vakatov",
+        "Yu V Sidorova"
+      ],
+      "journal": "Zhurnal voprosy neirokhirurgii imeni N. N. Burdenko",
+      "date": "2025 Jan",
+      "date_sort": "2025-01-01",
+      "abstract": "UNLABELLED: Neurovascular compression syndrome (NVCS) in the region of the upper thoracic aperture (UTA) occurs due to significant compression of the vascular-nervous bundle (VNB) in narrow anatomical spaces, which are represented by an interscalene space, costoclavicular space and area under the pectoralis minor tendon. Based on the data of traditional clinical and instrumental research methods, it is not always possible to accurately determine the nature and level of damage to the vascular-nervous bundle (VNB), that is often caused by variability of anatomical organization of the peripheral nervous system. OBJECTIVE: To identify and describe the specific clinical features of NVCS in the region of UTA and propose an informative instrumental method of diagnosis for development of the optimal surgical treatment algorithm. MATERIAL AND METHODS: The study included 130 patients with signs of compression of vascular-nervous structures in the region of UTA: 83 (63.8%) women and 47 (36.2%) men. Age of patients ranged from 18 to 75 years (mean age was 44.59±12.48 years). The study algorithm included evaluation of clinical and instrumental research methods. All patients underwent MSCT angiography of UTA structures for determination of the surgical treatment tactics. A total of 110 patients were operated, and 121 surgical interventions were performed using three types of surgical access. RESULTS: The main neurological symptom was a pronounced pain syndrome, which covered the entire shoulder girdle, cervico-occipital region with distribution along the anterior surface of the chest and interscapular region with radiation to the upper limb. Pain syndrome had a diffuse and constant nature, changing the intensity depending on the position of the body and physical loads. Specific trigger points were also identified. Clinical signs of circulatory disorders have been observed in the area of subclavian artery (n=54), subclavian vein (n=31) and vertebral artery (n=43). In 90 patients with MSCT angiography, 110 X-ray macro features of compression (bone, muscular, fibrous and vascular abnormalities) were identified. CONCLUSION: Evaluation of specific clinical symptoms of VNB compression and use of data from MSCT angiography of structures of UTA and BCA allow to determine the level and nature of damage to the vascular-nervous complex and choose the optimal surgical treatment method.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40864538/",
+      "doi": "https://doi.org/10.17116/neiro20258904177"
+    },
+    {
+      "pmid": "40966050",
+      "title": "Clinically relevant variations in the area of the ulnar nerve sulcus and their relationship to surgical approaches to the elbow.",
+      "authors": [
+        "J Kamlerová",
+        "H Zítek",
+        "V Kunc"
+      ],
+      "journal": "Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti",
+      "date": "2025 Jan",
+      "date_sort": "2025-01-01",
+      "abstract": "Clinically relevant variations in the area of the groove for the ulnar nerve include accessory muscles, accessory bones, and fibrous structures. Accessory muscles involve the epitrochleoanconeus muscle, chondroepitrochlearis muscle, and high origin of the pronator teres muscle. The nerve can also be compressed by the medial head of the triceps brachii muscle. Fibrous structures are found proximally, distally to the cubital tunnel, or directly at the location of the cubital tunnel and can cause compression of the ulnar nerve. Structures located proximally to the cubital tunnel include the medial intermuscular septum of the arm and Struthers' arcade. The roof of the cubital tunnel is formed by Osborne's ligament, which can cause compression of the ulnar nerve. Its absence is a predisposing factor for nerve dislocation. Among the bony structures, the clinical significance lies in the variability of the depth of the groove for the ulnar nerve. A shallow groove is a predisposing factor for compression of the ulnar nerve, especially during elbow flexion, which can lead to its subluxation or dislocation. The ulnar nerve itself also shows considerable variability. The ulnar nerve gives off branches inner-vating the joint capsule and motor branches for the both heads of the flexor carpi ulnaris muscle and a part of the flexor digitorum profundus muscle. Articular branches can hinder sufficient mobilization of the nerve during transposition, which can be over-come by intraneural dissection. During transposition, it is important to protect the motor branches to prevent paresis of the innervated muscles. The variability of anatomical structures in the groove for the ulnar nerve is cru-cial for clinical practice, as it can complicate surgical approaches to the elbow, limit ulnar nerve transposition, or contribute to the development of cubital tunnel syndrome.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40966050/",
+      "doi": "https://doi.org/10.48095/ccrvch2025332"
+    },
+    {
       "pmid": "39818015",
       "title": "Reconstructive techniques for chest and breast deformities in Poland syndrome: An up-to-date systematic review.",
       "authors": [
@@ -7885,25 +8064,6 @@ window.pubmedArticles = {
       "article_type": "Systematic Review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39818015/",
       "doi": "https://doi.org/10.1016/j.bjps.2024.12.008"
-    },
-    {
-      "pmid": "39733780",
-      "title": "Inpatient pediatric clinical consultations to vascular surgery within a children's hospital.",
-      "authors": [
-        "Casey Reid",
-        "Dakory Lee",
-        "Kathryn Pillai",
-        "Michael Zhang",
-        "Ghaleb Darwazeh",
-        "Ahmed M Abou-Zamzam"
-      ],
-      "journal": "Journal of vascular surgery",
-      "date": "2024 Dec 27",
-      "date_sort": "2024-12-27",
-      "abstract": "OBJECTIVE: Acute pediatric vascular issues are infrequent and result in a diverse, unpredictable experience for vascular surgeons and trainees. We reviewed the indications for consult and resulting interventions provided by the Vascular Surgery (VS) service at a freestanding Children's Hospital (CH) adjacent to a university hospital. METHODS: Consults to VS at our CH were reviewed over a 4.5-year period. The acuity of the patient, nature of the disease (arterial, venous, and other), and etiology were documented. Treatments resulting from consultation (medical therapy, observation, or intervention - open/endovascular), and patient outcomes were documented. RESULTS: One hundred consults to VS occurred. Average patient age was 8.5 years (range, 1 day to 18 years). Ninety consults were for acute conditions. Pathology included arterial (n = 64), venous (n = 20), and other (n = 16). Primary etiologies were iatrogenic injury (n = 40) and trauma (n = 31). Nearly two-thirds of patients were in the intensive care unit (n = 66), and one-third of intensive care unit consults were for children <1 year old. Medical management alone was utilized in 46 cases: 65% receiving anticoagulation, 13% ASA, 9% blood pressure control, 4% antibiotics, and 9% other. In 37 cases, no interventions for the vascular query were needed. Overall, 17 consults resulted in 19 surgical interventions (5 bypass/interposition/patch, 4 primary vascular repairs, 3 fasciotomies, 2 angiograms, 2 embolectomies, 1 amputation, 1 thoracic endograft, 1 first rib resection). The one early graft failure required revision. No operative interventions were performed in children <3 years old. Of 17 deaths, none were due to vascular injury. CONCLUSIONS: Consults to VS in a CH are infrequent and encompass a wide breadth of vascular disease. In contrast to the adult population, medical therapies are frequently utilized, whereas a minority undergo open or endovascular interventions. At 20 consults per year, a typical trainee may be involved in 40 to 60 pediatric cases during their residency. Exposure to the pediatric population is a small but important niche in vascular education and practice.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/39733780/",
-      "doi": "https://doi.org/10.1016/j.jvs.2024.12.123"
     },
     {
       "pmid": "39729194",
@@ -7925,6 +8085,25 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39729194/",
       "doi": "https://doi.org/10.1007/s12306-024-00877-3"
+    },
+    {
+      "pmid": "39733780",
+      "title": "Inpatient pediatric clinical consultations to vascular surgery within a children's hospital.",
+      "authors": [
+        "Casey Reid",
+        "Dakory Lee",
+        "Kathryn Pillai",
+        "Michael Zhang",
+        "Ghaleb Darwazeh",
+        "Ahmed M Abou-Zamzam"
+      ],
+      "journal": "Journal of vascular surgery",
+      "date": "2024 Dec 27",
+      "date_sort": "2024-12-27",
+      "abstract": "OBJECTIVE: Acute pediatric vascular issues are infrequent and result in a diverse, unpredictable experience for vascular surgeons and trainees. We reviewed the indications for consult and resulting interventions provided by the Vascular Surgery (VS) service at a freestanding Children's Hospital (CH) adjacent to a university hospital. METHODS: Consults to VS at our CH were reviewed over a 4.5-year period. The acuity of the patient, nature of the disease (arterial, venous, and other), and etiology were documented. Treatments resulting from consultation (medical therapy, observation, or intervention - open/endovascular), and patient outcomes were documented. RESULTS: One hundred consults to VS occurred. Average patient age was 8.5 years (range, 1 day to 18 years). Ninety consults were for acute conditions. Pathology included arterial (n = 64), venous (n = 20), and other (n = 16). Primary etiologies were iatrogenic injury (n = 40) and trauma (n = 31). Nearly two-thirds of patients were in the intensive care unit (n = 66), and one-third of intensive care unit consults were for children <1 year old. Medical management alone was utilized in 46 cases: 65% receiving anticoagulation, 13% ASA, 9% blood pressure control, 4% antibiotics, and 9% other. In 37 cases, no interventions for the vascular query were needed. Overall, 17 consults resulted in 19 surgical interventions (5 bypass/interposition/patch, 4 primary vascular repairs, 3 fasciotomies, 2 angiograms, 2 embolectomies, 1 amputation, 1 thoracic endograft, 1 first rib resection). The one early graft failure required revision. No operative interventions were performed in children <3 years old. Of 17 deaths, none were due to vascular injury. CONCLUSIONS: Consults to VS in a CH are infrequent and encompass a wide breadth of vascular disease. In contrast to the adult population, medical therapies are frequently utilized, whereas a minority undergo open or endovascular interventions. At 20 consults per year, a typical trainee may be involved in 40 to 60 pediatric cases during their residency. Exposure to the pediatric population is a small but important niche in vascular education and practice.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39733780/",
+      "doi": "https://doi.org/10.1016/j.jvs.2024.12.123"
     },
     {
       "pmid": "39637082",
@@ -8327,6 +8506,20 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1097/MS9.0000000000002528"
     },
     {
+      "pmid": "39155676",
+      "title": "Evaluation of the Dysfunctional Scapula.",
+      "authors": [
+        "Joaquin Sanchez-Sotelo"
+      ],
+      "journal": "Techniques in hand & upper extremity surgery",
+      "date": "2024 Sep 1",
+      "date_sort": "2024-09-01",
+      "abstract": "Periscapular pain and dysfunction are relatively common complaints in the practice of upper extremity surgeons. However, evaluation of the dysfunctional scapula is intimidating for most. Physical examination of the periscapular muscles is very rich, and a systematic approach provides the opportunity to establish a diagnosis for most patients. Conditions underlying scapular dysfunction include trapezius palsy, serratus palsy, brachial plexus injuries, muscular dystrophy, snapping scapula, pectoralis minor syndrome, congenital undescended scapula, and functional scapular dyskinesis, among others. Patients should be examined with their torso uncovered and assessed from the front and back. Inspection, evaluation of motion, and strength testing may be followed by certain examination maneuvers specific for each condition. The scapular assistance test may help predict the outcome of treatment for certain conditions. Plain radiographs oftentimes need to be complemented with magnetic resonance of the chest to capture periscapular muscles as well as an electromyogram with nerve conduction studies. Computed tomography is particularly helpful for skeletal abnormalities. Ultrasound is used to assess certain peripheral nerve injuries and to guide diagnostic and therapeutic injections. A focused evaluation of the scapula followed by a more specific and directed approach for each condition suspected will allow upper extremity surgeons to approach the evaluation of the dysfunctional scapula with much more confidence.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39155676/",
+      "doi": "https://doi.org/10.1097/BTH.0000000000000484"
+    },
+    {
       "pmid": "39248399",
       "title": "Thoracic Outlet Syndrome.",
       "authors": [
@@ -8357,20 +8550,6 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39225063/",
       "doi": "https://doi.org/10.1002/micr.31233"
-    },
-    {
-      "pmid": "39155676",
-      "title": "Evaluation of the Dysfunctional Scapula.",
-      "authors": [
-        "Joaquin Sanchez-Sotelo"
-      ],
-      "journal": "Techniques in hand & upper extremity surgery",
-      "date": "2024 Sep 1",
-      "date_sort": "2024-09-01",
-      "abstract": "Periscapular pain and dysfunction are relatively common complaints in the practice of upper extremity surgeons. However, evaluation of the dysfunctional scapula is intimidating for most. Physical examination of the periscapular muscles is very rich, and a systematic approach provides the opportunity to establish a diagnosis for most patients. Conditions underlying scapular dysfunction include trapezius palsy, serratus palsy, brachial plexus injuries, muscular dystrophy, snapping scapula, pectoralis minor syndrome, congenital undescended scapula, and functional scapular dyskinesis, among others. Patients should be examined with their torso uncovered and assessed from the front and back. Inspection, evaluation of motion, and strength testing may be followed by certain examination maneuvers specific for each condition. The scapular assistance test may help predict the outcome of treatment for certain conditions. Plain radiographs oftentimes need to be complemented with magnetic resonance of the chest to capture periscapular muscles as well as an electromyogram with nerve conduction studies. Computed tomography is particularly helpful for skeletal abnormalities. Ultrasound is used to assess certain peripheral nerve injuries and to guide diagnostic and therapeutic injections. A focused evaluation of the scapula followed by a more specific and directed approach for each condition suspected will allow upper extremity surgeons to approach the evaluation of the dysfunctional scapula with much more confidence.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/39155676/",
-      "doi": "https://doi.org/10.1097/BTH.0000000000000484"
     },
     {
       "pmid": "39440096",
@@ -8858,21 +9037,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1002/rcr2.1358"
     },
     {
-      "pmid": "38644173",
-      "title": "[Video-assisted Thoracoscopic Surgery for Chest Trauma].",
-      "authors": [
-        "Osamu Kakazu",
-        "Morio Ohta",
-        "Tetsuo Touyama"
-      ],
-      "journal": "Kyobu geka. The Japanese journal of thoracic surgery",
-      "date": "2024 Apr",
-      "date_sort": "2024-04-01",
-      "abstract": "Video-assisted thoracoscopic surgery (VATS) is now commonly used in emergency surgery to confirm the site of injury and observe the thoracic cavity, especially in cases of chest trauma with stable vital signs. VATS was used in all 33 chest trauma surgeries performed at our department from October 2009 to July 2023. The common injury mechanisms were traffic trauma and falls, but there were also cases of trauma from a bullhorn, heavy machinery and farm equipment, and penetrating injury. The common surgical procedures were treatment of rib fractures and pulmonary suture or partial lung resection, followed by treatment of diaphragmatic injuries. Unusual surgical procedures included extrapleural hematoma drainage, pericardial drainage, hemostasis of intrathoracic bleeding from thoracic vertebral fracture, and lobectomy for airway bleeding. Here, we report our surgical policies and techniques for chest trauma. First, the thoracic cavity should be observed thoracoscopically to determine the site of injury. The key to repair is placement of a small thoracotomy directly above the rib fracture site, where dislocation is largest, followed by suture repair of the lung and diaphragm by combining direct and thoracoscopic views.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/38644173/"
-    },
-    {
       "pmid": "38680226",
       "title": "The World's First Implantation of a Personalized Microporous Titanium Sternum with Motile Costal Clip Connections: A Case Report.",
       "authors": [
@@ -8894,6 +9058,21 @@ window.pubmedArticles = {
       "article_type": "Case Report",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38680226/",
       "doi": "https://doi.org/10.30476/ijms.2023.97060.2873"
+    },
+    {
+      "pmid": "38644173",
+      "title": "[Video-assisted Thoracoscopic Surgery for Chest Trauma].",
+      "authors": [
+        "Osamu Kakazu",
+        "Morio Ohta",
+        "Tetsuo Touyama"
+      ],
+      "journal": "Kyobu geka. The Japanese journal of thoracic surgery",
+      "date": "2024 Apr",
+      "date_sort": "2024-04-01",
+      "abstract": "Video-assisted thoracoscopic surgery (VATS) is now commonly used in emergency surgery to confirm the site of injury and observe the thoracic cavity, especially in cases of chest trauma with stable vital signs. VATS was used in all 33 chest trauma surgeries performed at our department from October 2009 to July 2023. The common injury mechanisms were traffic trauma and falls, but there were also cases of trauma from a bullhorn, heavy machinery and farm equipment, and penetrating injury. The common surgical procedures were treatment of rib fractures and pulmonary suture or partial lung resection, followed by treatment of diaphragmatic injuries. Unusual surgical procedures included extrapleural hematoma drainage, pericardial drainage, hemostasis of intrathoracic bleeding from thoracic vertebral fracture, and lobectomy for airway bleeding. Here, we report our surgical policies and techniques for chest trauma. First, the thoracic cavity should be observed thoracoscopically to determine the site of injury. The key to repair is placement of a small thoracotomy directly above the rib fracture site, where dislocation is largest, followed by suture repair of the lung and diaphragm by combining direct and thoracoscopic views.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38644173/"
     },
     {
       "pmid": "38529885",
@@ -9126,21 +9305,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.jhsa.2023.12.013"
     },
     {
-      "pmid": "38704182",
-      "title": "Diagnosis and management of thoracic outlet syndrome in athletes.",
-      "authors": [
-        "Andrea T Fisher",
-        "Jason T Lee"
-      ],
-      "journal": "Seminars in vascular surgery",
-      "date": "2024 Feb 1",
-      "date_sort": "2024-02-01",
-      "abstract": "The physical demands of sports can place patients at elevated risk of use-related pathologies, including thoracic outlet syndrome (TOS). Overhead athletes in particular (eg, baseball and football players, swimmers, divers, and weightlifters) often subject their subclavian vessels and brachial plexuses to repetitive trauma, resulting in venous effort thrombosis, arterial occlusions, brachial plexopathy, and more. This patient population is at higher risk for Paget-Schroetter syndrome, or effort thrombosis, although neurogenic TOS (nTOS) is still the predominant form of the disease among all groups. First-rib resection is almost always recommended for vascular TOS in a young, active population, although a surgical benefit for patients with nTOS is less clear. Practitioners specializing in upper extremity disorders should take care to differentiate TOS from other repetitive use-related disorders, including shoulder orthopedic injuries and nerve entrapments at other areas of the neck and arm, as TOS is usually a diagnosis of exclusion. For nTOS, physical therapy is a cornerstone of diagnosis, along with response to injections. Most patients first undergo some period of nonoperative management with intense physical therapy and training before proceeding with rib resection. It is particularly essential for ensuring that athletes can return to their baselines of flexibility, strength, and stamina in the upper extremity. Botulinum toxin and lidocaine injections in the anterior scalene muscle might predict which patients will likely benefit from first-rib resection. Athletes are usually satisfied with their decisions to undergo first-rib resection, although the risk of rare but potentially career- or life-threatening complications, such as brachial plexus injury or subclavian vessel injury, must be considered. Frequently, they are able to return to the same or a higher level of play after full recovery.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/38704182/",
-      "doi": "https://doi.org/10.1053/j.semvascsurg.2024.01.007"
-    },
-    {
       "pmid": "38549833",
       "title": "Efficacy of trigger point injection therapy in noncardiac chest pain: A randomized controlled trial.",
       "authors": [
@@ -9154,6 +9318,21 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38549833/",
       "doi": "https://doi.org/10.5606/tftrd.2024.12716"
+    },
+    {
+      "pmid": "38704182",
+      "title": "Diagnosis and management of thoracic outlet syndrome in athletes.",
+      "authors": [
+        "Andrea T Fisher",
+        "Jason T Lee"
+      ],
+      "journal": "Seminars in vascular surgery",
+      "date": "2024 Feb 1",
+      "date_sort": "2024-02-01",
+      "abstract": "The physical demands of sports can place patients at elevated risk of use-related pathologies, including thoracic outlet syndrome (TOS). Overhead athletes in particular (eg, baseball and football players, swimmers, divers, and weightlifters) often subject their subclavian vessels and brachial plexuses to repetitive trauma, resulting in venous effort thrombosis, arterial occlusions, brachial plexopathy, and more. This patient population is at higher risk for Paget-Schroetter syndrome, or effort thrombosis, although neurogenic TOS (nTOS) is still the predominant form of the disease among all groups. First-rib resection is almost always recommended for vascular TOS in a young, active population, although a surgical benefit for patients with nTOS is less clear. Practitioners specializing in upper extremity disorders should take care to differentiate TOS from other repetitive use-related disorders, including shoulder orthopedic injuries and nerve entrapments at other areas of the neck and arm, as TOS is usually a diagnosis of exclusion. For nTOS, physical therapy is a cornerstone of diagnosis, along with response to injections. Most patients first undergo some period of nonoperative management with intense physical therapy and training before proceeding with rib resection. It is particularly essential for ensuring that athletes can return to their baselines of flexibility, strength, and stamina in the upper extremity. Botulinum toxin and lidocaine injections in the anterior scalene muscle might predict which patients will likely benefit from first-rib resection. Athletes are usually satisfied with their decisions to undergo first-rib resection, although the risk of rare but potentially career- or life-threatening complications, such as brachial plexus injury or subclavian vessel injury, must be considered. Frequently, they are able to return to the same or a higher level of play after full recovery.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38704182/",
+      "doi": "https://doi.org/10.1053/j.semvascsurg.2024.01.007"
     },
     {
       "pmid": "38704187",
@@ -9306,6 +9485,44 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1093/ejcts/ezae019"
     },
     {
+      "pmid": "38090927",
+      "title": "The Scapula: The Greater Masquerader of  Shoulder Pathologies.",
+      "authors": [
+        "Eric R Wagner",
+        "Zaamin B Hussain",
+        "Anthony L Karzon",
+        "Jon J P Warner",
+        "Bassem T Elhassan",
+        "Joaquin Sanchez-Sotelo"
+      ],
+      "journal": "Instructional course lectures",
+      "date": "2024 Jan",
+      "date_sort": "2024-01-01",
+      "abstract": "A comprehensive review of scapular pathologies and their effect on shoulder function is necessary to determine the best treatment options. The coordinated motion between the scapulothoracic and glenohumeral joints is essential for shoulder motion and depends on the balanced activity of the periscapular muscles. Disruption in these muscles can cause abnormal scapular motion and compensatory glenohumeral movements, leading to misdiagnosis or delayed diagnosis. Scapular pathologies can arise from muscle overactivity or underactivity/paralysis, resulting in a range of scapulothoracic abnormal motion (STAM). STAM can lead to various glenohumeral pathologies, including instability, impingement, or nerve compression. It is important to highlight the critical periscapular muscles involved in scapulohumeral rhythm (such as the upper, middle, and lower trapezius; rhomboid major and minor; serratus anterior; levator scapulae; and pectoralis minor). A discussion of the different etiologies of STAM should include examples of muscle dysfunction, such as overactivity of the pectoralis minor, underactivity or paralysis of the serratus anterior or trapezius muscles, and dyskinesis resulting from compensatory mechanisms in patients with recurrent glenohumeral instability due to Ehlers-Danlos syndrome. The evaluation and workup of STAM has shown that patients typically present with radiating shoulder pain, especially in the posterior aspect of the shoulder and scapula, and limitations in active shoulder overhead motion associated with glenohumeral pain, instability, or rotator cuff pathologies.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38090927/"
+    },
+    {
+      "pmid": "38470440",
+      "title": "Gorlin-Goltz Syndrome - A Rare Case Entity in Young Child.",
+      "authors": [
+        "Shovita Mondal",
+        "Nikil Kumar Jain",
+        "Abhishek Dutta",
+        "Nishant",
+        "Abhijit Dutta",
+        "Moushumi Shil",
+        "Suman Sen"
+      ],
+      "journal": "Prague medical report",
+      "date": "2024 Jan",
+      "date_sort": "2024-01-01",
+      "abstract": "Gorlin-Goltz syndrome (GGS) is an infrequent multisystemic disease with an autosomal dominant trait, which depicted presence of numerous basal cell carcinoma in conjunction with multiorgan abnormalities. This syndrome may be diagnosed early by a dentist by routine radiographic exams in the first decade of life, since the keratocystic odontogenic tumour are usually one of the first manifestations of the syndrome. This article includes a case report of the GGS with regard to its history, incidence, etiology, features, investigations, diagnostic criteria, keratocystic odontogenic tumour and treatment modalities.",
+      "article_type": "Case Report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38470440/",
+      "doi": "https://doi.org/10.14712/23362936.2024.7"
+    },
+    {
       "pmid": "38090928",
       "title": "Scapular Dyskinesia: How to Differentiate  Between Etiologies.",
       "authors": [
@@ -9360,42 +9577,20 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.17116/hirurgia202408141"
     },
     {
-      "pmid": "38470440",
-      "title": "Gorlin-Goltz Syndrome - A Rare Case Entity in Young Child.",
+      "pmid": "38111495",
+      "title": "A case series of first rib resection patients assessed with a novel MRI protocol for neurogenic thoracic outlet syndrome.",
       "authors": [
-        "Shovita Mondal",
-        "Nikil Kumar Jain",
-        "Abhishek Dutta",
-        "Nishant",
-        "Abhijit Dutta",
-        "Moushumi Shil",
-        "Suman Sen"
+        "Phillip J Whiley",
+        "Rohit Tamhane",
+        "David T A Hardman"
       ],
-      "journal": "Prague medical report",
-      "date": "2024 Jan",
-      "date_sort": "2024-01-01",
-      "abstract": "Gorlin-Goltz syndrome (GGS) is an infrequent multisystemic disease with an autosomal dominant trait, which depicted presence of numerous basal cell carcinoma in conjunction with multiorgan abnormalities. This syndrome may be diagnosed early by a dentist by routine radiographic exams in the first decade of life, since the keratocystic odontogenic tumour are usually one of the first manifestations of the syndrome. This article includes a case report of the GGS with regard to its history, incidence, etiology, features, investigations, diagnostic criteria, keratocystic odontogenic tumour and treatment modalities.",
+      "journal": "Journal of surgical case reports",
+      "date": "2023 Dec 16",
+      "date_sort": "2023-12-16",
+      "abstract": "Selecting patients who will benefit from first rib resection for neurogenic thoracic outlet syndrome (nTOS) is made difficult by the variety of overlap symptoms with other musculoskeletal, neurogenic and psychological disease. A single diagnostic test is not available, and the diagnosis is typically made based on clinical findings and history. This case series assessed the utility of magnetic resonance imaging (MRI), with the patient's arm placed in a symptom provoking position above the head, as a component of diagnosis nTOS and selection of patients to offer surgery. Outcomes from first rib resection were assessed using the guidelines of The Society for Vascular Surgery for Thoracic Outlet Syndrome. The cases demonstrate that the loss of perineural fat signal on MRI of the brachial plexus with the arm in the provocative position is a useful tool for assessing patients who would benefit from first rib resection for nTOS.",
       "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/38470440/",
-      "doi": "https://doi.org/10.14712/23362936.2024.7"
-    },
-    {
-      "pmid": "38090927",
-      "title": "The Scapula: The Greater Masquerader of  Shoulder Pathologies.",
-      "authors": [
-        "Eric R Wagner",
-        "Zaamin B Hussain",
-        "Anthony L Karzon",
-        "Jon J P Warner",
-        "Bassem T Elhassan",
-        "Joaquin Sanchez-Sotelo"
-      ],
-      "journal": "Instructional course lectures",
-      "date": "2024 Jan",
-      "date_sort": "2024-01-01",
-      "abstract": "A comprehensive review of scapular pathologies and their effect on shoulder function is necessary to determine the best treatment options. The coordinated motion between the scapulothoracic and glenohumeral joints is essential for shoulder motion and depends on the balanced activity of the periscapular muscles. Disruption in these muscles can cause abnormal scapular motion and compensatory glenohumeral movements, leading to misdiagnosis or delayed diagnosis. Scapular pathologies can arise from muscle overactivity or underactivity/paralysis, resulting in a range of scapulothoracic abnormal motion (STAM). STAM can lead to various glenohumeral pathologies, including instability, impingement, or nerve compression. It is important to highlight the critical periscapular muscles involved in scapulohumeral rhythm (such as the upper, middle, and lower trapezius; rhomboid major and minor; serratus anterior; levator scapulae; and pectoralis minor). A discussion of the different etiologies of STAM should include examples of muscle dysfunction, such as overactivity of the pectoralis minor, underactivity or paralysis of the serratus anterior or trapezius muscles, and dyskinesis resulting from compensatory mechanisms in patients with recurrent glenohumeral instability due to Ehlers-Danlos syndrome. The evaluation and workup of STAM has shown that patients typically present with radiating shoulder pain, especially in the posterior aspect of the shoulder and scapula, and limitations in active shoulder overhead motion associated with glenohumeral pain, instability, or rotator cuff pathologies.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/38090927/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38111495/",
+      "doi": "https://doi.org/10.1093/jscr/rjad672"
     },
     {
       "pmid": "38304291",
@@ -9415,22 +9610,6 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38304291/",
       "doi": "https://doi.org/10.1016/j.jvscit.2023.101400"
-    },
-    {
-      "pmid": "38111495",
-      "title": "A case series of first rib resection patients assessed with a novel MRI protocol for neurogenic thoracic outlet syndrome.",
-      "authors": [
-        "Phillip J Whiley",
-        "Rohit Tamhane",
-        "David T A Hardman"
-      ],
-      "journal": "Journal of surgical case reports",
-      "date": "2023 Dec 16",
-      "date_sort": "2023-12-16",
-      "abstract": "Selecting patients who will benefit from first rib resection for neurogenic thoracic outlet syndrome (nTOS) is made difficult by the variety of overlap symptoms with other musculoskeletal, neurogenic and psychological disease. A single diagnostic test is not available, and the diagnosis is typically made based on clinical findings and history. This case series assessed the utility of magnetic resonance imaging (MRI), with the patient's arm placed in a symptom provoking position above the head, as a component of diagnosis nTOS and selection of patients to offer surgery. Outcomes from first rib resection were assessed using the guidelines of The Society for Vascular Surgery for Thoracic Outlet Syndrome. The cases demonstrate that the loss of perineural fat signal on MRI of the brachial plexus with the arm in the provocative position is a useful tool for assessing patients who would benefit from first rib resection for nTOS.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/38111495/",
-      "doi": "https://doi.org/10.1093/jscr/rjad672"
     },
     {
       "pmid": "38249887",
@@ -9470,22 +9649,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.7759/cureus.48944"
     },
     {
-      "pmid": "37970683",
-      "title": "Completely portal robotic Pancoast tumour resection with en bloc resection of the left upper lobe and chest wall.",
-      "authors": [
-        "Gregor Kocher",
-        "Sarah Deckarm",
-        "Dominik Flury"
-      ],
-      "journal": "Multimedia manual of cardiothoracic surgery : MMCTS",
-      "date": "2023 Nov 15",
-      "date_sort": "2023-11-15",
-      "abstract": "The current gold standard for the treatment of Pancoast tumours is considered to be neoadjuvant chemoradiation followed by radical resection of the affected upper lobe en bloc with resection of the chest wall. Shaw and Paulson first described the most commonly used approach in 1961 via an extended posterolateral thoracotomy. However, because this approach comes with significant soft tissue damage and occasionally provides only suboptimal exposure, especially for anterior superior sulcus tumours, other approaches have been published in recent years, including open anterior approaches (Dartevelle and Gruenenwald) in addition to rare case reports of minimally invasive assisted hybrid procedures. Because we routinely perform robotic anatomical lung resections as well as three-port robotic first rib resections for thoracic inlet/outlet syndrome in our department, combining both techniques with our accumulated experience seemed to be the next logical step. We describe step-by-step what is (to our knowledge) one of the first reported cases of a fully portal robotic-assisted Pancoast tumour resection consisting of a left upper lobe resection en bloc with the first rib after neoadjuvant chemoradiation therapy. This approach proved to be safe and allowed for excellent exposure, especially of the thoracic outlet.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/37970683/",
-      "doi": "https://doi.org/10.1510/mmcts.2023.072"
-    },
-    {
       "pmid": "37965841",
       "title": "Axillary arch (of Langer): A large-scale dissection and simulation study based on unembalmed cadavers of body donors.",
       "authors": [
@@ -9504,6 +9667,22 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/37965841/",
       "doi": "https://doi.org/10.1111/joa.13976"
+    },
+    {
+      "pmid": "37970683",
+      "title": "Completely portal robotic Pancoast tumour resection with en bloc resection of the left upper lobe and chest wall.",
+      "authors": [
+        "Gregor Kocher",
+        "Sarah Deckarm",
+        "Dominik Flury"
+      ],
+      "journal": "Multimedia manual of cardiothoracic surgery : MMCTS",
+      "date": "2023 Nov 15",
+      "date_sort": "2023-11-15",
+      "abstract": "The current gold standard for the treatment of Pancoast tumours is considered to be neoadjuvant chemoradiation followed by radical resection of the affected upper lobe en bloc with resection of the chest wall. Shaw and Paulson first described the most commonly used approach in 1961 via an extended posterolateral thoracotomy. However, because this approach comes with significant soft tissue damage and occasionally provides only suboptimal exposure, especially for anterior superior sulcus tumours, other approaches have been published in recent years, including open anterior approaches (Dartevelle and Gruenenwald) in addition to rare case reports of minimally invasive assisted hybrid procedures. Because we routinely perform robotic anatomical lung resections as well as three-port robotic first rib resections for thoracic inlet/outlet syndrome in our department, combining both techniques with our accumulated experience seemed to be the next logical step. We describe step-by-step what is (to our knowledge) one of the first reported cases of a fully portal robotic-assisted Pancoast tumour resection consisting of a left upper lobe resection en bloc with the first rib after neoadjuvant chemoradiation therapy. This approach proved to be safe and allowed for excellent exposure, especially of the thoracic outlet.",
+      "article_type": "Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37970683/",
+      "doi": "https://doi.org/10.1510/mmcts.2023.072"
     },
     {
       "pmid": "37931887",
@@ -10105,39 +10284,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1016/j.jhsa.2023.03.005"
     },
     {
-      "pmid": "37040840",
-      "title": "Hybrid Paraclavicular Decompression for Venous Thoracic Outlet Syndrome with Primary Endovascular Reconstruction.",
-      "authors": [
-        "Angela L Miciura",
-        "Jarred A Napier",
-        "Abdulhameed Aziz"
-      ],
-      "journal": "Annals of vascular surgery",
-      "date": "2023 Apr 10",
-      "date_sort": "2023-04-10",
-      "abstract": "BACKGROUND: Venous thoracic outlet syndrome (vTOS) is characterized by severe stenosis and potential thrombosis of the axillary-subclavian vein (effort thrombosis) with significant effects on patient mobility, quality of life, and risks associated with possible anticoagulation. Treatment goals are aimed at symptomatic improvement and freedom from recurrent thrombosis. To date, there exist no clear protocols or recommendations on surgical approach that result in optimal outcomes. We highlight our institution's experience with a systematized, paraclavicular approach with intraoperative balloon angioplasty only, if needed. METHODS: This was a retrospective case series identifying 33 patients that underwent thoracic outlet decompression for vTOS from 2014 to 2021 via paraclavicular approach at Trinity Health Ann Arbor. Demographics, presenting symptoms, perioperative details, and follow-up details describing symptomatic improvement and imaging surveillance were obtained. RESULTS: The average age of our patients was 37 years with the most common presenting symptoms of pain and swelling (91%). The average time from diagnosis to thrombolysis for effort thrombosis was 4 days, with an average time to operative intervention of 46 days. All patients underwent a paraclavicular approach with full first rib resection, anterior and middle scalenectomy, subclavian vein venolysis, and intraoperative venogram. Of these, 20 (61%) underwent endovascular balloon angioplasty, 1 required balloon with stent placement, 13 (39%) required no additional intervention, and no patients required surgical reconstruction of the subclavian-axillary vein. Duplex imaging was used to evaluate recurrence in 26 patients at an average of 6 months postop. Of these, 23 demonstrated complete patency (89%), 1 demonstrated chronic nonocclusive thrombus, and 2 demonstrated chronic occlusive thrombus. Almost all our patients (97%) had moderate or significant improvement of their symptoms. None of our patients required a subsequent operation for recurrence of symptomatic thrombosis. The mode length of anticoagulation use postoperatively was 3 months, with an average use of 4.5 months. CONCLUSIONS: A systematized surgical approach of paraclavicular decompression for venous thoracic outlet syndrome with primary endovascular balloon angioplasty carries minimal morbidity with excellent functional results and symptomatic relief.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/37040840/",
-      "doi": "https://doi.org/10.1016/j.avsg.2023.03.016"
-    },
-    {
-      "pmid": "37038229",
-      "title": "Autologous myocutaneous flap implantation for chronic refractory chest wall sinus with infection: a case report.",
-      "authors": [
-        "Lei Wang",
-        "Zhijun Liu",
-        "Zhongliang He",
-        "Chun Zhang"
-      ],
-      "journal": "Journal of cardiothoracic surgery",
-      "date": "2023 Apr 10",
-      "date_sort": "2023-04-10",
-      "abstract": "BACKGROUND: Chest wall sinus with infection is a refractory disease caused by a variety of susceptible factors, and the treatment is still challenging. For clinically complex cases, although there are various surgical methods to choose from, it is still very difficult to achieve clinical cure, especially for patients with older age and many underlying diseases. Complete resection of chest wall sinus and application of repair and reconstruction technology may bring hope to refractory cases. CASE PRESENTATION: Herein, we report a case of a 67 year-old woman who had undergone breast cancer surgery and a history of multiple cycles of radiotherapy and chemotherapy. One year ago, she had a fistula in the left chest wall with yellow purulent fluid. After admission to our hospital, chest computed tomography (CT) showed the formation of the left chest wall sinus, accompanied by high-density images of the left clavicle, part of the ribs and part of the sternu. According to the patient's symptoms, signs and imaging examination, we preliminarily diagnosed the patient as chest wall sinus with infection and chronic osteomyelitis. Therefore, in the first-stage operation, the patient underwent left chest wall sinus resection, left partial rib resection, left partial clavicular resection and left partial sternal resection, After surgery, the wound surface was changed with gauze dressing with sensitive antibiotic solution every day until the wound surface was clean and new granulation was formed. In the second-stage operation, the wound surface was appropriately expanded, and the pedicled latissimus dorsi myocutaneous flap was transferred to the chest wall defect. Finally, the skin paddle was sutured without tension to the normal skin around the chest, and two drainage tubes were placed. Anti-infection, anti-spasm, anti-coagulation and other treatments were given after operation, and the survival of myocutaneous flap, wound healing and sinus disappearance were observed. CONCLUSION: The application of pedicled latissimus dorsi myocutaneous flap in the treatment of intractable chronic chest wall sinus is an effective method. It does not change the shape of the thorax. The clinical effect is satisfactory in the near and medium term, which is worthy of clinical promotion.",
-      "article_type": "Case Report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/37038229/",
-      "doi": "https://doi.org/10.1186/s13019-023-02205-5"
-    },
-    {
       "pmid": "37048351",
       "title": "Changes of Raw Texture, Intramuscular Connective Tissue Properties and Collagen Profiles in Broiler Wooden Breast during Early Storage.",
       "authors": [
@@ -10169,39 +10315,6 @@ window.pubmedArticles = {
       "article_type": "Review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36999325/",
       "doi": "https://doi.org/10.5543/tkda.2022.23460"
-    },
-    {
-      "pmid": "37035557",
-      "title": "Venous thoracic outlet syndrome and hemodialysis.",
-      "authors": [
-        "Mark G Davies",
-        "Joseph P Hart"
-      ],
-      "journal": "Frontiers in surgery",
-      "date": "2023 Mar 22",
-      "date_sort": "2023-03-22",
-      "abstract": "Central venous stenotic disease is reported in 7%-40% of patients needing a central venous catheter for dialysis and in 19%-41% of hemodialysis patients who have had a prior central venous catheter. Half of these patients will be asymptomatic. Venous Thoracic Outlet syndrome in hemodialysis (hdTOS) is part of this spectrum of disease. The extrinsic mechanical compression of the subclavian vein at the costoclavicular triangle between the clavicle and 1st rib results in an area of external compression with a predisposition to intrinsic mural disease in the vein. The enhanced flow induced by the presence of a distal arteriovenous access in all patients exacerbates the subclavian vein's response to ongoing extrinsic and intrinsic injury. Repeated endovascular interventions during the maintenance of vascular access accelerates chronic untreatable occlusion of the subclavian vein in the long term. Similar to patients with central venous stenosis, patients with hdTOS can present immediately after access formation with ipsilateral edema or longitudinally with episodes of access dysfunction. hdTOS can be treated in an escalating manner with arteriovenous access flow reduction to <1,500 ml/min, endovascular management, surgical decompression by first rib resection in healthy patients and medial clavicle resection in less healthy patients followed by secondary venous interventions, or finally, a venous bypass. hdTOS represents a complex and evolving therapeutic conundrum for the dialysis community, and additional clinical investigations to establish robust algorithms are required.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/37035557/",
-      "doi": "https://doi.org/10.3389/fsurg.2023.1149644"
-    },
-    {
-      "pmid": "36876895",
-      "title": "Giant Hydatid Cyst with Diaphragmatic, Pericardial, and Hepatic Involvement: Use of Extracorporeal Circulation for Major Liver Resection: A Case Report and Literature Review.",
-      "authors": [
-        "Valentina Galvis",
-        "Carlos Eduardo Rey Chaves",
-        "Danny Conde",
-        "Mauricio Peláez",
-        "Juan Carlos Sabogal Olarte"
-      ],
-      "journal": "The American journal of case reports",
-      "date": "2023 Mar 6",
-      "date_sort": "2023-03-06",
-      "abstract": "BACKGROUND Echinococcosis is a zoonosis caused by the echinococcus microorganism, a parasite with 6 described species in the literature, the main one in humans being Echinococcus granulosus. Transmission is via the fecal-oral route, with main hepatopulmonary involvement but with high risk of dissemination. Diagnosis is often incidental and patients present a wide range of non-specific symptoms, closely related to localization, size, and quantity of cysts. The latent risk of the infection is septic shock secondary to intraperitoneal rupture, which increases the risk of mortality. The criterion standard of management involves anthelmintic therapy and radical surgical management. CASE REPORT We present the case of a man in the third decade of life from a rural area of Colombia, presenting abdominal pain and febrile peaks for 2 months. Imaging studies showed a cystic lesion with thoracic and hepatic involvement. He was treated in 2 surgical stages, the first achieving partial resection of the cyst involving lung, diaphragm, and rib cage, and the second with extracorporeal circulation assistance due to infiltration of the retrohepatic vena cava, achieving radical resection of the disease. CONCLUSIONS Echinococcosis is a condition endemic to rural areas, with wide geographical distribution. Given the slow growth, it is mostly asymptomatic, which causes diagnostic and therapeutic challenges involving high rates of complications and mortality. An individualized surgical and medical approach is recommended. Extracorporeal circulation assistance helps achieve hemodynamic stability in patients with cardiac or great vessel involvement. To the best of our knowledge, this is the first report of extracorporeal circulation assistance for large hepatic-diaphragmatic and pericardial cyst resection.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/36876895/",
-      "doi": "https://doi.org/10.12659/AJCR.938601"
     },
     {
       "pmid": "36820528",
@@ -11014,21 +11127,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1007/s00276-021-02703-y"
     },
     {
-      "pmid": "33220766",
-      "title": "Anatomy and Embryology of the Thoracic Outlet.",
-      "authors": [
-        "Margaret R Connolly",
-        "Hugh G Auchincloss"
-      ],
-      "journal": "Thoracic surgery clinics",
-      "date": "2021 Feb",
-      "date_sort": "2021-02-01",
-      "abstract": "The thoracic outlet is the space between the thorax and axilla through which the subclavian vein, subclavian artery, and brachial plexus travel from their central origins to their peripheral termini. Its bounds include the clavicle, first thoracic rib, insertion of the pectoralis minor muscle onto the coracoid process of the humerus, and the sternum. It contains three areas: the scalene triangle, the costoclavicular space, and the subcoracoid or pectoralis minor space. Aberrant anatomy is common in the thoracic outlet and may predispose patients to compression of the neurovascular bundle and development of clinical thoracic outlet syndrome (TOS). Much of this aberrancy is explained by the embryologic origins of the structures that comprise the thoracic outlet. A thorough understanding of this anatomy and embryology is therefore critical to the understanding of TOS.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/33220766/",
-      "doi": "https://doi.org/10.1016/j.thorsurg.2020.09.007"
-    },
-    {
       "pmid": "33220775",
       "title": "Reoperation for Persistent or Recurrent Neurogenic Thoracic Outlet Syndrome.",
       "authors": [
@@ -11042,6 +11140,21 @@ window.pubmedArticles = {
       "article_type": "Review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33220775/",
       "doi": "https://doi.org/10.1016/j.thorsurg.2020.08.011"
+    },
+    {
+      "pmid": "33220766",
+      "title": "Anatomy and Embryology of the Thoracic Outlet.",
+      "authors": [
+        "Margaret R Connolly",
+        "Hugh G Auchincloss"
+      ],
+      "journal": "Thoracic surgery clinics",
+      "date": "2021 Feb",
+      "date_sort": "2021-02-01",
+      "abstract": "The thoracic outlet is the space between the thorax and axilla through which the subclavian vein, subclavian artery, and brachial plexus travel from their central origins to their peripheral termini. Its bounds include the clavicle, first thoracic rib, insertion of the pectoralis minor muscle onto the coracoid process of the humerus, and the sternum. It contains three areas: the scalene triangle, the costoclavicular space, and the subcoracoid or pectoralis minor space. Aberrant anatomy is common in the thoracic outlet and may predispose patients to compression of the neurovascular bundle and development of clinical thoracic outlet syndrome (TOS). Much of this aberrancy is explained by the embryologic origins of the structures that comprise the thoracic outlet. A thorough understanding of this anatomy and embryology is therefore critical to the understanding of TOS.",
+      "article_type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33220766/",
+      "doi": "https://doi.org/10.1016/j.thorsurg.2020.09.007"
     },
     {
       "pmid": "33637466",
@@ -11107,21 +11220,6 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1186/s40798-020-00289-0"
     },
     {
-      "pmid": "34151819",
-      "title": "Effects of scapular stabilization exercises on posture and muscle imbalances in women with upper crossed syndrome: A randomized controlled trial.",
-      "authors": [
-        "Haifah Nitayarak",
-        "Pornpimol Charntaraviroj"
-      ],
-      "journal": "Journal of back and musculoskeletal rehabilitation",
-      "date": "2021 Jan",
-      "date_sort": "2021-01-01",
-      "abstract": "BACKGROUND: Scapular stabilization exercises can improve forward shoulder posture in young women. However, the effects of optimal exercise protocols on neck and shoulder postures, scapular muscle imbalance and thoracic kyphosis are still unclear. OBJECTIVES: To investigate the effects of scapular stabilization exercises on neck and shoulder postures, scapular muscle imbalance and thoracic kyphosis in young women with upper crossed syndrome. METHODS: Thirty-nine women aged 18-25 years with upper crossed syndrome were recruited. Participants were randomly allocated intotwo groups. The exercise group performed scapular stabilization exercises using elastic bands at 10 repetitions/set, 3 sets/day, and 3 days/week for 4 weeks. The control group did not perform any exercises during the experimental period. The cervical and shoulder angles were evaluated using the Kinovea program. A caliper, handheld dynamometer and flexi ruler were used to evaluate the length of the pectoralis minor, strength of the scapular stabilizer muscles and degree of the mid-thoracic curve, respectively. RESULTS: The exercise group showed significant differences (p< 0.05) in the increase in cervical and shoulder angle, length of the pectoralis minor, and strength of the scapular muscles, except in the degree of mid-thoracic curve compared to the control group. CONCLUSION: This study indicated that scapular stabilization exercises can improve forward head and shoulder posture, increase the flexibility of the pectoralis minor and strengthen the scapular muscles.",
-      "article_type": "Clinical Trial",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/34151819/",
-      "doi": "https://doi.org/10.3233/BMR-200088"
-    },
-    {
       "pmid": "33646909",
       "title": "Athletic Injuries of the Thoracic Cage.",
       "authors": [
@@ -11140,6 +11238,21 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33646909/",
       "doi": "https://doi.org/10.1148/rg.2021200105"
+    },
+    {
+      "pmid": "34151819",
+      "title": "Effects of scapular stabilization exercises on posture and muscle imbalances in women with upper crossed syndrome: A randomized controlled trial.",
+      "authors": [
+        "Haifah Nitayarak",
+        "Pornpimol Charntaraviroj"
+      ],
+      "journal": "Journal of back and musculoskeletal rehabilitation",
+      "date": "2021 Jan",
+      "date_sort": "2021-01-01",
+      "abstract": "BACKGROUND: Scapular stabilization exercises can improve forward shoulder posture in young women. However, the effects of optimal exercise protocols on neck and shoulder postures, scapular muscle imbalance and thoracic kyphosis are still unclear. OBJECTIVES: To investigate the effects of scapular stabilization exercises on neck and shoulder postures, scapular muscle imbalance and thoracic kyphosis in young women with upper crossed syndrome. METHODS: Thirty-nine women aged 18-25 years with upper crossed syndrome were recruited. Participants were randomly allocated intotwo groups. The exercise group performed scapular stabilization exercises using elastic bands at 10 repetitions/set, 3 sets/day, and 3 days/week for 4 weeks. The control group did not perform any exercises during the experimental period. The cervical and shoulder angles were evaluated using the Kinovea program. A caliper, handheld dynamometer and flexi ruler were used to evaluate the length of the pectoralis minor, strength of the scapular stabilizer muscles and degree of the mid-thoracic curve, respectively. RESULTS: The exercise group showed significant differences (p< 0.05) in the increase in cervical and shoulder angle, length of the pectoralis minor, and strength of the scapular muscles, except in the degree of mid-thoracic curve compared to the control group. CONCLUSION: This study indicated that scapular stabilization exercises can improve forward head and shoulder posture, increase the flexibility of the pectoralis minor and strengthen the scapular muscles.",
+      "article_type": "Clinical Trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34151819/",
+      "doi": "https://doi.org/10.3233/BMR-200088"
     },
     {
       "pmid": "33370984",
@@ -11448,6 +11561,22 @@ window.pubmedArticles = {
       "doi": "https://doi.org/10.1002/ca.23555"
     },
     {
+      "pmid": "33219086",
+      "title": "Three Simple Rules in Pectoral Muscle's Trigger Point Treatment, Which May Be a Cause of Chest Pain: Position, Palpation, and Perpendicular Needling.",
+      "authors": [
+        "Fatih Bagcier",
+        "Ozan Volkan Yurdakul",
+        "Erkan Ozduran"
+      ],
+      "journal": "Journal of the American Board of Family Medicine : JABFM",
+      "date": "2020 Jan",
+      "date_sort": "2020-01-01",
+      "abstract": "",
+      "article_type": "Letter",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33219086/",
+      "doi": "https://doi.org/10.3122/jabfm.2020.06.200342"
+    },
+    {
       "pmid": "31873744",
       "title": "Venous pectoralis minor syndrome: a rare subdivision of the thoracic outlet syndrome.",
       "authors": [
@@ -11466,22 +11595,6 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/31873744/",
       "doi": "https://doi.org/10.1093/icvts/ivz212"
-    },
-    {
-      "pmid": "33219086",
-      "title": "Three Simple Rules in Pectoral Muscle's Trigger Point Treatment, Which May Be a Cause of Chest Pain: Position, Palpation, and Perpendicular Needling.",
-      "authors": [
-        "Fatih Bagcier",
-        "Ozan Volkan Yurdakul",
-        "Erkan Ozduran"
-      ],
-      "journal": "Journal of the American Board of Family Medicine : JABFM",
-      "date": "2020 Jan",
-      "date_sort": "2020-01-01",
-      "abstract": "",
-      "article_type": "Letter",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/33219086/",
-      "doi": "https://doi.org/10.3122/jabfm.2020.06.200342"
     },
     {
       "pmid": "31807876",
@@ -11570,22 +11683,6 @@ window.pubmedArticles = {
       "article_type": "Research",
       "url": "https://pubmed.ncbi.nlm.nih.gov/31094638/",
       "doi": "https://doi.org/10.1123/jsr.2018-0432"
-    },
-    {
-      "pmid": "30371852",
-      "title": "From muscle to food: oxidative challenges and developmental anomalies in poultry breast muscle.",
-      "authors": [
-        "M S Lilburn",
-        "J R Griffin",
-        "M Wick"
-      ],
-      "journal": "Poultry science",
-      "date": "2019 Oct 1",
-      "date_sort": "2019-10-01",
-      "abstract": "The glycolytic capacity in the \"white muscle fibers\" found predominantly in broiler and turkey breast muscle have long been recognized as being key components contributing to optimal pH changes post-harvest and the quality of breast muscle products. The pectoralis major (PMAJ) is the predominant breast muscle and is almost exclusively comprised of fast-twitch glycolytic (anaerobic) type IIb muscle fibers (white). In nature, the pectoralis muscles are designed to meet the intense, periodic energy demands of flight in contrast to the continual, oxidative metabolism (aerobic) inherent to the type I slow twitch fibers (red) in the thigh and drum. Within the past decade, it has been recognized that increased breast muscle yield in modern broiler strains may have contributed to muscle myopathies characterized by visible white striations (white striping; WS) often accompanied by surface hemorrhages and areas of extreme firmness (woody breast; WB). The research to date has primarily addressed differences in muscle physiology and processing characteristics in \"normal\" and \"abnormal\" muscle samples from older broilers. One hypothesis is that the extensive accretion of protein in a poorly vascularized breast muscle overwhelms the capacity for coping with excessive production of reactive oxygen species and the term \"oxidative stress\" has been used to describe this condition. There are few recent reports in poultry, however, which have addressed the potential negative physiological effects imposed by multiple layers of fascia surrounding individual muscle fibers, fiber bundles, and intact muscles on circulation and oxidative stability. The objective of this review is to support our hypothesis that the extensive accretion of breast muscle in a poorly vascularized and tightly bound PMAJ could be creating a \"compartment syndrome\" like condition leading to the development of the WS and WB anomalies in heavy, high yielding birds. Recent gene expression data support this hypothesis.",
-      "article_type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/30371852/",
-      "doi": "https://doi.org/10.3382/ps/pey409"
     },
     {
       "pmid": "31524731",
@@ -11937,27 +12034,6 @@ window.pubmedArticles = {
       "article_type": "Clinical Trial",
       "url": "https://pubmed.ncbi.nlm.nih.gov/30501388/",
       "doi": "https://doi.org/10.2519/jospt.2019.8240"
-    },
-    {
-      "pmid": "30411603",
-      "title": "Effects of kinesiology taping on shoulder girdle muscle activity and sports performance during badminton forehand overhead strokes in amateur badminton players with shoulder impingement syndrome.",
-      "authors": [
-        "Siu-Ming Fong",
-        "Lee-Kwan Ng",
-        "Wai-Wing Ma",
-        "Hsing-Kuo Wang",
-        "Young-Hyeon Bae",
-        "Tsz-Ting Yam",
-        "Wai-Keung Kam",
-        "Wai-Yee Chung"
-      ],
-      "journal": "The Journal of sports medicine and physical fitness",
-      "date": "2018 Oct 31",
-      "date_sort": "2018-10-31",
-      "abstract": "BACKGROUND: This study aimed to examine the influence of kinesiology taping (KT), various overhead stroke techniques, and their interactions on shoulder girdle muscle activity and on sports performance in badminton players with shoulder impingement syndrome. METHODS: Twenty-five amateur badminton players with shoulder impingement syndrome participated in the study. Each was exposed to two KT conditions (no taping and taping) while performing four badminton strokes (defensive clear, attacking clear, smash, and drop shot) in a random order. Surface electromyography (EMG) was used to evaluate the activity of the pectoralis major, anterior deltoid, infraspinatus, and latissimus dorsi muscles. The EMG data are expressed as a percentage of the EMG amplitude recorded during a maximal voluntary isometric contraction of the respective muscles. The shuttlecock speed was also measured via video analysis. RESULTS: The pectoralis major, anterior deltoid, infraspinatus, and latissimus dorsi EMG amplitudes were greatest during smashes (P<0.05), followed in general by attacking clearances (P<0.05) and defensive clearances (P<0.05). Drop shots induced the lowest EMG amplitudes in the shoulder girdle muscles (P<0.05). No significant main effect of the KT condition or KT-badminton stroke interaction effects were found (P>0.05). CONCLUSIONS: The use of KT conferred no immediate benefits in improving shoulder girdle muscle activity or sports performance in amateur badminton players with shoulder impingement syndrome. Shoulder girdle muscle activity and sports performance were primarily influenced by the badminton overhead stroke techniques.",
-      "article_type": "Research",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/30411603/",
-      "doi": "https://doi.org/10.23736/S0022-4707.18.09125-9"
     },
     {
       "pmid": "30464140",

@@ -304,3 +304,174 @@
         }
     }, { passive: true });
 })();
+
+/* ============================================================
+   Readability refresh (December 2026)
+   1. Unwrap section-level <details class="section-collapse">
+      into a plain <h2> so every section reads the same way.
+   2. "Short version first": each section with a .short-version
+      block shows that summary and folds the rest behind a
+      "Read the full section" button. Content stays findable
+      with Cmd+F (hidden="until-found") and opens for anchors.
+   3. "On this page" list folds on phones.
+   4. Back-to-top shows only when scrolling up, so it never
+      sits on top of the text you are reading.
+   ============================================================ */
+(function () {
+    var article = document.querySelector('.topic-content');
+    var mqDesktop = window.matchMedia('(min-width: 900px)');
+
+    if (article) {
+        article.querySelectorAll('section > details.section-collapse').forEach(function (d) {
+            var summary = d.querySelector(':scope > summary');
+            var h2 = document.createElement('h2');
+            h2.innerHTML = summary ? summary.innerHTML : '';
+            var frag = document.createDocumentFragment();
+            frag.appendChild(h2);
+            Array.prototype.slice.call(d.childNodes).forEach(function (n) {
+                if (n !== summary) frag.appendChild(n);
+            });
+            d.parentNode.replaceChild(frag, d);
+        });
+
+        var bodies = [];
+        article.querySelectorAll('section').forEach(function (section) {
+            var sv = section.querySelector('.short-version');
+            if (!sv) return;
+            // Make sure the short version is a direct child of the section.
+            if (sv.parentNode !== section) return;
+            var rest = [];
+            var n = sv.nextSibling;
+            // Figures marked .keep-visible right after the short version stay visible.
+            while (n && (n.nodeType !== 1 || n.classList.contains('keep-visible'))) {
+                if (n.nodeType === 1 || n.textContent.trim()) {
+                    if (n.nodeType !== 1) break;
+                }
+                n = n.nextSibling;
+            }
+            while (n) { rest.push(n); n = n.nextSibling; }
+            var hasContent = rest.some(function (x) {
+                return x.nodeType === 1 || (x.nodeType === 3 && x.textContent.trim());
+            });
+            if (!hasContent) return;
+
+            var body = document.createElement('div');
+            body.className = 'section-body';
+            body.id = (section.id || 'section') + '-full';
+            rest.forEach(function (x) { body.appendChild(x); });
+
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'section-more-toggle';
+            btn.setAttribute('aria-controls', body.id);
+
+            section.appendChild(btn);
+            section.insertBefore(body, btn);
+
+            function set(open) {
+                if (open) { body.removeAttribute('hidden'); body.classList.add('is-open'); }
+                else { body.setAttribute('hidden', 'until-found'); body.classList.remove('is-open'); }
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                btn.textContent = open ? 'Show less' : 'Read the full section';
+            }
+            body._set = set;
+            set(false);
+            btn.addEventListener('click', function () {
+                var open = btn.getAttribute('aria-expanded') !== 'true';
+                set(open);
+                if (!open) {
+                    var top = section.getBoundingClientRect().top + window.scrollY - 80;
+                    if (window.scrollY > top) window.scrollTo({ top: top });
+                }
+                syncAll();
+            });
+            body.addEventListener('beforematch', function () { set(true); syncAll(); });
+            bodies.push(body);
+        });
+
+        var allBtn = null;
+        function syncAll() {
+            if (!allBtn) return;
+            var allOpen = bodies.every(function (b) { return !b.hasAttribute('hidden'); });
+            allBtn.textContent = allOpen ? 'Collapse to short versions' : 'Expand every section';
+        }
+
+        if (bodies.length) {
+            var bar = document.createElement('div');
+            bar.className = 'expand-all-bar';
+            var note = document.createElement('span');
+            note.textContent = 'Each section starts with a short version.';
+            allBtn = document.createElement('button');
+            allBtn.type = 'button';
+            allBtn.className = 'expand-all-btn';
+            allBtn.addEventListener('click', function () {
+                var open = bodies.some(function (b) { return b.hasAttribute('hidden'); });
+                bodies.forEach(function (b) { b._set(open); });
+                syncAll();
+            });
+            bar.appendChild(note);
+            bar.appendChild(allBtn);
+            article.parentNode.insertBefore(bar, article);
+            syncAll();
+        }
+
+        function openForHash() {
+            if (!location.hash) return;
+            var t;
+            try { t = document.querySelector(decodeURIComponent(location.hash)); } catch (e) { return; }
+            if (!t) return;
+            var b = t.closest && t.closest('.section-body');
+            if (b && b._set && b.hasAttribute('hidden')) {
+                b._set(true); syncAll();
+                window.setTimeout(function () { t.scrollIntoView(); }, 0);
+            }
+        }
+        openForHash();
+        window.addEventListener('hashchange', openForHash);
+    }
+
+    // Badge key starts folded everywhere.
+    document.querySelectorAll('.badge-legend details[data-mobile-only]').forEach(function (d) {
+        d.removeAttribute('data-mobile-only');
+        d.open = false;
+    });
+
+    // "On this page" folds on phones.
+    var tocInner = document.querySelector('.topic-toc-inner');
+    if (tocInner && !tocInner.querySelector('.toc-collapse')) {
+        var h = tocInner.querySelector('h2');
+        var list = tocInner.querySelector('ol, ul');
+        if (h && list) {
+            var det = document.createElement('details');
+            det.className = 'toc-collapse';
+            var sum = document.createElement('summary');
+            var count = list.querySelectorAll('li').length;
+            sum.innerHTML = '<span>' + h.textContent + '<span class="toc-count">' + count + ' sections</span></span>';
+            det.appendChild(sum);
+            det.appendChild(list);
+            h.parentNode.replaceChild(det, h);
+            var syncToc = function (e) { det.open = e.matches; };
+            syncToc(mqDesktop);
+            if (mqDesktop.addEventListener) mqDesktop.addEventListener('change', syncToc);
+        }
+    }
+
+    // Back to top: visible only while scrolling up, past the first screen.
+    var btt = document.getElementById('back-to-top');
+    if (btt) {
+        var lastY = window.scrollY;
+        var hideTimer = null;
+        window.addEventListener('scroll', function () {
+            var y = window.scrollY;
+            var up = y < lastY - 4;
+            var down = y > lastY + 4;
+            if (y < 600) btt.classList.remove('btt-show');
+            else if (up) {
+                btt.classList.add('btt-show');
+                window.clearTimeout(hideTimer);
+                hideTimer = window.setTimeout(function () { btt.classList.remove('btt-show'); }, 2500);
+            } else if (down) btt.classList.remove('btt-show');
+            if (up || down) lastY = y;
+        }, { passive: true });
+    }
+})();

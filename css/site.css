@@ -1357,8 +1357,6 @@ a:hover { color: var(--color-accent-hover); }
 }
 .section-more-toggle[aria-expanded="true"]::after { transform: rotate(-135deg) translateY(-2px); }
 .section-body { padding-top: 4px; }
-.section-body.is-open + .section-more-toggle,
-.section-more-toggle.at-end { margin-top: 12px; }
 
 .expand-all-bar {
     display: flex;
@@ -1734,3 +1732,11 @@ a:hover { color: var(--color-accent-hover); }
     .section-body[hidden] { display: block !important; content-visibility: visible !important; }
     .section-more-toggle, .expand-all-bar, .back-to-top, .nav-toggle, .page-nav, .drawer, .drawer-backdrop { display: none !important; }
 }
+
+/* Keep the five evidence badges visually distinct */
+.badge-community { background: #f6efd9; color: #6b5a1c; border: 1px solid #e6d8ae; }
+.badge-practical { background: #eeeae2; color: #3d3a35; border: 1px solid #d9d0bf; }
+.badge-peer-reviewed { background: #e3eef0; color: #1f4747; border: 1px solid #bcd6da; }
+.badge-clinical { background: #eaf0e4; color: #2d4a1f; border: 1px solid #c8d6bd; }
+.badge-anecdotal { background: #f8dcd8; color: #7a1f1f; border: 1px solid #e3aaa3; }
+.section-body.is-open { margin-top: 10px; }

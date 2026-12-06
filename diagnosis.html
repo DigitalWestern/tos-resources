@@ -6,668 +6,8 @@
     <meta name="theme-color" content="#4A7FA5">
     <title>Diagnosis — TOS Resources</title>
     <meta name="description" content="A systematic, community-informed guide to TOS diagnosis: from ruling out mimics to provocative testing, imaging, and diagnostic blocks to discuss with qualified specialists.">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; scroll-padding-top: 72px; }
-
-        .fade-in { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease, transform 0.5s ease; }
-        .fade-in.visible { opacity: 1; transform: translateY(0); }
-        @media (prefers-reduced-motion: reduce) {
-            .fade-in { opacity: 1; transform: none; transition: none; }
-        }
-
-        body {
-            font-family: var(--font-sans);
-            background: var(--color-bg);
-            color: var(--color-text);
-            font-size: 17px;
-            line-height: 1.7;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        h1, h2, h3, h4 { font-family: var(--font-serif); }
-
-        .header-bar {
-            width: 100%;
-            background: #1c1c1c;
-            padding: 16px 24px;
-            text-align: center;
-        }
-
-        .header-bar span {
-            font-size: 0.8rem;
-            font-weight: 500;
-            color: var(--color-bg);
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-
-        .page-nav {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            width: 100%;
-            background: #1c1c1c;
-            border-top: 1px solid rgba(255,255,255,0.06);
-            display: flex;
-            justify-content: center;
-            gap: 0;
-        }
-
-        .page-nav a {
-            display: block;
-            padding: 12px 16px;
-            color: var(--color-bg);
-            text-decoration: none;
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            transition: background 0.15s, color 0.15s;
-        }
-
-        .page-nav a:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
-        .page-nav a.active { color: #fff; background: rgba(255, 255, 255, 0.05); }
-
-        /* Topic hero */
-        .topic-hero {
-            width: 100%;
-            max-width: 760px;
-            padding: 64px 24px 24px;
-            text-align: left;
-        }
-
-        .topic-eyebrow {
-            font-size: 0.75rem;
-            font-weight: 600;
-            color: var(--color-text-subtle);
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-        }
-
-        .topic-hero h1 {
-            font-size: 2.8rem;
-            font-weight: 700;
-            color: var(--color-text);
-            line-height: 1.1;
-            letter-spacing: -0.02em;
-            margin-bottom: 16px;
-        }
-
-        .topic-lede {
-            font-size: 1.1rem;
-            color: var(--color-text-muted);
-            line-height: 1.55;
-            max-width: 640px;
-            margin-bottom: 20px;
-        }
-
-        .topic-meta {
-            display: flex;
-            gap: 20px;
-            flex-wrap: wrap;
-            font-size: 0.8rem;
-            color: var(--color-text-subtle);
-            letter-spacing: 0.02em;
-        }
-
-        .topic-meta .meta-item::before {
-            content: "·";
-            margin-right: 8px;
-            color: var(--color-border-strong);
-        }
-
-        .topic-meta .meta-item:first-child::before { content: none; }
-
-        /* Source-type badges (Phase 3 system) */
-        .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            padding: 3px 9px;
-            border-radius: 3px;
-            font-family: var(--font-sans);
-            font-size: 0.68rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            vertical-align: middle;
-            line-height: 1.6;
-        }
-
-        .badge::before { display: none; }
-
-        .badge-community { background: var(--color-accent-tint); color: #6b5a1c; border: 1px solid #ebe0bd; }
-        .badge-peer-reviewed { background: #e6f0f0; color: #1f4747; border: 1px solid #c2d9d9; }
-        .badge-clinical { background: #eaf0e4; color: #2d4a1f; border: 1px solid #c8d6bd; }
-        .badge-practical { background: var(--color-accent-tint); color: var(--color-accent); border: 1px solid #e2d4c3; }
-        .badge-anecdotal { background: #f6d7d7; color: #7a1f1f; border: 1px solid #d9a4a4; }
-
-        .badge-legend {
-            width: 100%;
-            max-width: 760px;
-            padding: 0 24px 24px;
-            font-size: 0.78rem;
-            color: var(--color-text-subtle);
-            line-height: 1.6;
-        }
-
-        .badge-legend details {
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-radius: 4px;
-            padding: 0;
-        }
-
-        .badge-legend summary {
-            padding: 12px 18px;
-            font-weight: 600;
-            color: var(--color-text-muted);
-            cursor: pointer;
-            list-style: none;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .badge-legend summary::-webkit-details-marker { display: none; }
-        .badge-legend summary::before { content: "▸"; font-size: 0.75rem; transition: transform 0.2s; }
-        .badge-legend details[open] summary::before { transform: rotate(90deg); }
-
-        .badge-legend-body { padding: 0 18px 16px; }
-
-        .badge-legend-item {
-            display: flex;
-            gap: 12px;
-            align-items: flex-start;
-            padding: 8px 0;
-            border-top: 1px solid var(--color-surface-alt);
-        }
-
-        .badge-legend-item:first-child { border-top: none; padding-top: 4px; }
-
-        .badge-legend-item > .badge { flex-shrink: 0; margin-top: 2px; }
-        .badge-legend-item > div { font-size: 0.82rem; }
-        .badge-legend-item strong { color: var(--color-text); display: block; margin-bottom: 2px; }
-
-        /* Table of contents */
-        .topic-toc {
-            width: 100%;
-            max-width: 760px;
-            padding: 16px 24px 24px;
-        }
-
-        .topic-toc-inner {
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-left: 1px solid var(--color-border);
-            border-radius: 4px;
-            padding: 20px 24px;
-        }
-
-        .topic-toc h2 {
-            font-size: 0.82rem;
-            font-weight: 700;
-            color: var(--color-text-subtle);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 12px;
-            font-family: var(--font-sans);
-        }
-
-        .topic-toc ol {
-            list-style: none;
-            counter-reset: toc;
-            padding: 0;
-            columns: 2;
-            column-gap: 24px;
-        }
-
-        .topic-toc li {
-            counter-increment: toc;
-            padding: 4px 0;
-            break-inside: avoid;
-        }
-
-        .topic-toc a {
-            color: var(--color-text);
-            text-decoration: none;
-            font-size: 0.92rem;
-            line-height: 1.5;
-            display: flex;
-            gap: 10px;
-        }
-
-        .topic-toc a::before {
-            content: counter(toc, decimal-leading-zero);
-            font-size: 0.7rem;
-            color: var(--color-text-subtle);
-            letter-spacing: 0.08em;
-            font-weight: 600;
-            font-family: var(--font-sans);
-            padding-top: 3px;
-        }
-
-        .topic-toc a:hover { color: var(--color-accent); }
-
-        /* Topic content */
-        .topic-content {
-            width: 100%;
-            max-width: 760px;
-            padding: 24px;
-        }
-
-        .topic-content section {
-            padding: 32px 0;
-            border-top: 1px solid #e8e1d5;
-        }
-
-        .topic-content section:first-child { border-top: none; padding-top: 16px; }
-
-        .topic-content h2 {
-            font-size: 1.65rem;
-            font-weight: 700;
-            color: var(--color-text);
-            line-height: 1.25;
-            margin-bottom: 14px;
-            letter-spacing: -0.01em;
-        }
-
-        .topic-content h3 {
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: var(--color-text);
-            margin: 28px 0 10px;
-        }
-
-        .topic-content h4 {
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: var(--color-text);
-            margin: 20px 0 6px;
-            font-family: var(--font-sans);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .topic-content p {
-            font-size: 0.98rem;
-            color: var(--color-text);
-            line-height: 1.72;
-            margin-bottom: 14px;
-        }
-
-        .topic-content p.section-badges {
-            margin-bottom: 18px;
-            display: flex;
-            gap: 6px;
-            flex-wrap: wrap;
-        }
-
-        .topic-content ul, .topic-content ol {
-            padding-left: 0;
-            list-style: none;
-            margin-bottom: 18px;
-        }
-
-        .topic-content ul li, .topic-content ol li {
-            font-size: 0.96rem;
-            color: var(--color-text);
-            line-height: 1.7;
-            padding: 6px 0 6px 22px;
-            position: relative;
-        }
-
-        .topic-content ul li::before {
-            content: "—";
-            position: absolute;
-            left: 0;
-            color: var(--color-text-subtle);
-        }
-
-        .topic-content ol { counter-reset: topiclist; }
-        .topic-content ol li { counter-increment: topiclist; }
-        .topic-content ol li::before {
-            content: counter(topiclist) ".";
-            position: absolute;
-            left: 0;
-            color: var(--color-accent);
-            font-weight: 600;
-        }
-
-        .topic-content li strong { color: var(--color-text); }
-
-        .topic-content blockquote {
-            margin: 16px 0;
-            padding: 14px 20px;
-            background: #ffffff;
-            border-left: 1px solid var(--color-border);
-            border-radius: 0 4px 4px 0;
-            font-size: 0.92rem;
-            color: var(--color-text-muted);
-            line-height: 1.65;
-            font-style: italic;
-        }
-
-        .topic-content blockquote cite {
-            display: block;
-            font-style: normal;
-            font-size: 0.75rem;
-            color: var(--color-text-subtle);
-            margin-top: 6px;
-            letter-spacing: 0.02em;
-        }
-
-        /* Callout boxes */
-        .callout {
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-left: 1px solid var(--color-border);
-            border-radius: 4px;
-            padding: 16px 20px;
-            margin: 20px 0;
-        }
-
-        .callout-caution {
-            border-left-color: var(--color-text);
-            background: var(--color-accent-tint);
-        }
-
-        .callout-tip {
-            border-left-color: var(--color-text);
-            background: #f5f9f1;
-        }
-
-        .callout h4 {
-            margin: 0 0 6px;
-            font-size: 0.78rem;
-            letter-spacing: 0.1em;
-            color: var(--color-accent);
-        }
-
-        .callout-caution h4 { color: var(--color-text); }
-        .callout-tip h4 { color: var(--color-text); }
-
-        .callout p { font-size: 0.92rem; margin-bottom: 0; }
-        .callout p + p { margin-top: 8px; }
-
-        /* Provider / table-style data block */
-        .data-block {
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-radius: 4px;
-            padding: 4px 0;
-            margin: 16px 0 20px;
-        }
-
-        .data-row {
-            display: grid;
-            grid-template-columns: 1fr 2fr;
-            gap: 18px;
-            padding: 12px 20px;
-            border-top: 1px solid var(--color-surface-alt);
-        }
-
-        .data-row:first-child { border-top: none; }
-
-        .data-key {
-            font-weight: 600;
-            color: var(--color-text);
-            font-size: 0.88rem;
-        }
-
-        .data-val {
-            font-size: 0.9rem;
-            color: var(--color-text-muted);
-            line-height: 1.65;
-        }
-
-        /* Related pages */
-        .topic-related {
-            width: 100%;
-            max-width: 760px;
-            padding: 32px 24px 8px;
-        }
-
-        .topic-related h2 {
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--color-text-subtle);
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            margin-bottom: 14px;
-            font-family: var(--font-sans);
-        }
-
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
-        }
-
-        .related-card {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-            padding: 16px 18px;
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-left: 1px solid var(--color-border);
-            border-radius: 4px;
-            text-decoration: none;
-            transition: border-color 0.2s, transform 0.15s;
-        }
-
-        .related-card:hover { border-color: var(--color-border-strong); transform: translateY(-1px); }
-
-        .related-card strong {
-            font-size: 0.92rem;
-            color: var(--color-text);
-            display: block;
-        }
-
-        .related-card span {
-            font-size: 0.78rem;
-            color: var(--color-text-muted);
-            line-height: 1.5;
-        }
-
-        /* Downloads at bottom of page */
-        .topic-downloads {
-            width: 100%;
-            max-width: 760px;
-            padding: 32px 24px;
-        }
-
-        .topic-downloads h2 {
-            font-size: 1.4rem;
-            font-weight: 700;
-            color: var(--color-text);
-            margin-bottom: 8px;
-        }
-
-        .topic-downloads > p {
-            font-size: 0.95rem;
-            color: var(--color-text-muted);
-            margin-bottom: 20px;
-            line-height: 1.6;
-        }
-
-        .dl-card {
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-left: 1px solid var(--color-border);
-            border-radius: 4px;
-            padding: 24px;
-            margin-bottom: 14px;
-        }
-
-        .dl-card h3 {
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: var(--color-text);
-            margin-bottom: 4px;
-        }
-
-        .dl-card p {
-            font-size: 0.88rem;
-            color: var(--color-text-muted);
-            margin-bottom: 14px;
-            line-height: 1.6;
-        }
-
-        .dl-card .dl-meta {
-            display: flex;
-            gap: 14px;
-            flex-wrap: wrap;
-            font-size: 0.72rem;
-            color: var(--color-text-subtle);
-            letter-spacing: 0.04em;
-            margin-bottom: 14px;
-        }
-
-        .dl-buttons {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-
-        .dl-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 10px 18px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            border-radius: 4px;
-            text-decoration: none;
-            background: var(--color-accent);
-            color: #fff;
-            border: 1.5px solid var(--color-accent);
-            transition: background 0.15s;
-        }
-
-        .dl-btn:hover { background: var(--color-accent-hover); }
-
-        .dl-btn-pdf {
-            background: transparent;
-            color: var(--color-accent);
-        }
-
-        .dl-btn-pdf:hover { background: var(--color-accent); color: #fff; }
-
-        .dl-btn svg { width: 14px; height: 14px; }
-
-        /* Disclaimer + footer */
-        .disclaimer {
-            max-width: 680px;
-            margin: 48px auto 0;
-            padding: 20px 24px;
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-left: 4px solid #b09a3a;
-            border-radius: 4px;
-        }
-
-        .disclaimer h3 {
-            font-size: 0.8rem;
-            font-weight: 700;
-            color: var(--color-text);
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            margin-bottom: 8px;
-            font-family: var(--font-sans);
-        }
-
-        .disclaimer p { font-size: 0.82rem; color: var(--color-text-muted); line-height: 1.7; }
-
-        footer {
-            margin-top: auto;
-            padding: 40px 24px;
-            text-align: center;
-            color: var(--color-text-subtle);
-            font-size: 0.85rem;
-        }
-
-        footer a { color: var(--color-accent); text-decoration: none; }
-
-        .back-to-top {
-            position: fixed;
-            bottom: 28px;
-            right: 28px;
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
-            background: var(--color-accent);
-            color: #fff;
-            border: none;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.2s, background 0.2s;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            z-index: 40;
-        }
-
-        .back-to-top.visible { opacity: 1; pointer-events: auto; }
-        .back-to-top:hover { background: var(--color-accent-hover); }
-
-        /* Mobile */
-        @media (max-width: 640px) {
-            .topic-hero { padding: 40px 20px 16px; }
-            .topic-hero h1 { font-size: 2rem; }
-            .topic-lede { font-size: 1rem; }
-            .topic-toc { padding: 12px 20px 20px; }
-            .topic-toc ol { columns: 1; }
-            .topic-content { padding: 20px; }
-            .topic-content h2 { font-size: 1.35rem; }
-            .topic-content h3 { font-size: 1.05rem; }
-            .related-grid { grid-template-columns: 1fr; }
-            .data-row { grid-template-columns: 1fr; gap: 4px; padding: 10px 16px; }
-            .disclaimer { margin-left: 20px; margin-right: 20px; padding: 16px 18px; }
-            .back-to-top { bottom: 20px; right: 20px; width: 44px; height: 44px; }
-            .topic-downloads { padding: 24px 20px; }
-            .dl-card { padding: 20px; }
-        }
-
-        @media (min-width: 768px) {
-            .related-grid { grid-template-columns: repeat(2, 1fr); }
-        }
-
-        /* Dark mode */
-        /* Critical fallback — keeps the page rendering if css/site.css
-           is blocked or cached as a stale 404. site.css below re-declares
-           these tokens and provides the full drawer styling. */
-        :root {
-            --color-bg: #ffffff;
-            --color-text: #1a1a1a;
-            --color-text-muted: #1a1a1a;
-            --color-text-subtle: #5a5a5a;
-            --color-border: #c9c4b6;
-            --color-border-strong: #8a8578;
-            --color-accent: #1a1a1a;
-            --color-accent-hover: #4a4a4a;
-            --color-accent-tint: #ece8dd;
-            --color-surface-alt: #f2efe6;
-            --font-serif: "Times New Roman", Times, Georgia, serif;
-            --font-sans: "Times New Roman", Times, Georgia, serif;
-        }
-        .drawer, .drawer-backdrop { display: none; }
-        body.drawer-open .drawer { display: flex; flex-direction: column; }
-        body.drawer-open .drawer-backdrop { display: block; }
-        .nav-toggle { display: none; }
-        @media (max-width: 899px) {
-            .nav-toggle { display: inline-flex; }
-            .page-nav { display: none; }
-        }
-    </style>
-    <link rel="stylesheet" href="css/site.css?v=20260513">
+    <link rel="stylesheet" href="css/topic.css?v=20261205">
+    <link rel="stylesheet" href="css/site.css?v=20261205">
 </head>
 <body>
     <div class="reading-progress" aria-hidden="true"></div>
@@ -722,7 +62,7 @@
     <header class="topic-hero">
         <p class="topic-eyebrow">Topic · Start Here Path 01</p>
         <h1>Diagnosis</h1>
-        <p class="topic-lede">TOS diagnosis is usually cumulative rather than definitive in one step. This page organizes the workup into a practical sequence: rule out common mimics, understand what each test can and cannot tell you, and find the specialists most likely to interpret the full picture well.</p>
+        <p class="topic-lede">TOS is usually diagnosed step by step, not with one test. This page walks through ruling out mimics, what each test can and cannot show, and which specialists read the full picture best.</p>
         <div class="topic-meta">
             <span class="meta-item">Last reviewed: Apr 25, 2026</span>
             <span class="meta-item">~15 min read</span>
@@ -781,6 +121,10 @@
         <section id="reality">
             <h2>The reality of TOS diagnosis</h2>
             <p class="section-badges"><span class="badge badge-peer-reviewed">Peer-reviewed</span><span class="badge badge-community">Community-derived</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>There is no single test that proves TOS. Doctors build the diagnosis by <strong>ruling out other causes</strong> and looking for a pattern of findings, often using the four Society for Vascular Surgery criteria for neurogenic TOS. Many community members report that getting diagnosed took 1–5+ years.</p>
+            </div>
             <p>TOS is often described as a <strong>diagnosis of exclusion</strong>, especially for neurogenic presentations. There is no blood test, no scan, and no single exam that definitively confirms neurogenic TOS in every patient. The process works by ruling out other explanations while building a pattern of findings that makes TOS more or less likely.</p>
 
             <p>The Society for Vascular Surgery uses four criteria for neurogenic TOS diagnosis. These are helpful anchors, but they still require clinical judgment in real patients:</p>
@@ -800,6 +144,10 @@
         <section id="rule-out">
             <h2>Phase 1: Rule out the mimics</h2>
             <p class="section-badges"><span class="badge badge-clinical">Clinical reference</span><span class="badge badge-peer-reviewed">Peer-reviewed</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>Before calling it TOS, doctors should check for conditions that cause similar symptoms, like a pinched nerve in the neck, carpal tunnel or shoulder problems. TOS exam tests wrongly come back positive in <strong>9–47% of healthy people</strong>, so skipping this step risks treating the wrong condition.</p>
+            </div>
             <p>Before you arrive at a TOS diagnosis, you need to systematically eliminate conditions that produce similar symptoms. This isn't busywork. It's the foundation of the diagnosis, because many "TOS" patients actually have one of these conditions instead, or in addition to TOS.</p>
 
             <div class="callout callout-caution">
@@ -824,9 +172,73 @@
             </div>
         </section>
 
-        <section id="exam">
+        <section id="exam" data-figure="exam-tests">
             <h2>Phase 2: Clinical &amp; provocative exam</h2>
             <p class="section-badges"><span class="badge badge-peer-reviewed">Peer-reviewed</span><span class="badge badge-clinical">Clinical reference</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>Next, a provider who knows TOS does a hands-on exam. They move your arms and neck into positions that may bring on your symptoms, such as Adson's, Wright's and Roos tests. No single test is reliable on its own. <strong>The pattern across several tests</strong> is what counts.</p>
+            </div>
+            <figure class="figure keep-visible">
+                <div class="test-grid">
+                <div class="test-card">
+                    <svg viewBox="0 0 120 128" role="img" aria-label="Figure turning head toward one side with the arm slightly out">
+<defs><marker id="ah1" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2c6a65"/></marker></defs>
+<g fill="none" stroke="#3d3a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 40 50 Q 60 43 80 50 L 76 110 Q 60 114 44 110 Z" fill="#efe5d3" stroke-width="3"/>
+<line x1="60" y1="35" x2="60" y2="45"/>
+<circle cx="60" cy="23" r="12" fill="#f4efe6" stroke-width="3"/><path d="M 71 21 L 77 24 L 71 26" stroke-width="2.5"/><path d="M 44 6 Q 60 -1 76 6" stroke="#2c6a65" stroke-width="3" marker-end="url(#ah1)"/><path d="M 41 52 L 33 80 L 31 104"/><path d="M 79 52 L 92 78 L 100 102" stroke="#2c6a65"/><circle cx="100" cy="104" r="4" fill="#c4473a" stroke="none"/>
+</g></svg>
+                    <strong>Adson's test</strong>
+                    <span>Head turned, deep breath, pulse checked</span>
+                </div>
+                <div class="test-card">
+                    <svg viewBox="0 0 120 128" role="img" aria-label="Figure with one arm raised to shoulder height and the forearm pointing up">
+<defs><marker id="ah2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2c6a65"/></marker></defs>
+<g fill="none" stroke="#3d3a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 40 50 Q 60 43 80 50 L 76 110 Q 60 114 44 110 Z" fill="#efe5d3" stroke-width="3"/>
+<line x1="60" y1="35" x2="60" y2="45"/>
+<circle cx="60" cy="23" r="12" fill="#f4efe6" stroke-width="3"/><path d="M 41 52 L 33 80 L 31 104"/><path d="M 79 52 L 104 48 L 106 18" stroke="#2c6a65"/><circle cx="106" cy="14" r="4" fill="#2c6a65" stroke="none"/>
+</g></svg>
+                    <strong>Wright's test</strong>
+                    <span>Arm raised high and turned out</span>
+                </div>
+                <div class="test-card">
+                    <svg viewBox="0 0 120 128" role="img" aria-label="Figure holding both arms up in a surrender position">
+<defs><marker id="ah3" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2c6a65"/></marker></defs>
+<g fill="none" stroke="#3d3a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 40 50 Q 60 43 80 50 L 76 110 Q 60 114 44 110 Z" fill="#efe5d3" stroke-width="3"/>
+<line x1="60" y1="35" x2="60" y2="45"/>
+<circle cx="60" cy="23" r="12" fill="#f4efe6" stroke-width="3"/><path d="M 41 52 L 16 50 L 14 20" stroke="#2c6a65"/><path d="M 79 52 L 104 50 L 106 20" stroke="#2c6a65"/><g stroke-width="2.5" stroke="#2c6a65"><path d="M 7 12 L 4 8"/><path d="M 14 9 L 14 4"/><path d="M 21 12 L 24 8"/><path d="M 99 12 L 96 8"/><path d="M 106 9 L 106 4"/><path d="M 113 12 L 116 8"/></g><text x="60" y="126" text-anchor="middle" font-size="12" font-weight="700" fill="#2c6a65" stroke="none" font-family="inherit">3 min</text>
+</g></svg>
+                    <strong>Roos / EAST</strong>
+                    <span>Both arms up, open and close hands for 3 minutes</span>
+                </div>
+                <div class="test-card">
+                    <svg viewBox="0 0 120 128" role="img" aria-label="Figure with arrows pressing both shoulders back and down">
+<defs><marker id="ah4" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2c6a65"/></marker></defs>
+<g fill="none" stroke="#3d3a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 40 50 Q 60 43 80 50 L 76 110 Q 60 114 44 110 Z" fill="#efe5d3" stroke-width="3"/>
+<line x1="60" y1="35" x2="60" y2="45"/>
+<circle cx="60" cy="23" r="12" fill="#f4efe6" stroke-width="3"/><path d="M 41 52 L 35 80 L 35 104"/><path d="M 79 52 L 85 80 L 85 104"/><path d="M 30 30 L 34 46" stroke="#2c6a65" stroke-width="3.5" marker-end="url(#ah4)"/><path d="M 90 30 L 86 46" stroke="#2c6a65" stroke-width="3.5" marker-end="url(#ah4)"/>
+</g></svg>
+                    <strong>Costoclavicular (Eden's)</strong>
+                    <span>Shoulders pulled back and down</span>
+                </div>
+                <div class="test-card">
+                    <svg viewBox="0 0 120 128" role="img" aria-label="Figure with a finger tapping the side of the neck">
+<defs><marker id="ah5" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2c6a65"/></marker></defs>
+<g fill="none" stroke="#3d3a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 40 50 Q 60 43 80 50 L 76 110 Q 60 114 44 110 Z" fill="#efe5d3" stroke-width="3"/>
+<line x1="60" y1="35" x2="60" y2="45"/>
+<circle cx="60" cy="23" r="12" fill="#f4efe6" stroke-width="3"/><path d="M 41 52 L 33 80 L 31 104"/><path d="M 79 52 L 87 80 L 89 104"/><path d="M 118 46 L 92 42 L 72 40" stroke="#2c6a65"/><circle cx="70" cy="40" r="4" fill="#2c6a65" stroke="none"/><g stroke-width="2" stroke="#2c6a65"><path d="M 64 32 L 61 29"/><path d="M 62 40 L 58 40"/><path d="M 64 48 L 61 51"/></g>
+</g></svg>
+                    <strong>Scalene Tinel's</strong>
+                    <span>Tapping the side of the neck</span>
+                </div>
+                </div>
+                <figcaption><strong>The five common exam tests, at a glance.</strong> Simplified drawings. Each test tries to bring on your usual symptoms. Details for each are in the full section.</figcaption>
+            </figure>
             <p>Once the major mimics are ruled out, the next step is a focused physical exam. This should be done by a provider familiar with TOS, often a TOS-focused vascular surgeon, physiatrist, neurologist, or other clinician with real experience in the condition.</p>
 
             <div class="callout callout-caution">
@@ -859,10 +271,10 @@
             </div>
 
             <h4>Combined testing is more informative than any single maneuver</h4>
-            <ul>
-                <li>Adson's + Eden's + Wright's + Roos + Tinel's combined: <strong>94% sensitivity</strong>.</li>
-                <li>Wright's + Adson's + Roos combined: <strong>92% specificity</strong>.</li>
-            </ul>
+            <div class="stat-grid">
+                <div class="stat-card"><span class="stat-num">94%</span><span class="stat-label">sensitivity when Adson's + Eden's + Wright's + Roos + Tinel's are combined. Sensitivity means how often the tests catch people who do have TOS.</span></div>
+                <div class="stat-card"><span class="stat-num">92%</span><span class="stat-label">specificity when Wright's + Adson's + Roos are combined. Specificity means how often the tests correctly clear people who don't.</span></div>
+            </div>
 
             <div class="callout callout-tip">
                 <h4>One of the most meaningful clinical findings</h4>
@@ -873,6 +285,10 @@
         <section id="imaging">
             <h2>Phase 3: Imaging</h2>
             <p class="section-badges"><span class="badge badge-peer-reviewed">Peer-reviewed</span><span class="badge badge-clinical">Clinical reference</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>Scans look for physical causes, like a cervical rib (an extra rib), and check for blood vessel problems. For neurogenic TOS, scans are often normal, and <strong>that doesn't mean you don't have it</strong>. Several community members were only diagnosed after a dynamic ultrasound, a scan done while moving the arms.</p>
+            </div>
             <p>Imaging in TOS serves two purposes: (1) identifying anatomical contributors to compression (cervical rib, anomalous muscle, fibrous band), and (2) confirming vascular compromise if present. For neurogenic TOS, imaging is often normal or shows only subtle findings. <strong>That doesn't mean you don't have it.</strong></p>
 
             <h3>ACR/SVS imaging recommendations</h3>
@@ -900,6 +316,10 @@
         <section id="emg">
             <h2>Phase 4: EMG and MABC studies</h2>
             <p class="section-badges"><span class="badge badge-peer-reviewed">Peer-reviewed</span><span class="badge badge-community">Community-derived</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>EMG/NCS are nerve tests, and they are <strong>often normal in neurogenic TOS</strong>. A normal result does not rule TOS out. The tests still help rule out other nerve problems. If yours is normal, ask about MABC nerve studies, which published work suggests may show problems standard tests miss. An abnormal MABC result is not proof of TOS on its own.</p>
+            </div>
             <p>Let's be blunt: <strong>EMG/NCS are often normal in neurogenic TOS</strong>, especially earlier or less clear-cut cases. A normal EMG does not rule out TOS.</p>
 
             <p>These tests serve two real purposes: ruling out other nerve conditions (carpal tunnel, cubital tunnel, cervical radiculopathy), and, when abnormal, providing objective evidence of nerve compression.</p>
@@ -918,6 +338,10 @@
         <section id="blocks">
             <h2>Phase 5: Diagnostic blocks</h2>
             <p class="section-badges"><span class="badge badge-peer-reviewed">Peer-reviewed</span><span class="badge badge-clinical">Clinical reference</span><span class="badge badge-community">Community-derived</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>A diagnostic block is a numbing injection into the scalene (neck) or pec minor (chest) muscle. <strong>≥50% symptom relief</strong> counts as a positive result. Blocks are among the most useful tools for neurogenic TOS, but they are one piece of the workup, not proof on their own.</p>
+            </div>
             <p>Of all diagnostic tools for neurogenic TOS, <strong>scalene and pec minor blocks are among the most clinically useful</strong>. They can help localize symptoms and may also help estimate whether decompression at a given site is worth considering. They are helpful pieces of the workup, not stand-alone proof.</p>
 
             <h3>Scalene block</h3>
@@ -936,9 +360,99 @@
             </div>
         </section>
 
-        <section id="subtype">
+        <section id="subtype" data-figure="anatomy">
             <h2>Phase 6: Determine your subtype</h2>
             <p class="section-badges"><span class="badge badge-clinical">Clinical reference</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>TOS has three main types. Neurogenic (nerves) is about 95% of cases, venous (vein) about 3–5%, and arterial (artery) under 1%. <strong>Sudden arm swelling, loss of pulse or acute weakness means go to the ER.</strong></p>
+            </div>
+            <figure class="figure keep-visible">
+                <svg viewBox="0 0 760 470" role="img" aria-labelledby="to-title to-desc" font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, -apple-system, Segoe UI, sans-serif">
+  <title id="to-title">The three places TOS compression happens</title>
+  <desc id="to-desc">Simplified front view of one side of the neck and shoulder. The nerves and the artery pass between two scalene muscles while the vein runs in front of them. All three then pass between the collarbone and the first rib and run under the pec minor muscle toward the arm. The three tight spots are numbered.</desc>
+  <defs>
+    <pattern id="to-muscle" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="7" height="7" fill="#d79a86"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#c4816c" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <!-- body silhouette -->
+  <path d="M 30 0 L 205 0 C 212 95 262 142 362 160 L 610 186 C 690 196 735 240 748 300 L 748 470 L 30 470 Z" fill="#f4efe6"/>
+  <path d="M 205 0 C 212 95 262 142 362 160 L 610 186 C 690 196 735 240 748 300" fill="none" stroke="#d9cfbf" stroke-width="2"/>
+  <!-- spine -->
+  <g fill="#efe5d3" stroke="#b9a888" stroke-width="2">
+    <rect x="66" y="22" width="46" height="30" rx="8"/>
+    <rect x="66" y="60" width="46" height="30" rx="8"/>
+    <rect x="66" y="98" width="46" height="30" rx="8"/>
+    <rect x="66" y="136" width="46" height="30" rx="8"/>
+    <rect x="66" y="174" width="46" height="30" rx="8"/>
+    <rect x="66" y="212" width="46" height="30" rx="8"/>
+    <rect x="66" y="250" width="46" height="30" rx="8"/>
+  </g>
+  <text class="to-label" x="89" y="304" text-anchor="middle" font-size="15" fill="#6b665e">Spine</text>
+  <!-- first rib -->
+  <path d="M 110 262 C 200 248 300 258 360 292 C 392 312 366 340 302 342 C 252 344 200 340 150 352" fill="none" stroke="#b9a888" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 110 262 C 200 248 300 258 360 292 C 392 312 366 340 302 342 C 252 344 200 340 150 352" fill="none" stroke="#efe5d3" stroke-width="16" stroke-linecap="round"/>
+  <!-- scalene muscles -->
+  <path d="M 128 64 L 150 58 L 304 266 L 276 262 Z" fill="url(#to-muscle)" stroke="#b56f5a" stroke-width="1.5"/>
+  <!-- artery -->
+  <path d="M 150 318 C 190 286 228 266 260 264 S 420 300 520 352 S 680 400 748 402" fill="none" stroke="#c4473a" stroke-width="10" stroke-linecap="round"/>
+  <!-- nerves (brachial plexus) -->
+  <g fill="none" stroke="#e0ab2b" stroke-width="5.5" stroke-linecap="round">
+    <path d="M 112 120 C 180 140 222 214 246 236 S 420 268 520 322 S 680 362 748 362"/>
+    <path d="M 112 162 C 172 176 218 226 252 244 S 420 280 520 332 S 680 374 748 374"/>
+    <path d="M 112 204 C 166 212 216 240 258 252 S 420 292 520 342 S 680 386 748 386"/>
+  </g>
+  <!-- anterior scalene sits in front of the nerves -->
+  <path d="M 118 104 L 140 98 L 228 252 L 204 256 Z" fill="url(#to-muscle)" fill-opacity="0.9" stroke="#b56f5a" stroke-width="1.5"/>
+  <!-- vein, in front of the anterior scalene -->
+  <path d="M 748 420 C 680 416 568 392 476 346 S 300 300 206 302 S 140 318 104 340" fill="none" stroke="#3f6fb0" stroke-width="12" stroke-linecap="round"/>
+  <!-- collarbone (on top) -->
+  <path d="M 118 350 C 218 318 318 270 420 276 C 500 282 560 252 640 236" fill="none" stroke="#b9a888" stroke-width="28" stroke-linecap="round"/>
+  <path d="M 118 350 C 218 318 318 270 420 276 C 500 282 560 252 640 236" fill="none" stroke="#efe5d3" stroke-width="24" stroke-linecap="round"/>
+  <!-- shoulder ball + coracoid -->
+  <circle cx="690" cy="262" r="40" fill="#efe5d3" stroke="#b9a888" stroke-width="2.5"/>
+  <path d="M 560 268 C 572 262 590 266 594 278 C 596 288 584 292 576 288" fill="#efe5d3" stroke="#b9a888" stroke-width="2.5"/>
+  <!-- pec minor (on top of the bundle) -->
+  <path d="M 566 284 L 592 292 L 520 466 L 420 466 Z" fill="url(#to-muscle)" fill-opacity="0.92" stroke="#b56f5a" stroke-width="1.5"/>
+  <!-- labels -->
+  <g class="to-labels" font-size="15" fill="#3d3a35">
+    <text x="150" y="40">Scalene muscles</text>
+    <path d="M 200 46 L 196 92" stroke="#8a8578" stroke-width="1.2"/>
+    <text x="530" y="240" text-anchor="middle">Collarbone</text>
+    <text x="210" y="384">First rib</text>
+    <path d="M 238 371 L 250 344" stroke="#8a8578" stroke-width="1.2"/>
+    <text x="600" y="456">Pec minor</text>
+    <path d="M 598 451 L 548 430" stroke="#8a8578" stroke-width="1.2"/>
+  </g>
+  <!-- legend -->
+  <g class="to-legend" font-size="15" fill="#3d3a35" transform="translate(616 98)">
+    <rect x="-12" y="-22" width="140" height="92" rx="10" fill="#ffffff" stroke="#e3dccf"/>
+    <line x1="0" y1="-4" x2="26" y2="-4" stroke="#e0ab2b" stroke-width="5.5" stroke-linecap="round"/>
+    <text x="36" y="1">Nerves</text>
+    <line x1="0" y1="22" x2="26" y2="22" stroke="#c4473a" stroke-width="8" stroke-linecap="round"/>
+    <text x="36" y="27">Artery</text>
+    <line x1="0" y1="48" x2="26" y2="48" stroke="#3f6fb0" stroke-width="9" stroke-linecap="round"/>
+    <text x="36" y="53">Vein</text>
+  </g>
+  <!-- numbered tight spots -->
+  <g class="to-markers" font-size="20" font-weight="700" text-anchor="middle">
+    <circle cx="254" cy="246" r="30" fill="none" stroke="#2c6a65" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <circle cx="300" cy="190" r="19" fill="#2c6a65"/><text x="300" y="197" fill="#fff">1</text>
+    <path d="M 290 204 L 270 224" stroke="#2c6a65" stroke-width="2"/>
+    <circle cx="372" cy="296" r="28" fill="none" stroke="#2c6a65" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <circle cx="404" cy="214" r="19" fill="#2c6a65"/><text x="404" y="221" fill="#fff">2</text>
+    <path d="M 400 230 L 386 268" stroke="#2c6a65" stroke-width="2"/>
+    <circle cx="536" cy="352" r="32" fill="none" stroke="#2c6a65" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <circle cx="644" cy="318" r="19" fill="#2c6a65"/><text x="644" y="325" fill="#fff">3</text>
+    <path d="M 628 322 L 568 344" stroke="#2c6a65" stroke-width="2"/>
+  </g>
+</svg>
+
+                <p class="fig-key" aria-hidden="true"><span class="k k-n">Nerves</span><span class="k k-a">Artery</span><span class="k k-v">Vein</span><span class="k k-b">Bone</span><span class="k k-m">Muscle</span></p>
+                <figcaption><strong>Where the squeeze happens.</strong> Nerves and blood vessels pass three tight spots on the way to the arm: (1) the nerves and the artery pass between two scalene muscles in the neck, while the vein runs in front of them, (2) all three pass between the collarbone and the first rib, and (3) all three run under the pec minor muscle in the upper chest. Simplified drawing, not to scale.</figcaption>
+            </figure>
             <p>TOS is not one condition. It's at least three, and the diagnostic pathway, certainty level, and treatment approach differ significantly between subtypes.</p>
 
             <div class="data-block">
@@ -965,6 +479,10 @@
         <section id="providers">
             <h2>Who should diagnose you</h2>
             <p class="section-badges"><span class="badge badge-community">Community-derived</span><span class="badge badge-practical">Practical tool</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>The community is near-unanimous that not every doctor can diagnose TOS well. A <strong>TOS-specialized vascular surgeon</strong> is often the most efficient choice when TOS is strongly suspected. Physiatrists and neurologists help with nerve testing and ruling out other causes, but most neurologists are not TOS experts.</p>
+            </div>
             <p>Not all doctors are equipped to diagnose TOS well. The community is near-unanimous on this.</p>
 
             <div class="data-block">
@@ -994,6 +512,10 @@
         <section id="prep">
             <h2>Appointment prep</h2>
             <p class="section-badges"><span class="badge badge-practical">Practical tool</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>Appointments are short and specialists are hard to get, so arrive prepared. <strong>Bring your imaging, full EMG reports and a symptom timeline</strong>, plus a list of every provider you've seen. Ask whether the doctor can run the full exam test battery, order MABC studies and do diagnostic blocks.</p>
+            </div>
             <p>TOS appointments are often short, and specialists are hard to get. Arrive prepared.</p>
 
             <h3>Bring</h3>
@@ -1120,7 +642,7 @@
 
     <!-- GoatCounter analytics -->
     <script data-goatcounter="https://tos-resources.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <script src="js/site.js" defer></script>
+    <script src="js/site.js?v=20261205" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c38b58ea1a3843f4b770e29fbf2dd369"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

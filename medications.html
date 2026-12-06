@@ -6,657 +6,8 @@
     <meta name="theme-color" content="#4A7FA5">
     <title>Medications &amp; Injections — TOS Resources</title>
     <meta name="description" content="A guide to medications, supplements, and injections used in TOS: nerve pain medications, Botox considerations, diagnostic blocks, vTOS anticoagulants, and supplements to discuss with your prescriber.">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; scroll-padding-top: 72px; }
-
-        .fade-in { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease, transform 0.5s ease; }
-        .fade-in.visible { opacity: 1; transform: translateY(0); }
-        @media (prefers-reduced-motion: reduce) {
-            .fade-in { opacity: 1; transform: none; transition: none; }
-        }
-
-        body {
-            font-family: var(--font-sans);
-            background: var(--color-bg);
-            color: var(--color-text);
-            font-size: 17px;
-            line-height: 1.7;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        h1, h2, h3, h4 { font-family: var(--font-serif); }
-
-        .header-bar {
-            width: 100%;
-            background: #1c1c1c;
-            padding: 16px 24px;
-            text-align: center;
-        }
-
-        .header-bar span {
-            font-size: 0.8rem;
-            font-weight: 500;
-            color: var(--color-bg);
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-
-        .page-nav {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            width: 100%;
-            background: #1c1c1c;
-            border-top: 1px solid rgba(255,255,255,0.06);
-            display: flex;
-            justify-content: center;
-            gap: 0;
-        }
-
-        .page-nav a {
-            display: block;
-            padding: 12px 16px;
-            color: var(--color-bg);
-            text-decoration: none;
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            transition: background 0.15s, color 0.15s;
-        }
-
-        .page-nav a:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
-        .page-nav a.active { color: #fff; background: rgba(255, 255, 255, 0.05); }
-
-        .topic-hero {
-            width: 100%;
-            max-width: 760px;
-            padding: 64px 24px 24px;
-            text-align: left;
-        }
-
-        .topic-eyebrow {
-            font-size: 0.75rem;
-            font-weight: 600;
-            color: var(--color-text-subtle);
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-        }
-
-        .topic-hero h1 {
-            font-size: 2.8rem;
-            font-weight: 700;
-            color: var(--color-text);
-            line-height: 1.1;
-            letter-spacing: -0.02em;
-            margin-bottom: 16px;
-        }
-
-        .topic-lede {
-            font-size: 1.1rem;
-            color: var(--color-text-muted);
-            line-height: 1.55;
-            max-width: 640px;
-            margin-bottom: 20px;
-        }
-
-        .topic-meta {
-            display: flex;
-            gap: 20px;
-            flex-wrap: wrap;
-            font-size: 0.8rem;
-            color: var(--color-text-subtle);
-            letter-spacing: 0.02em;
-        }
-
-        .topic-meta .meta-item::before {
-            content: "·";
-            margin-right: 8px;
-            color: var(--color-border-strong);
-        }
-
-        .topic-meta .meta-item:first-child::before { content: none; }
-
-        .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            padding: 3px 9px;
-            border-radius: 3px;
-            font-family: var(--font-sans);
-            font-size: 0.68rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            vertical-align: middle;
-            line-height: 1.6;
-        }
-
-        .badge::before { display: none; }
-
-        .badge-community { background: var(--color-accent-tint); color: #6b5a1c; border: 1px solid #ebe0bd; }
-        .badge-peer-reviewed { background: #e6f0f0; color: #1f4747; border: 1px solid #c2d9d9; }
-        .badge-clinical { background: #eaf0e4; color: #2d4a1f; border: 1px solid #c8d6bd; }
-        .badge-practical { background: var(--color-accent-tint); color: var(--color-accent); border: 1px solid #e2d4c3; }
-        .badge-anecdotal { background: #f6d7d7; color: #7a1f1f; border: 1px solid #d9a4a4; }
-
-        .badge-legend {
-            width: 100%;
-            max-width: 760px;
-            padding: 0 24px 24px;
-            font-size: 0.78rem;
-            color: var(--color-text-subtle);
-            line-height: 1.6;
-        }
-
-        .badge-legend details {
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-radius: 4px;
-            padding: 0;
-        }
-
-        .badge-legend summary {
-            padding: 12px 18px;
-            font-weight: 600;
-            color: var(--color-text-muted);
-            cursor: pointer;
-            list-style: none;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .badge-legend summary::-webkit-details-marker { display: none; }
-        .badge-legend summary::before { content: "▸"; font-size: 0.75rem; transition: transform 0.2s; }
-        .badge-legend details[open] summary::before { transform: rotate(90deg); }
-
-        .badge-legend-body { padding: 0 18px 16px; }
-
-        .badge-legend-item {
-            display: flex;
-            gap: 12px;
-            align-items: flex-start;
-            padding: 8px 0;
-            border-top: 1px solid var(--color-surface-alt);
-        }
-
-        .badge-legend-item:first-child { border-top: none; padding-top: 4px; }
-
-        .badge-legend-item > .badge { flex-shrink: 0; margin-top: 2px; }
-        .badge-legend-item > div { font-size: 0.82rem; }
-        .badge-legend-item strong { color: var(--color-text); display: block; margin-bottom: 2px; }
-
-        .topic-toc {
-            width: 100%;
-            max-width: 760px;
-            padding: 16px 24px 24px;
-        }
-
-        .topic-toc-inner {
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-left: 1px solid var(--color-border);
-            border-radius: 4px;
-            padding: 20px 24px;
-        }
-
-        .topic-toc h2 {
-            font-size: 0.82rem;
-            font-weight: 700;
-            color: var(--color-text-subtle);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 12px;
-            font-family: var(--font-sans);
-        }
-
-        .topic-toc ol {
-            list-style: none;
-            counter-reset: toc;
-            padding: 0;
-            columns: 2;
-            column-gap: 24px;
-        }
-
-        .topic-toc li {
-            counter-increment: toc;
-            padding: 4px 0;
-            break-inside: avoid;
-        }
-
-        .topic-toc a {
-            color: var(--color-text);
-            text-decoration: none;
-            font-size: 0.92rem;
-            line-height: 1.5;
-            display: flex;
-            gap: 10px;
-        }
-
-        .topic-toc a::before {
-            content: counter(toc, decimal-leading-zero);
-            font-size: 0.7rem;
-            color: var(--color-text-subtle);
-            letter-spacing: 0.08em;
-            font-weight: 600;
-            font-family: var(--font-sans);
-            padding-top: 3px;
-        }
-
-        .topic-toc a:hover { color: var(--color-accent); }
-
-        .topic-content {
-            width: 100%;
-            max-width: 760px;
-            padding: 24px;
-        }
-
-        .topic-content section {
-            padding: 32px 0;
-            border-top: 1px solid #e8e1d5;
-        }
-
-        .topic-content section:first-child { border-top: none; padding-top: 16px; }
-
-        .topic-content h2 {
-            font-size: 1.65rem;
-            font-weight: 700;
-            color: var(--color-text);
-            line-height: 1.25;
-            margin-bottom: 14px;
-            letter-spacing: -0.01em;
-        }
-
-        .topic-content h3 {
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: var(--color-text);
-            margin: 28px 0 10px;
-        }
-
-        .topic-content h4 {
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: var(--color-text);
-            margin: 20px 0 6px;
-            font-family: var(--font-sans);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .topic-content p {
-            font-size: 0.98rem;
-            color: var(--color-text);
-            line-height: 1.72;
-            margin-bottom: 14px;
-        }
-
-        .topic-content p.section-badges {
-            margin-bottom: 18px;
-            display: flex;
-            gap: 6px;
-            flex-wrap: wrap;
-        }
-
-        .topic-content ul, .topic-content ol {
-            padding-left: 0;
-            list-style: none;
-            margin-bottom: 18px;
-        }
-
-        .topic-content ul li, .topic-content ol li {
-            font-size: 0.96rem;
-            color: var(--color-text);
-            line-height: 1.7;
-            padding: 6px 0 6px 22px;
-            position: relative;
-        }
-
-        .topic-content ul li::before {
-            content: "—";
-            position: absolute;
-            left: 0;
-            color: var(--color-text-subtle);
-        }
-
-        .topic-content ol { counter-reset: topiclist; }
-        .topic-content ol li { counter-increment: topiclist; }
-        .topic-content ol li::before {
-            content: counter(topiclist) ".";
-            position: absolute;
-            left: 0;
-            color: var(--color-accent);
-            font-weight: 600;
-        }
-
-        .topic-content li strong { color: var(--color-text); }
-
-        .topic-content blockquote {
-            margin: 16px 0;
-            padding: 14px 20px;
-            background: #ffffff;
-            border-left: 1px solid var(--color-border);
-            border-radius: 0 4px 4px 0;
-            font-size: 0.92rem;
-            color: var(--color-text-muted);
-            line-height: 1.65;
-            font-style: italic;
-        }
-
-        .topic-content blockquote cite {
-            display: block;
-            font-style: normal;
-            font-size: 0.75rem;
-            color: var(--color-text-subtle);
-            margin-top: 6px;
-            letter-spacing: 0.02em;
-        }
-
-        .callout {
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-left: 1px solid var(--color-border);
-            border-radius: 4px;
-            padding: 16px 20px;
-            margin: 20px 0;
-        }
-
-        .callout-caution {
-            border-left-color: var(--color-text);
-            background: var(--color-accent-tint);
-        }
-
-        .callout-tip {
-            border-left-color: var(--color-text);
-            background: #f5f9f1;
-        }
-
-        .callout h4 {
-            margin: 0 0 6px;
-            font-size: 0.78rem;
-            letter-spacing: 0.1em;
-            color: var(--color-accent);
-        }
-
-        .callout-caution h4 { color: var(--color-text); }
-        .callout-tip h4 { color: var(--color-text); }
-
-        .callout p { font-size: 0.92rem; margin-bottom: 0; }
-        .callout p + p { margin-top: 8px; }
-
-        .data-block {
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-radius: 4px;
-            padding: 4px 0;
-            margin: 16px 0 20px;
-        }
-
-        .data-row {
-            display: grid;
-            grid-template-columns: 1fr 2fr;
-            gap: 18px;
-            padding: 12px 20px;
-            border-top: 1px solid var(--color-surface-alt);
-        }
-
-        .data-row:first-child { border-top: none; }
-
-        .data-key {
-            font-weight: 600;
-            color: var(--color-text);
-            font-size: 0.88rem;
-        }
-
-        .data-val {
-            font-size: 0.9rem;
-            color: var(--color-text-muted);
-            line-height: 1.65;
-        }
-
-        .topic-related {
-            width: 100%;
-            max-width: 760px;
-            padding: 32px 24px 8px;
-        }
-
-        .topic-related h2 {
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--color-text-subtle);
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            margin-bottom: 14px;
-            font-family: var(--font-sans);
-        }
-
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
-        }
-
-        .related-card {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-            padding: 16px 18px;
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-left: 1px solid var(--color-border);
-            border-radius: 4px;
-            text-decoration: none;
-            transition: border-color 0.2s, transform 0.15s;
-        }
-
-        .related-card:hover { border-color: var(--color-border-strong); transform: translateY(-1px); }
-
-        .related-card strong {
-            font-size: 0.92rem;
-            color: var(--color-text);
-            display: block;
-        }
-
-        .related-card span {
-            font-size: 0.78rem;
-            color: var(--color-text-muted);
-            line-height: 1.5;
-        }
-
-        .topic-downloads {
-            width: 100%;
-            max-width: 760px;
-            padding: 32px 24px;
-        }
-
-        .topic-downloads h2 {
-            font-size: 1.4rem;
-            font-weight: 700;
-            color: var(--color-text);
-            margin-bottom: 8px;
-        }
-
-        .topic-downloads > p {
-            font-size: 0.95rem;
-            color: var(--color-text-muted);
-            margin-bottom: 20px;
-            line-height: 1.6;
-        }
-
-        .dl-card {
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-left: 1px solid var(--color-border);
-            border-radius: 4px;
-            padding: 24px;
-            margin-bottom: 14px;
-        }
-
-        .dl-card h3 {
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: var(--color-text);
-            margin-bottom: 4px;
-        }
-
-        .dl-card p {
-            font-size: 0.88rem;
-            color: var(--color-text-muted);
-            margin-bottom: 14px;
-            line-height: 1.6;
-        }
-
-        .dl-card .dl-meta {
-            display: flex;
-            gap: 14px;
-            flex-wrap: wrap;
-            font-size: 0.72rem;
-            color: var(--color-text-subtle);
-            letter-spacing: 0.04em;
-            margin-bottom: 14px;
-        }
-
-        .dl-buttons {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-
-        .dl-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 10px 18px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            border-radius: 4px;
-            text-decoration: none;
-            background: var(--color-accent);
-            color: #fff;
-            border: 1.5px solid var(--color-accent);
-            transition: background 0.15s;
-        }
-
-        .dl-btn:hover { background: var(--color-accent-hover); }
-
-        .dl-btn-pdf {
-            background: transparent;
-            color: var(--color-accent);
-        }
-
-        .dl-btn-pdf:hover { background: var(--color-accent); color: #fff; }
-
-        .dl-btn svg { width: 14px; height: 14px; }
-
-        .disclaimer {
-            max-width: 680px;
-            margin: 48px auto 0;
-            padding: 20px 24px;
-            background: #ffffff;
-            border: 1px solid var(--color-border);
-            border-left: 4px solid #b09a3a;
-            border-radius: 4px;
-        }
-
-        .disclaimer h3 {
-            font-size: 0.8rem;
-            font-weight: 700;
-            color: var(--color-text);
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            margin-bottom: 8px;
-            font-family: var(--font-sans);
-        }
-
-        .disclaimer p { font-size: 0.82rem; color: var(--color-text-muted); line-height: 1.7; }
-
-        footer {
-            margin-top: auto;
-            padding: 40px 24px;
-            text-align: center;
-            color: var(--color-text-subtle);
-            font-size: 0.85rem;
-        }
-
-        footer a { color: var(--color-accent); text-decoration: none; }
-
-        .back-to-top {
-            position: fixed;
-            bottom: 28px;
-            right: 28px;
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
-            background: var(--color-accent);
-            color: #fff;
-            border: none;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.2s, background 0.2s;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            z-index: 40;
-        }
-
-        .back-to-top.visible { opacity: 1; pointer-events: auto; }
-        .back-to-top:hover { background: var(--color-accent-hover); }
-
-        @media (max-width: 640px) {
-            .topic-hero { padding: 40px 20px 16px; }
-            .topic-hero h1 { font-size: 2rem; }
-            .topic-lede { font-size: 1rem; }
-            .topic-toc { padding: 12px 20px 20px; }
-            .topic-toc ol { columns: 1; }
-            .topic-content { padding: 20px; }
-            .topic-content h2 { font-size: 1.35rem; }
-            .topic-content h3 { font-size: 1.05rem; }
-            .related-grid { grid-template-columns: 1fr; }
-            .data-row { grid-template-columns: 1fr; gap: 4px; padding: 10px 16px; }
-            .disclaimer { margin-left: 20px; margin-right: 20px; padding: 16px 18px; }
-            .back-to-top { bottom: 20px; right: 20px; width: 44px; height: 44px; }
-            .topic-downloads { padding: 24px 20px; }
-            .dl-card { padding: 20px; }
-        }
-
-        @media (min-width: 768px) {
-            .related-grid { grid-template-columns: repeat(2, 1fr); }
-        }
-
-        /* Critical fallback — keeps the page rendering if css/site.css
-           is blocked or cached as a stale 404. site.css below re-declares
-           these tokens and provides the full drawer styling. */
-        :root {
-            --color-bg: #ffffff;
-            --color-text: #1a1a1a;
-            --color-text-muted: #1a1a1a;
-            --color-text-subtle: #5a5a5a;
-            --color-border: #c9c4b6;
-            --color-border-strong: #8a8578;
-            --color-accent: #1a1a1a;
-            --color-accent-hover: #4a4a4a;
-            --color-accent-tint: #ece8dd;
-            --color-surface-alt: #f2efe6;
-            --font-serif: "Times New Roman", Times, Georgia, serif;
-            --font-sans: "Times New Roman", Times, Georgia, serif;
-        }
-        .drawer, .drawer-backdrop { display: none; }
-        body.drawer-open .drawer { display: flex; flex-direction: column; }
-        body.drawer-open .drawer-backdrop { display: block; }
-        .nav-toggle { display: none; }
-        @media (max-width: 899px) {
-            .nav-toggle { display: inline-flex; }
-            .page-nav { display: none; }
-        }
-    </style>
-    <link rel="stylesheet" href="css/site.css?v=20260513">
+    <link rel="stylesheet" href="css/topic.css?v=20261205">
+    <link rel="stylesheet" href="css/site.css?v=20261205">
 </head>
 <body>
     <div class="reading-progress" aria-hidden="true"></div>
@@ -711,7 +62,7 @@
     <header class="topic-hero">
         <p class="topic-eyebrow">Topic · Medications &amp; Injections</p>
         <h1>Medications &amp; Injections</h1>
-        <p class="topic-lede">Medications and injections can reduce pain, improve sleep, and make rehab more tolerable, but their role varies by TOS subtype, symptom driver, and overall diagnosis. This page combines community experience with general medical context so you can have a more informed discussion with your prescriber.</p>
+        <p class="topic-lede">Medications and injections can ease pain, improve sleep, and make rehab easier, but their role depends on your TOS type and diagnosis. This page combines community experience with general medical context to help you talk with your prescriber.</p>
         <div class="topic-meta">
             <span class="meta-item">Last reviewed: Apr 25, 2026</span>
             <span class="meta-item">~17 min read</span>
@@ -772,6 +123,10 @@
         <section id="framing">
             <h2>Medications are tools, not cures</h2>
             <p class="section-badges"><span class="badge badge-community">Community-derived</span><span class="badge badge-clinical">Clinical reference</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>Medications do not fix compression on their own. They can help you sleep, function, and take part in physical therapy while the broader plan is sorted out. The most useful plan is one that <strong>improves function</strong> and fits your actual diagnosis and risk.</p>
+            </div>
             <p>Several community members who reached functional recovery emphasize the same framing: medications do not fix compression by themselves. They can make it possible to engage in physical therapy, sleep better, or function while the broader plan is being sorted out.</p>
 
             <p>That said, uncontrolled nerve pain can block sleep, wreck work, and make any rehab plan unrealistic. The most useful medication plan is the one that improves function while staying proportionate to the actual diagnosis and risk profile.</p>
@@ -785,6 +140,10 @@
         <section id="nerve-pain">
             <h2>Neuropathic pain medications</h2>
             <p class="section-badges"><span class="badge badge-peer-reviewed">Peer-reviewed</span><span class="badge badge-community">Community-derived</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>Standard painkillers don't treat nerve pain well. This section covers medications aimed at nerve pain itself: gabapentin, pregabalin, duloxetine, amitriptyline and low-dose naltrexone (LDN). For gabapentin, community members report that <strong>dose often matters</strong>, and some say a starting dose was too low to notice any effect. Each has side effects, and some need a slow taper to stop.</p>
+            </div>
             <p>Standard painkillers (NSAIDs, acetaminophen, opioids) don't address nerve pain well. The medications below target the mechanisms behind neuropathic pain itself: abnormal nerve signaling and the pathways that modulate pain from above.</p>
 
             <details class="entry-collapse" data-mobile-only>
@@ -893,6 +252,10 @@
         <section id="muscle-relaxants">
             <h2>Muscle relaxants</h2>
             <p class="section-badges"><span class="badge badge-community">Community-derived</span><span class="badge badge-clinical">Clinical reference</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>Tight neck and chest muscles (scalenes and pec minor) are central to TOS. Muscle relaxants are often prescribed alongside PT to ease spasm and after surgery. They <strong>don't fix the compression</strong>, but they can reduce the tension that makes everything worse. Some are more sedating than others.</p>
+            </div>
             <p>Tight, spasming scalenes and pec minor are central to TOS. Muscle relaxants are commonly prescribed alongside PT to break the pain-spasm cycle and for post-surgical recovery. They don't fix the underlying compression, but they can reduce the reactive tension that makes everything worse.</p>
 
             <div class="data-block">
@@ -923,6 +286,10 @@
         <section id="botox">
             <h2>Botox: practical guidance</h2>
             <p class="section-badges"><span class="badge badge-community">Community-derived</span><span class="badge badge-practical">Practical tool</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>Botox is the most discussed treatment in the community data, and responses vary widely. Reports describe a possible pain flare in weeks 1–3, relief around week 3, and for some a rough rebound when it wears off. Some people inject one site at a time to see which muscle matters. <strong>Cervical (neck) instability must be screened first.</strong></p>
+            </div>
             <p>Botox is the single most discussed intervention in the dataset, with a wide range of responses. Community reports are useful for expectation-setting, but they should not be mistaken for a standardized protocol.</p>
 
             <details class="entry-collapse" data-mobile-only>
@@ -982,6 +349,10 @@
         <section id="blocks">
             <h2>Diagnostic &amp; therapeutic blocks</h2>
             <p class="section-badges"><span class="badge badge-peer-reviewed">Peer-reviewed</span><span class="badge badge-community">Community-derived</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>For suspected neurogenic TOS, numbing injections (lidocaine or bupivacaine) into the neck and chest muscles may show which muscles drive your symptoms and may give short-term relief. A <strong>≥50% symptom reduction</strong> counts as a positive result, but it is not proof on its own. If imaging and nerve tests were unclear, a diagnostic block is worth discussing.</p>
+            </div>
             <p>Lidocaine and bupivacaine injections into the scalenes and pec minor can serve a dual role: they may help localize which structures are contributing to symptoms, and they may provide short-term relief. They are useful context, not automatic proof.</p>
 
             <details class="entry-collapse" data-mobile-only>
@@ -1012,6 +383,10 @@
         <section id="anti-inflammatory">
             <h2>NSAIDs &amp; anti-inflammatories</h2>
             <p class="section-badges"><span class="badge badge-community">Community-derived</span><span class="badge badge-clinical">Clinical reference</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>TOS is mainly a compression problem, not an inflammatory one. NSAIDs like ibuprofen and naproxen don't treat nerve pain directly, but they can ease muscle pain and inflammation during flares. <strong>Daily use for months carries real risks</strong> to the stomach, kidneys and heart. Check combination products for hidden acetaminophen (Tylenol).</p>
+            </div>
             <p>TOS is primarily a compression syndrome, not an inflammatory one. Chronic muscle tension and nerve irritation do produce secondary inflammation, though. NSAIDs don't touch nerve pain directly but can reduce the muscular and inflammatory overlay, especially during flares.</p>
 
             <details class="entry-collapse" data-mobile-only>
@@ -1037,6 +412,10 @@
         <section id="anticoagulants">
             <h2>Anticoagulants for venous TOS</h2>
             <p class="section-badges"><span class="badge badge-peer-reviewed">Peer-reviewed</span><span class="badge badge-clinical">Clinical reference</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>Venous TOS is when a large arm vein (the subclavian vein) is squeezed, which can cause a blood clot in the arm. Blood thinners are a key part of treatment, but <strong>they do not change the anatomy</strong>, and many vascular specialists recommend decompression. Do not start or stop blood thinners without medical guidance.</p>
+            </div>
             <p>Venous TOS (vTOS / Paget-Schroetter syndrome) involves subclavian vein compression that can produce deep vein thrombosis (DVT) in the arm. Anticoagulants are a critical part of treatment, but generally not the complete answer.</p>
 
             <div class="data-block">
@@ -1068,6 +447,10 @@
         <section id="supplements">
             <h2>Supplements &amp; vitamins</h2>
             <p class="section-badges"><span class="badge badge-peer-reviewed">Peer-reviewed</span><span class="badge badge-practical">Practical tool</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>These have their strongest case in general medical research, not in the community data, and some were studied mainly in other conditions such as diabetic neuropathy. They include magnesium, B vitamins, vitamin D, omega-3 and others for nerve health, inflammation and surgery recovery. <strong>Test before high doses</strong> of B12 and vitamin D. Several affect bleeding, so tell your prescriber and surgeon about every supplement.</p>
+            </div>
             <p>The supplements below have the strongest case from general medical literature, not from the Reddit dataset specifically. Supplements aren't regulated like prescription drugs, so choose third-party-tested brands (USP, NSF, or ConsumerLab verified) where possible.</p>
 
             <details class="entry-collapse" data-mobile-only>
@@ -1143,6 +526,10 @@
         <section id="pots">
             <h2>POTS &amp; dysautonomia support</h2>
             <p class="section-badges"><span class="badge badge-community">Community-derived</span><span class="badge badge-clinical">Clinical reference</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>TOS and POTS show up together often in the community data. If you have dizziness on standing, blood pooling or heart rate spikes alongside TOS, measures to discuss with a clinician include salt loading under medical guidance, electrolyte drinks, compression garments and <strong>a formal POTS workup</strong>.</p>
+            </div>
             <p>TOS and POTS show up together across the community data often enough that it is worth considering. If you have dizziness on standing, blood pooling, heart rate spikes, or exercise intolerance alongside TOS, these are common supportive measures to discuss with a clinician. See also the <a href="community-discussion.html#pots">POTS section on the community discussion page</a>.</p>
 
             <ul>
@@ -1156,6 +543,10 @@
         <section id="multi-modal">
             <h2>Putting it together</h2>
             <p class="section-badges"><span class="badge badge-community">Community-derived</span><span class="badge badge-practical">Practical tool</span></p>
+            <div class="short-version">
+                <p class="short-version-label">Short version</p>
+                <p>No single medication or supplement resolves TOS on its own. In community recovery stories, medications usually fit into a broader plan: nerve-pain medication, anti-inflammatories for flares, a muscle relaxant for spasm, and supplements for deficiencies. <strong>Physical therapy or other targeted treatment is the active treatment</strong>, while medications manage symptoms.</p>
+            </div>
             <p>The most consistent theme across community recovery stories is that no single medication or supplement resolves TOS on its own. When medications help, they usually fit into a broader pattern like this:</p>
 
             <ol>
@@ -1279,7 +670,7 @@
     </script>
 
     <script data-goatcounter="https://tos-resources.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <script src="js/site.js" defer></script>
+    <script src="js/site.js?v=20261205" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c38b58ea1a3843f4b770e29fbf2dd369"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

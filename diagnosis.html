@@ -123,7 +123,7 @@
             <p class="section-badges"><span class="badge badge-peer-reviewed">Peer-reviewed</span><span class="badge badge-community">Community-derived</span></p>
             <div class="short-version">
                 <p class="short-version-label">Short version</p>
-                <p>There is no single test that proves TOS. Doctors build the diagnosis by <strong>ruling out other causes</strong> and looking for a pattern of findings, often using four Society for Vascular Surgery criteria. Many community members report that getting diagnosed took 1–5+ years.</p>
+                <p>There is no single test that proves TOS. Doctors build the diagnosis by <strong>ruling out other causes</strong> and looking for a pattern of findings, often using the four Society for Vascular Surgery criteria for neurogenic TOS. Many community members report that getting diagnosed took 1–5+ years.</p>
             </div>
             <p>TOS is often described as a <strong>diagnosis of exclusion</strong>, especially for neurogenic presentations. There is no blood test, no scan, and no single exam that definitively confirms neurogenic TOS in every patient. The process works by ruling out other explanations while building a pattern of findings that makes TOS more or less likely.</p>
 
@@ -318,7 +318,7 @@
             <p class="section-badges"><span class="badge badge-peer-reviewed">Peer-reviewed</span><span class="badge badge-community">Community-derived</span></p>
             <div class="short-version">
                 <p class="short-version-label">Short version</p>
-                <p>EMG/NCS are nerve tests, and they are <strong>often normal in neurogenic TOS</strong>. A normal result does not rule TOS out. The tests still help rule out other nerve problems. If yours is normal, ask about MABC nerve studies, which published work suggests may show problems standard tests miss.</p>
+                <p>EMG/NCS are nerve tests, and they are <strong>often normal in neurogenic TOS</strong>. A normal result does not rule TOS out. The tests still help rule out other nerve problems. If yours is normal, ask about MABC nerve studies, which published work suggests may show problems standard tests miss. An abnormal MABC result is not proof of TOS on its own.</p>
             </div>
             <p>Let's be blunt: <strong>EMG/NCS are often normal in neurogenic TOS</strong>, especially earlier or less clear-cut cases. A normal EMG does not rule out TOS.</p>
 
@@ -370,7 +370,7 @@
             <figure class="figure keep-visible">
                 <svg viewBox="0 0 760 470" role="img" aria-labelledby="to-title to-desc" font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, -apple-system, Segoe UI, sans-serif">
   <title id="to-title">The three places TOS compression happens</title>
-  <desc id="to-desc">Simplified front view of the right neck and shoulder. Nerves, an artery and a vein leave the neck, pass between two scalene muscles, squeeze between the collarbone and the first rib, then run under the pec minor muscle toward the arm. The three tight spots are numbered.</desc>
+  <desc id="to-desc">Simplified front view of one side of the neck and shoulder. The nerves and the artery pass between two scalene muscles while the vein runs in front of them. All three then pass between the collarbone and the first rib and run under the pec minor muscle toward the arm. The three tight spots are numbered.</desc>
   <defs>
     <pattern id="to-muscle" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
       <rect width="7" height="7" fill="#d79a86"/>
@@ -390,7 +390,7 @@
     <rect x="66" y="212" width="46" height="30" rx="8"/>
     <rect x="66" y="250" width="46" height="30" rx="8"/>
   </g>
-  <text x="89" y="304" text-anchor="middle" font-size="15" fill="#6b665e">Spine</text>
+  <text class="to-label" x="89" y="304" text-anchor="middle" font-size="15" fill="#6b665e">Spine</text>
   <!-- first rib -->
   <path d="M 110 262 C 200 248 300 258 360 292 C 392 312 366 340 302 342 C 252 344 200 340 150 352" fill="none" stroke="#b9a888" stroke-width="20" stroke-linecap="round"/>
   <path d="M 110 262 C 200 248 300 258 360 292 C 392 312 366 340 302 342 C 252 344 200 340 150 352" fill="none" stroke="#efe5d3" stroke-width="16" stroke-linecap="round"/>
@@ -417,17 +417,17 @@
   <!-- pec minor (on top of the bundle) -->
   <path d="M 566 284 L 592 292 L 520 466 L 420 466 Z" fill="url(#to-muscle)" fill-opacity="0.92" stroke="#b56f5a" stroke-width="1.5"/>
   <!-- labels -->
-  <g font-size="15" fill="#3d3a35">
+  <g class="to-labels" font-size="15" fill="#3d3a35">
     <text x="150" y="40">Scalene muscles</text>
     <path d="M 200 46 L 196 92" stroke="#8a8578" stroke-width="1.2"/>
     <text x="530" y="240" text-anchor="middle">Collarbone</text>
     <text x="210" y="384">First rib</text>
     <path d="M 238 371 L 250 344" stroke="#8a8578" stroke-width="1.2"/>
-    <text x="600" y="456">Pec minor muscle</text>
+    <text x="600" y="456">Pec minor</text>
     <path d="M 598 451 L 548 430" stroke="#8a8578" stroke-width="1.2"/>
   </g>
   <!-- legend -->
-  <g font-size="15" fill="#3d3a35" transform="translate(616 98)">
+  <g class="to-legend" font-size="15" fill="#3d3a35" transform="translate(616 98)">
     <rect x="-12" y="-22" width="140" height="92" rx="10" fill="#ffffff" stroke="#e3dccf"/>
     <line x1="0" y1="-4" x2="26" y2="-4" stroke="#e0ab2b" stroke-width="5.5" stroke-linecap="round"/>
     <text x="36" y="1">Nerves</text>
@@ -437,20 +437,21 @@
     <text x="36" y="53">Vein</text>
   </g>
   <!-- numbered tight spots -->
-  <g font-size="17" font-weight="700" text-anchor="middle">
+  <g class="to-markers" font-size="20" font-weight="700" text-anchor="middle">
     <circle cx="254" cy="246" r="30" fill="none" stroke="#2c6a65" stroke-width="2.5" stroke-dasharray="5 5"/>
-    <circle cx="300" cy="190" r="16" fill="#2c6a65"/><text x="300" y="196" fill="#fff">1</text>
+    <circle cx="300" cy="190" r="19" fill="#2c6a65"/><text x="300" y="197" fill="#fff">1</text>
     <path d="M 290 204 L 270 224" stroke="#2c6a65" stroke-width="2"/>
     <circle cx="372" cy="296" r="28" fill="none" stroke="#2c6a65" stroke-width="2.5" stroke-dasharray="5 5"/>
-    <circle cx="404" cy="214" r="16" fill="#2c6a65"/><text x="404" y="220" fill="#fff">2</text>
+    <circle cx="404" cy="214" r="19" fill="#2c6a65"/><text x="404" y="221" fill="#fff">2</text>
     <path d="M 400 230 L 386 268" stroke="#2c6a65" stroke-width="2"/>
     <circle cx="536" cy="352" r="32" fill="none" stroke="#2c6a65" stroke-width="2.5" stroke-dasharray="5 5"/>
-    <circle cx="644" cy="318" r="16" fill="#2c6a65"/><text x="644" y="324" fill="#fff">3</text>
+    <circle cx="644" cy="318" r="19" fill="#2c6a65"/><text x="644" y="325" fill="#fff">3</text>
     <path d="M 628 322 L 568 344" stroke="#2c6a65" stroke-width="2"/>
   </g>
 </svg>
 
-                <figcaption><strong>Where the squeeze happens.</strong> Nerves, an artery and a vein leave the neck and pass three tight spots on the way to the arm: (1) between two scalene muscles in the neck, (2) between the collarbone and the first rib, and (3) under the pec minor muscle in the upper chest. Simplified drawing, not to scale.</figcaption>
+                <p class="fig-key" aria-hidden="true"><span class="k k-n">Nerves</span><span class="k k-a">Artery</span><span class="k k-v">Vein</span><span class="k k-b">Bone</span><span class="k k-m">Muscle</span></p>
+                <figcaption><strong>Where the squeeze happens.</strong> Nerves and blood vessels pass three tight spots on the way to the arm: (1) the nerves and the artery pass between two scalene muscles in the neck, while the vein runs in front of them, (2) all three pass between the collarbone and the first rib, and (3) all three run under the pec minor muscle in the upper chest. Simplified drawing, not to scale.</figcaption>
             </figure>
             <p>TOS is not one condition. It's at least three, and the diagnostic pathway, certainty level, and treatment approach differ significantly between subtypes.</p>
 

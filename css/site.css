@@ -1710,3 +1710,27 @@ a:hover { color: var(--color-accent-hover); }
 }
 .bar-val { white-space: nowrap; }
 .header-bar > span a { color: inherit !important; text-decoration: none; font: inherit; }
+
+/* Second "Show less" at the end of an opened section */
+.section-less-end { margin-top: 12px; }
+.section-body[hidden] .section-less-end { display: none; }
+
+/* Anatomy diagram on phones: bigger labels, HTML colour key */
+.fig-key { display: none; }
+@media (max-width: 640px) {
+    .figure .to-labels, .figure .to-label { font-size: 26px; }
+    .figure .to-legend { display: none; }
+    .figure { padding: 10px; }
+    .fig-key { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 10px 4px 0; font-size: 0.92rem; color: var(--color-text-muted); }
+    .fig-key .k { display: inline-flex; align-items: center; gap: 6px; }
+    .fig-key .k::before { content: ""; width: 18px; height: 6px; border-radius: 3px; background: var(--k); }
+    .k-n { --k: #e0ab2b; } .k-a { --k: #c4473a; } .k-v { --k: #3f6fb0; }
+    .k-b { --k: #efe5d3; } .k-b::before { outline: 1.5px solid #b9a888; }
+    .k-m { --k: #d79a86; }
+}
+
+/* Print: everything open, no buttons */
+@media print {
+    .section-body[hidden] { display: block !important; content-visibility: visible !important; }
+    .section-more-toggle, .expand-all-bar, .back-to-top, .nav-toggle, .page-nav, .drawer, .drawer-backdrop { display: none !important; }
+}

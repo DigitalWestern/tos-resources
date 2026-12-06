@@ -365,25 +365,36 @@
             btn.className = 'section-more-toggle';
             btn.setAttribute('aria-controls', body.id);
 
+            var h2 = section.querySelector('h2');
+            var title = h2 ? h2.textContent.trim() : '';
             section.appendChild(btn);
-            section.insertBefore(body, btn);
+            section.appendChild(body);
+            var endBtn = document.createElement('button');
+            endBtn.type = 'button';
+            endBtn.className = 'section-more-toggle section-less-end';
+            endBtn.setAttribute('aria-controls', body.id);
+            body.appendChild(endBtn);
 
             function set(open) {
                 if (open) { body.removeAttribute('hidden'); body.classList.add('is-open'); }
                 else { body.setAttribute('hidden', 'until-found'); body.classList.remove('is-open'); }
                 btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-                btn.textContent = open ? 'Show less' : 'Read the full section';
+                btn.innerHTML = (open ? 'Show less' : 'Read the full section') +
+                    (title ? '<span class="sr-only">: ' + title.replace(/[<>&]/g, '') + '</span>' : '');
+                endBtn.innerHTML = 'Show less' + (title ? '<span class="sr-only">: ' + title.replace(/[<>&]/g, '') + '</span>' : '');
             }
             body._set = set;
             set(false);
             btn.addEventListener('click', function () {
-                var open = btn.getAttribute('aria-expanded') !== 'true';
-                set(open);
-                if (!open) {
-                    var top = section.getBoundingClientRect().top + window.scrollY - 80;
-                    if (window.scrollY > top) window.scrollTo({ top: top });
-                }
+                set(btn.getAttribute('aria-expanded') !== 'true');
                 syncAll();
+            });
+            endBtn.addEventListener('click', function () {
+                set(false);
+                syncAll();
+                var top = section.getBoundingClientRect().top + window.scrollY - 80;
+                if (window.scrollY > top) window.scrollTo({ top: top });
+                btn.focus({ preventScroll: true });
             });
             body.addEventListener('beforematch', function () { set(true); syncAll(); });
             bodies.push(body);
@@ -414,6 +425,19 @@
             article.parentNode.insertBefore(bar, article);
             syncAll();
         }
+
+        // Printing: show every section in full, then put things back.
+        var beforePrintState = null;
+        window.addEventListener('beforeprint', function () {
+            beforePrintState = bodies.map(function (b) { return !b.hasAttribute('hidden'); });
+            bodies.forEach(function (b) { b._set(true); });
+        });
+        window.addEventListener('afterprint', function () {
+            if (!beforePrintState) return;
+            bodies.forEach(function (b, i) { b._set(beforePrintState[i]); });
+            beforePrintState = null;
+            syncAll();
+        });
 
         function openForHash() {
             if (!location.hash) return;
@@ -449,6 +473,7 @@
             sum.innerHTML = '<span>' + h.textContent + '<span class="toc-count">' + count + ' sections</span></span>';
             det.appendChild(sum);
             det.appendChild(list);
+            if (h.id) { det.id = h.id; }
             h.parentNode.replaceChild(det, h);
             var syncToc = function (e) { det.open = e.matches; };
             syncToc(mqDesktop);
